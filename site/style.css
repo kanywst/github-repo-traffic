@@ -60,8 +60,11 @@ body {
 a { color: inherit; }
 .top, .filters, main { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
 header.top { padding-top: 24px; display: flex; align-items: center; gap: 8px 16px; flex-wrap: wrap; }
-.brand { display: flex; align-items: center; gap: 10px; }
-.brand img { display: block; border-radius: 8px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+.brand img { display: block; width: 48px; height: 48px; border-radius: 10px; }
+.brand img.avatar { border-radius: 50%; box-shadow: 0 0 0 1px var(--border); }
+.brand .who { display: block; color: var(--text-secondary); font-size: 12px; }
+a.brand[href]:hover h1 { text-decoration: underline; }
 h1 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
 h2 { font-size: 14px; margin: 0; font-weight: 600; }
 .meta, .hint { color: var(--text-secondary); font-weight: 400; margin: 0; font-size: 12px; }

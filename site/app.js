@@ -909,6 +909,17 @@ function shift(dir) {
 }
 
 function renderChrome() {
+  const v = DATA.status?.viewer;
+  if (v?.login) {
+    $("#who").textContent = v.name ? `${v.name} (@${v.login})` : `@${v.login}`;
+    if (v.html_url?.startsWith("https://github.com/")) $("#brand").setAttribute("href", v.html_url);
+    if (v.avatar) {
+      const img = $("#avatar");
+      img.src = v.avatar;
+      img.alt = v.login;
+      img.classList.add("avatar");
+    }
+  }
   const owners = [...new Set(DATA.repos.map((r) => r.owner))].sort((a, b) => a.localeCompare(b));
   for (const o of owners) $("#owner").append(el("option", { value: o }, o));
   $("#meta").textContent =

@@ -152,6 +152,10 @@ async function collect(repo) {
   await writeFile(file, JSON.stringify(rec, null, 1) + "\n");
 }
 
+// Whose dashboard this is: shown in the header (avatar is bundled at build time).
+const viewer = await gh("/user")
+  .then(({ body }) => ({ login: body.login, name: body.name, avatar_url: body.avatar_url, html_url: body.html_url }))
+  .catch(() => null);
 const repos = await listRepos();
 console.log(`collecting ${repos.length} repos`);
 let failed = 0;
@@ -176,7 +180,7 @@ errors.sort((a, b) => a.repo.localeCompare(b.repo));
 await mkdir(DATA_DIR, { recursive: true });
 await writeFile(
   path.join(DATA_DIR, "_status.json"),
-  JSON.stringify({ collected: today, repos: repos.length, errors }, null, 1) + "\n",
+  JSON.stringify({ collected: today, viewer, repos: repos.length, errors }, null, 1) + "\n",
 );
 console.log(`done: ${repos.length - failed} ok, ${failed} failed`);
 if (repos.length && failed === repos.length) process.exit(1);

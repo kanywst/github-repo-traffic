@@ -95,6 +95,21 @@ await mkdir(OUT_DIR, { recursive: true });
 await cp("site", OUT_DIR, { recursive: true });
 await writeFile(path.join(OUT_DIR, "data.json"), JSON.stringify({ generated: new Date().toISOString(), status, repos }));
 
+// Bundle the owner's avatar so visitors' browsers never call a third party.
+if (status?.viewer?.avatar_url) {
+  try {
+    const u = new URL(status.viewer.avatar_url);
+    u.searchParams.set("s", "160");
+    const res = await fetch(u);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    await writeFile(path.join(OUT_DIR, "avatar.png"), Buffer.from(await res.arrayBuffer()));
+    status.viewer.avatar = "avatar.png";
+    await writeFile(path.join(OUT_DIR, "data.json"), JSON.stringify({ generated: new Date().toISOString(), status, repos }));
+  } catch (e) {
+    console.warn(`avatar: ${e.message}`);
+  }
+}
+
 // https://shields.io/badges/endpoint-badge - public repos only.
 const compact = new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 });
 let badges = 0;
