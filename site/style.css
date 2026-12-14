@@ -17,6 +17,9 @@
   --series-3: #00b894;
   --series-4: #f2a600;
   --series-5: #ee7fac;
+  --series-6: #008a17;
+  --series-7: #6a4ce2;
+  --series-8: #ec4647;
   --series-other: #9a9a95;
 }
 @media (prefers-color-scheme: dark) {
@@ -39,6 +42,9 @@
     --series-3: #00a888;
     --series-4: #d28e05;
     --series-5: #e24d8b;
+    --series-6: #0aac23;
+    --series-7: #9887ef;
+    --series-8: #eb6263;
     --series-other: #6e6e6a;
   }
 }
@@ -130,6 +136,7 @@ figcaption { font-weight: 600; margin-bottom: 4px; }
 .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 4px 0 6px; color: var(--text-secondary); font-size: 12px; }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 .legend i { display: inline-block; width: 14px; height: 2px; border-radius: 1px; }
+.legend i.context { height: 1px; opacity: 0.6; }
 .legend i.ghost { height: 0; background: none !important; border-top: 2px dotted var(--series-other); }
 .axis text, .dlabel { fill: var(--text-secondary); font-size: 11px; }
 .gridline { stroke: var(--grid); }
@@ -197,3 +204,21 @@ dialog dd { margin: 0; color: var(--text-secondary); }
   .filters { position: static; }
   .period span { min-width: 0; }
 }
+.tooltip .more { color: var(--text-secondary); margin-top: 2px; }
+.contextline { opacity: 0.45; }
+
+/* small multiples: one mini chart per repo */
+.multiples { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.mini { border: 1px solid var(--grid); border-radius: 8px; padding: 8px 10px 6px; min-width: 0; }
+.mini button { all: unset; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; width: 100%; font-size: 12px; }
+.mini button:hover .n, .mini button:focus-visible .n { text-decoration: underline; }
+.mini .n { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mini .n .own { color: var(--text-secondary); }
+.mini .v { font-weight: 600; }
+.mini .readout { color: var(--text-secondary); font-size: 11px; height: 15px; display: flex; justify-content: space-between; }
+.mini svg { display: block; width: 100%; height: 44px; margin-top: 2px; }
+.mini .area { fill: var(--series-1); opacity: 0.14; }
+.mini .ln { fill: none; stroke: var(--series-1); stroke-width: 1.5; stroke-linejoin: round; }
+.mini.zero { opacity: 0.55; }
+.bars { max-height: 460px; overflow-y: auto; }
+.tooltip .row.hl b, .tooltip .row.hl span { color: var(--text-primary); font-weight: 700; }

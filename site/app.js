@@ -2,7 +2,9 @@
 // Every string from data.json goes into the DOM through textContent.
 
 const SVGNS = "http://www.w3.org/2000/svg";
-const PALETTE = ["--series-1", "--series-2", "--series-3", "--series-4", "--series-5"];
+const PALETTE = ["--series-1", "--series-2", "--series-3", "--series-4", "--series-5", "--series-6", "--series-7", "--series-8"];
+const TOP_REPOS = 8; // colored lines; every other repo is drawn as its own thin gray line
+const TOOLTIP_ROWS = 10;
 const fmt = new Intl.NumberFormat("en-US");
 const fmtCompact = new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 });
 const fmtPct = new Intl.NumberFormat("en-US", { style: "percent", maximumFractionDigits: 0, signDisplay: "exceptZero" });
@@ -11,7 +13,7 @@ const fmtMDY = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric"
 const fmtFull = new Intl.DateTimeFormat("en-US", { year: "numeric", month: "short", day: "numeric", weekday: "short", timeZone: "UTC" });
 const DAY_MS = 864e5;
 
-const DEFAULTS = { days: 30, offset: 0, owner: "", repo: "", gran: "day", compare: false };
+const DEFAULTS = { days: 30, offset: 0, owner: "", repo: "", gran: "day", compare: false, scale: "own" };
 const state = { ...DEFAULTS, sortKey: "views", sortDir: -1 };
 let DATA = null;
 let LAST = ""; // last collected UTC day; that day is still partial
@@ -152,10 +154,18 @@ function lineChart(host, opts) {
     return;
   }
   const id = ++chartSeq;
-  const solid = series.filter((s) => !s.ghost);
+  const solid = series.filter((s) => !s.ghost && !s.context);
+  const context = series.filter((s) => s.context);
   if (series.length >= 2) {
     const lg = el("div", { class: "legend" });
-    for (const s of series) {
+    if (context.length) {
+      const item = el("span");
+      const key = el("i", { class: "context" });
+      key.style.background = context[0].color;
+      item.append(key, document.createTextNode(`${context.length} more repos`));
+      lg.append(item);
+    }
+    for (const s of series.filter((s) => !s.context)) {
       const item = el("span");
       const key = el("i", { class: s.ghost ? "ghost" : "" });
       key.style.background = s.color;
@@ -236,9 +246,14 @@ function lineChart(host, opts) {
     }
     return d;
   };
-  // ghosts first so the current period sits on top
-  for (const s of [...series].sort((a, b) => !!b.ghost - !!a.ghost)) {
+  // context lines, then ghosts, then the highlighted series on top
+  const layer = (s) => (s.context ? 0 : s.ghost ? 1 : 2);
+  for (const s of [...series].sort((a, b) => layer(a) - layer(b))) {
     const base = { fill: "none", stroke: s.color, "stroke-linejoin": "round", "stroke-linecap": "round" };
+    if (s.context) {
+      svg.append(sv("path", { ...base, d: pathFor(s.values, 0, n - 1), "stroke-width": 1, class: "contextline" }));
+      continue;
+    }
     if (s.ghost) {
       svg.append(sv("path", { ...base, d: pathFor(s.values, 0, n - 1), "stroke-width": 1.5, "stroke-dasharray": "1 3.5", class: "ghostline" }));
       continue;
@@ -285,20 +300,37 @@ function lineChart(host, opts) {
 
   // hover layer: crosshair snaps to the nearest bucket, tooltip lists every series
   const hair = sv("line", { y1: m.t, y2: m.t + ph, class: "crosshair", visibility: "hidden" });
-  const dots = series.map((s) => sv("circle", { r: 4, fill: s.color, stroke: surface, "stroke-width": 2, visibility: "hidden" }));
-  svg.append(hair, ...dots);
+  const dots = series.map((s) => sv("circle", { r: s.context ? 2.5 : 4, fill: s.color, stroke: surface, "stroke-width": s.context ? 1 : 2, visibility: "hidden" }));
+  // with many lines, the line nearest the pointer is picked out and named
+  const pick = series.length > 3;
+  const hl = sv("path", { fill: "none", stroke: cssVar("--text-primary"), "stroke-width": 2.5, "stroke-linejoin": "round", visibility: "hidden" });
+  svg.append(hl, hair, ...dots);
   const hit = sv("rect", { x: m.l - half, y: 0, width: pw + 2 * half, height: H, fill: "transparent", tabindex: 0 });
   svg.append(hit);
   const tip = $("#tooltip");
   let focusIdx = n - 1;
-  const show = (i, cx, cy) => {
+  const show = (i, cx, cy, picking = true) => {
     const xx = x(i);
+    let near = null;
+    if (pick && picking) {
+      const box = svg.getBoundingClientRect();
+      const py = ((cy - box.top) / box.height) * H;
+      let best = 14;
+      for (const s of series) {
+        const v = s.values[i];
+        if (s.ghost || v == null) continue;
+        const d = Math.abs(y(v) - py);
+        if (d < best) [best, near] = [d, s];
+      }
+    }
+    hl.setAttribute("visibility", near ? "visible" : "hidden");
+    if (near) hl.setAttribute("d", pathFor(near.values, 0, n - 1));
     hair.setAttribute("x1", xx);
     hair.setAttribute("x2", xx);
     hair.setAttribute("visibility", "visible");
     series.forEach((s, k) => {
       const v = s.values[i];
-      dots[k].setAttribute("visibility", v == null ? "hidden" : "visible");
+      dots[k].setAttribute("visibility", v == null || (s.context && s !== near) ? "hidden" : "visible");
       if (v != null) {
         dots[k].setAttribute("cx", xx);
         dots[k].setAttribute("cy", y(v));
@@ -308,14 +340,27 @@ function lineChart(host, opts) {
     const head = (weekly ? "Week of " : "") + fmtFull.format(toDate(labels[i]));
     tip.append(el("div", { class: "t-date" }, head + (partial && i === n - 1 ? " · partial" : "")));
     if (uncovered[i]) tip.append(el("div", { class: "t-note" }, "Not collected"));
-    for (const s of [...series].sort((a, b) => (b.values[i] ?? -1) - (a.values[i] ?? -1))) {
-      const row = el("div", { class: "row" + (s.ghost ? " ghost" : "") });
+    let rows = [...series].sort((a, b) => (b.values[i] ?? -1) - (a.values[i] ?? -1));
+    let hidden = 0;
+    if (rows.length > TOOLTIP_ROWS + 2) {
+      // many series: the largest values at this point, the rest summarized
+      const shown = rows.filter((s) => s.values[i]).slice(0, TOOLTIP_ROWS);
+      hidden = rows.filter((s) => s.values[i] && !shown.includes(s)).length;
+      rows = shown;
+    }
+    if (near) {
+      if (hidden && !rows.includes(near)) hidden--;
+      rows = [near, ...rows.filter((s) => s !== near)];
+    }
+    for (const s of rows) {
+      const row = el("div", { class: "row" + (s.ghost ? " ghost" : "") + (s === near ? " hl" : "") });
       const key = el("i");
       key.style.background = s.color;
       const label = s.dates?.[i] ? `${s.name} · ${fmtMD.format(toDate(s.dates[i]))}` : s.name;
       row.append(key, el("b", {}, s.values[i] == null ? "–" : fmt.format(s.values[i])), el("span", {}, label));
       tip.append(row);
     }
+    if (hidden) tip.append(el("div", { class: "more" }, `+${hidden} more with traffic`));
     for (const k of marks.filter((k) => k.i === i)) tip.append(el("div", { class: "t-note" }, k.text));
     tip.hidden = false;
     const r = tip.getBoundingClientRect();
@@ -325,6 +370,7 @@ function lineChart(host, opts) {
     tip.style.top = `${Math.min(innerHeight - r.height - 8, Math.max(8, cy - r.height / 2))}px`;
   };
   const hide = () => {
+    hl.setAttribute("visibility", "hidden");
     hair.setAttribute("visibility", "hidden");
     dots.forEach((d) => d.setAttribute("visibility", "hidden"));
     tip.hidden = true;
@@ -339,7 +385,7 @@ function lineChart(host, opts) {
   hit.addEventListener("blur", hide);
   const showFocus = () => {
     const box = svg.getBoundingClientRect();
-    show(focusIdx, box.left + (x(focusIdx) / W) * box.width, box.top + box.height / 2);
+    show(focusIdx, box.left + (x(focusIdx) / W) * box.width, box.top + box.height / 2, false);
   };
   hit.addEventListener("focus", showFocus);
   hit.addEventListener("keydown", (e) => {
@@ -376,6 +422,78 @@ function lineChart(host, opts) {
   );
   det.append(dl, wrap);
   host.append(det);
+}
+
+// One small chart per repo, all on the same x range; nothing folded away.
+function renderMultiples(per, B, labels, weekly) {
+  const host = $("#multiples");
+  host.replaceChildren();
+  host.closest(".card").hidden = per.length < 2;
+  if (per.length < 2) return;
+  const rows = per
+    .map((p) => ({ p, vals: B(p.views).values }))
+    .sort((a, b) => b.p.tot.views - a.p.tot.views || a.p.r.full_name.localeCompare(b.p.r.full_name));
+  const sharedMax = Math.max(1, ...rows.flatMap((r) => r.vals.filter((v) => v != null)));
+  $("#multiples-hint").textContent = `views · ${rows.length} repos · ${state.scale === "shared" ? "shared" : "own"} y-scale`;
+  const W = 200;
+  const H = 44;
+  const n = labels.length;
+  for (const { p, vals } of rows) {
+    const max = state.scale === "shared" ? sharedMax : Math.max(1, ...vals.filter((v) => v != null));
+    const x = (i) => (n === 1 ? W / 2 : (i * W) / (n - 1));
+    const y = (v) => H - 1 - (v / max) * (H - 3);
+    const box = el("div", { class: "mini" + (p.tot.views ? "" : " zero") });
+    const head = el("button", { type: "button", title: `Show only ${p.r.full_name}` });
+    const name = el("span", { class: "n" });
+    if (!state.owner) name.append(el("span", { class: "own" }, p.r.owner + "/"));
+    name.append(document.createTextNode(p.r.name));
+    head.append(name, el("span", { class: "v" }, fmt.format(p.tot.views)));
+    head.addEventListener("click", () => setFilter(p.r.owner, p.r.full_name));
+    const readout = el("div", { class: "readout" });
+    const setReadout = (i) => {
+      readout.replaceChildren();
+      if (i == null) {
+        readout.append(el("span", {}, `peak ${fmt.format(Math.max(0, ...vals.filter((v) => v != null)))}`), el("span", {}, `${fmt.format(p.tot.visitors)} visitor-days`));
+        return;
+      }
+      const v = vals[i];
+      readout.append(el("span", {}, (weekly ? "wk " : "") + fmtMD.format(toDate(labels[i]))), el("span", {}, v == null ? "not collected" : `${fmt.format(v)} views`));
+    };
+    setReadout(null);
+    const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: "none", "aria-hidden": "true" });
+    let line = "";
+    let area = "";
+    let runStart = null;
+    vals.forEach((v, i) => {
+      if (v == null) {
+        if (runStart != null) area += `L${x(i - 1)},${H}L${x(runStart)},${H}Z`;
+        runStart = null;
+        return;
+      }
+      const pt = `${x(i).toFixed(1)},${y(v).toFixed(1)}`;
+      line += (runStart == null ? "M" : "L") + pt;
+      area += (runStart == null ? `M${x(i).toFixed(1)},${H}L` : "L") + pt;
+      if (runStart == null) runStart = i;
+    });
+    if (runStart != null) area += `L${x(n - 1)},${H}L${x(runStart)},${H}Z`;
+    svg.append(sv("path", { d: area, class: "area" }), sv("path", { d: line, class: "ln", "vector-effect": "non-scaling-stroke" }));
+    const cursor = sv("line", { y1: 0, y2: H, class: "crosshair", "vector-effect": "non-scaling-stroke", visibility: "hidden" });
+    svg.append(cursor);
+    svg.addEventListener("pointermove", (e) => {
+      const r = svg.getBoundingClientRect();
+      const i = n === 1 ? 0 : Math.max(0, Math.min(n - 1, Math.round(((e.clientX - r.left) / r.width) * (n - 1))));
+      cursor.setAttribute("x1", x(i));
+      cursor.setAttribute("x2", x(i));
+      cursor.setAttribute("visibility", "visible");
+      setReadout(i);
+    });
+    svg.addEventListener("pointerleave", () => {
+      cursor.setAttribute("visibility", "hidden");
+      setReadout(null);
+    });
+    box.append(head, svg, readout);
+    host.append(box);
+  }
 }
 
 function sparkline(values) {
@@ -521,16 +639,17 @@ function render() {
         ],
   });
 
-  // views by repo: top 5 + Other. A repo keeps its color for the whole session
-  // (assigned by all-time rank), so changing the range never repaints a line.
+  // views by repo: the top repos in color, every other repo as its own thin
+  // gray line (never summed into an "Other" that hides who moved).
+  // A repo keeps its color for the session (all-time rank in scope).
   const ranked = [...per].sort((a, b) => b.tot.views - a.tot.views || a.r.full_name.localeCompare(b.r.full_name));
-  const top = ranked.filter((p) => p.tot.views > 0).slice(0, 5);
-  const rest = ranked.filter((p) => !top.includes(p));
-  const byRepo = top.map((p) => ({ name: state.owner ? p.r.name : p.r.full_name, color: c(colorOf(p.r)), values: B(p.views).values }));
-  if (rest.length && top.length) {
-    const other = sumSeries(rest.map((p) => p.views), N);
-    if (sum(other) > 0) byRepo.push({ name: `Other (${rest.length})`, color: ghost, values: B(other).values });
-  }
+  const withViews = ranked.filter((p) => p.tot.views > 0);
+  const top = withViews.slice(0, TOP_REPOS);
+  const label = (p) => (state.owner ? p.r.name : p.r.full_name);
+  const byRepo = [
+    ...withViews.slice(TOP_REPOS).map((p) => ({ name: label(p), color: ghost, context: true, values: B(p.views).values })),
+    ...top.map((p, k) => ({ name: label(p), color: c(PALETTE[k]), values: B(p.views).values })),
+  ];
   $("#chart-byrepo").hidden = !!state.repo;
   if (!state.repo) lineChart(plot("chart-byrepo"), { labels: vb.labels, weekly, partial, uncovered: ub, series: byRepo, csv: "views-by-repo" });
 
@@ -540,6 +659,7 @@ function render() {
     series: [{ name: "Stars", color: c(PALETTE[0]), values: st.values }],
   });
 
+  renderMultiples(per, B, vb.labels, weekly);
   renderInsights(per, spk, repos, dates);
   renderTable(per, B);
   // "since" only means something for entries that appeared after collection began
@@ -706,7 +826,7 @@ function renderBars(host, items) {
     cur.first_seen = cur.count === it.count ? it.first_seen : cur.first_seen && it.first_seen ? (it.first_seen < cur.first_seen ? it.first_seen : cur.first_seen) : null;
     merged.set(k, cur);
   }
-  const list = [...merged.values()].sort((a, b) => b.count - a.count).slice(0, 10);
+  const list = [...merged.values()].sort((a, b) => b.count - a.count);
   if (!list.length) return void host.append(el("div", { class: "none" }, "Nothing in the last 14 days"));
   const max = list[0].count;
   for (const it of list) {
@@ -737,6 +857,7 @@ function setFilter(owner, repo) {
 function syncControls() {
   for (const b of document.querySelectorAll("#range button")) b.setAttribute("aria-pressed", String(+b.dataset.days === state.days));
   for (const b of document.querySelectorAll("#gran button")) b.setAttribute("aria-pressed", String(b.dataset.gran === state.gran));
+  for (const b of document.querySelectorAll("#scale button")) b.setAttribute("aria-pressed", String(b.dataset.scale === state.scale));
   $("#owner").value = state.owner;
   $("#compare").checked = state.compare;
   $("#compare").disabled = !state.days;
@@ -749,7 +870,7 @@ function syncControls() {
 
 function update() {
   const p = new URLSearchParams();
-  for (const k of ["days", "offset", "owner", "repo", "gran", "compare"])
+  for (const k of ["days", "offset", "owner", "repo", "gran", "compare", "scale"])
     if (state[k] !== DEFAULTS[k]) p.set(k, state[k] === true ? "1" : state[k]);
   history.replaceState(null, "", p.size ? "#" + p : location.pathname + location.search);
   rankColors();
@@ -765,6 +886,7 @@ function readHash() {
   state.repo = p.get("repo") || "";
   state.gran = p.get("gran") === "week" ? "week" : "day";
   state.compare = p.get("compare") === "1";
+  state.scale = p.get("scale") === "shared" ? "shared" : "own";
   if (state.owner && !DATA.repos.some((r) => r.owner === state.owner)) state.owner = "";
   if (state.repo && !DATA.repos.some((r) => r.full_name === state.repo && (!state.owner || r.owner === state.owner))) state.repo = "";
   if (state.repo && !state.owner) state.owner = state.repo.split("/")[0];
@@ -889,6 +1011,13 @@ async function main() {
   });
   $("#compare").addEventListener("change", (e) => {
     state.compare = e.target.checked;
+    update();
+  });
+  $("#scale").addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    state.scale = b.dataset.scale;
+    syncControls();
     update();
   });
   $("#prev").addEventListener("click", () => shift(1));
