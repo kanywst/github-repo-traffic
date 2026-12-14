@@ -861,6 +861,8 @@ async function main() {
   }
   readHash();
   syncControls();
+  $("#main").classList.remove("loading");
+  $("#main").removeAttribute("aria-busy");
 
   $("#range").addEventListener("click", (e) => {
     const b = e.target.closest("button");
