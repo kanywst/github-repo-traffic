@@ -1,5 +1,5 @@
 {
-  "name": "repo-traffic",
+  "name": "github-repo-traffic",
   "private": true,
   "type": "module",
   "scripts": {

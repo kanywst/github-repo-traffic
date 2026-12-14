@@ -42,7 +42,7 @@ async function gh(url) {
         Authorization: `Bearer ${token}`,
         Accept: "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
-        "User-Agent": "repo-traffic-collector",
+        "User-Agent": "github-repo-traffic",
       },
     });
     if (res.ok) return { body: await res.json(), headers: res.headers };

@@ -1,4 +1,4 @@
-# repo-traffic
+# github-repo-traffic
 
 A dashboard for GitHub traffic across every repo you can push to: your own and those of your orgs, all in one place, with history kept past GitHub's 14-day limit.
 
