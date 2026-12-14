@@ -104,6 +104,12 @@ if (status?.viewer?.avatar_url) {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     await writeFile(path.join(OUT_DIR, "avatar.png"), Buffer.from(await res.arrayBuffer()));
     status.viewer.avatar = "avatar.png";
+    // favicon + header image point at the avatar from the first paint
+    const indexPath = path.join(OUT_DIR, "index.html");
+    const html = (await readFile(indexPath, "utf8"))
+      .replace('<link rel="icon" href="icon.svg" type="image/svg+xml">', '<link rel="icon" href="avatar.png" type="image/png">\n<link rel="apple-touch-icon" href="avatar.png">')
+      .replace('<img src="icon.svg" alt="" width="48" height="48" id="avatar">', '<img src="avatar.png" alt="" width="48" height="48" id="avatar" class="avatar">');
+    await writeFile(indexPath, html);
     await writeFile(path.join(OUT_DIR, "data.json"), JSON.stringify({ generated: new Date().toISOString(), status, repos }));
   } catch (e) {
     console.warn(`avatar: ${e.message}`);
