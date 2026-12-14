@@ -1,0 +1,168 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 50,
+   "uniques": 23
+  },
+  "2026-12-06": {
+   "count": 65,
+   "uniques": 26
+  },
+  "2026-12-07": {
+   "count": 16,
+   "uniques": 10
+  },
+  "2026-12-08": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-13": {
+   "count": 1,
+   "uniques": 1
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/dyokto/trueque",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 1,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 135,
+    "uniques": 53
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [],
+ "repo": {
+  "full_name": "dyokto/trueque",
+  "owner": "dyokto",
+  "name": "trueque",
+  "private": false,
+  "description": "OAuth 2.0 Token Exchange (RFC 8693) server in one Go binary: verify a token from an issuer you trust, decide, issue a narrowed token with the delegation chain in act. Pre-alpha.",
+  "html_url": "https://github.com/dyokto/trueque",
+  "language": "Go"
+ },
+ "forks": 0
+}

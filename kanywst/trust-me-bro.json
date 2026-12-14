@@ -1,0 +1,217 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 5,
+   "uniques": 2
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 18,
+   "uniques": 4
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 36,
+   "uniques": 17
+  },
+  "2026-12-03": {
+   "count": 6,
+   "uniques": 4
+  },
+  "2026-12-04": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-05": {
+   "count": 8,
+   "uniques": 4
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 42,
+   "uniques": 11
+  },
+  "2026-12-08": {
+   "count": 7,
+   "uniques": 5
+  },
+  "2026-12-09": {
+   "count": 12,
+   "uniques": 6
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 3,
+   "uniques": 1
+  },
+  "2026-12-12": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-13": {
+   "count": 3,
+   "uniques": 3
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 2
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/kanywst/trust-me-bro",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/trust-me-bro/commits/main",
+    "title": "/commits/main",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/trust-me-bro/pull/30",
+    "title": "/pull/30",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/trust-me-bro/pull/31",
+    "title": "/pull/31",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 7,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 141,
+    "uniques": 53
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [
+  {
+   "tag": "v0.1.0",
+   "date": "2026-08-23",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/trust-me-bro/releases/tag/v0.1.0"
+  },
+  {
+   "tag": "v0.2.0",
+   "date": "2026-09-16",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/trust-me-bro/releases/tag/v0.2.0"
+  },
+  {
+   "tag": "v0.3.0",
+   "date": "2026-10-08",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/trust-me-bro/releases/tag/v0.3.0"
+  },
+  {
+   "tag": "v0.4.0",
+   "date": "2026-10-31",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/trust-me-bro/releases/tag/v0.4.0"
+  },
+  {
+   "tag": "v0.5.0",
+   "date": "2026-11-23",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/trust-me-bro/releases/tag/v0.5.0"
+  }
+ ],
+ "repo": {
+  "full_name": "kanywst/trust-me-bro",
+  "owner": "kanywst",
+  "name": "trust-me-bro",
+  "private": false,
+  "description": "Every skill you install says trust me bro. This one reads it first. Pre-install audit for agent skills, plugins, and MCP servers: lethal-trifecta reach, injection wording, provenance, and drift after approval.",
+  "html_url": "https://github.com/kanywst/trust-me-bro",
+  "language": "Python"
+ },
+ "forks": 0
+}

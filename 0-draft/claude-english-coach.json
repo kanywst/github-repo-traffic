@@ -1,0 +1,185 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 4,
+   "uniques": 2
+  },
+  "2026-12-01": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-02": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-10": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-11": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-12": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-02": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-03": {
+   "count": 9,
+   "uniques": 6
+  },
+  "2026-12-04": {
+   "count": 4,
+   "uniques": 4
+  },
+  "2026-12-05": {
+   "count": 16,
+   "uniques": 10
+  },
+  "2026-12-06": {
+   "count": 5,
+   "uniques": 5
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-09": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-10": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-11": {
+   "count": 6,
+   "uniques": 3
+  },
+  "2026-12-12": {
+   "count": 5,
+   "uniques": 5
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "Google",
+    "count": 9,
+    "uniques": 8
+   },
+   {
+    "referrer": "chatgpt.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/0-draft/claude-english-coach",
+    "title": "Overview",
+    "count": 15,
+    "uniques": 14
+   },
+   {
+    "path": "/0-draft/claude-english-coach/tree/main",
+    "title": "/tree/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-english-coach/tree/main/app",
+    "title": "/tree/main/app",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 17,
+    "uniques": 14
+   },
+   "clones": {
+    "count": 51,
+    "uniques": 37
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [],
+ "repo": {
+  "full_name": "0-draft/claude-english-coach",
+  "owner": "0-draft",
+  "name": "claude-english-coach",
+  "private": false,
+  "description": "A template repo for learning English with Claude Code: corrections, a mistake log, vocab and quizzes in plain Markdown.",
+  "html_url": "https://github.com/0-draft/claude-english-coach",
+  "language": "HTML"
+ },
+ "forks": 0
+}

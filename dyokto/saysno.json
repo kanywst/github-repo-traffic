@@ -1,0 +1,217 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 4,
+   "uniques": 2
+  },
+  "2026-12-04": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-05": {
+   "count": 6,
+   "uniques": 5
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 120,
+   "uniques": 31
+  },
+  "2026-12-04": {
+   "count": 136,
+   "uniques": 25
+  },
+  "2026-12-05": {
+   "count": 291,
+   "uniques": 65
+  },
+  "2026-12-06": {
+   "count": 19,
+   "uniques": 10
+  },
+  "2026-12-07": {
+   "count": 5,
+   "uniques": 4
+  },
+  "2026-12-08": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-09": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-10": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-11": {
+   "count": 6,
+   "uniques": 5
+  },
+  "2026-12-12": {
+   "count": 6,
+   "uniques": 4
+  },
+  "2026-12-13": {
+   "count": 3,
+   "uniques": 2
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/dyokto/saysno",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/pull/9",
+    "title": "/pull/9",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/saysno/pull/6",
+    "title": "/pull/6",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/pull/7",
+    "title": "/pull/7",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/pull/8",
+    "title": "/pull/8",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/releases/tag/v0.1.0",
+    "title": "/releases/tag/v0.1.0",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/releases/tag/v0.1.1",
+    "title": "/releases/tag/v0.1.1",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 11,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 594,
+    "uniques": 141
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [
+  {
+   "tag": "v0.1.0",
+   "date": "2026-12-03",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/saysno/releases/tag/v0.1.0"
+  },
+  {
+   "tag": "v0.1.1",
+   "date": "2026-12-05",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/saysno/releases/tag/v0.1.1"
+  }
+ ],
+ "repo": {
+  "full_name": "dyokto/saysno",
+  "owner": "dyokto",
+  "name": "saysno",
+  "private": false,
+  "description": "Explains why AWS or Entra refused your federated OIDC token: every trust check, PASS or FAIL, and the fix.",
+  "html_url": "https://github.com/dyokto/saysno",
+  "language": "Go"
+ },
+ "forks": 0
+}

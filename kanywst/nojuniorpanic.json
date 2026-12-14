@@ -1,0 +1,198 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 61,
+   "uniques": 6
+  },
+  "2026-12-11": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-12": {
+   "count": 4,
+   "uniques": 1
+  },
+  "2026-12-13": {
+   "count": 2,
+   "uniques": 1
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 60,
+   "uniques": 30
+  },
+  "2026-12-11": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-12": {
+   "count": 15,
+   "uniques": 9
+  },
+  "2026-12-13": {
+   "count": 3,
+   "uniques": 3
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 28,
+    "uniques": 6
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/kanywst/nojuniorpanic",
+    "title": "Overview",
+    "count": 40,
+    "uniques": 6
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/commit/814007260d6f394a089e309d39ae1d7c9175dff1",
+    "title": "/commit/814007260d6f394a089e309d39ae1d7c9175dff1",
+    "count": 21,
+    "uniques": 5
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/commits/main",
+    "title": "/commits/main",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/tree/main/src",
+    "title": "/tree/main/src",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/commit/7b843147b8ade605b971b1821cbc75b6f1db035c",
+    "title": "/commit/7b843147b8ade605b971b1821cbc75b6f1db035c",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/tree/main/src/img",
+    "title": "/tree/main/src/img",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 68,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 80,
+    "uniques": 44
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [],
+ "repo": {
+  "full_name": "kanywst/nojuniorpanic",
+  "owner": "kanywst",
+  "name": "nojuniorpanic",
+  "private": false,
+  "description": "Someone junior to you is better at something. That's normal. What you do next is what matters.",
+  "html_url": "https://github.com/kanywst/nojuniorpanic",
+  "language": "JavaScript"
+ },
+ "forks": 0
+}

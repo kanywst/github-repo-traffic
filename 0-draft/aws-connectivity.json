@@ -1,0 +1,222 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-01": {
+   "count": 11,
+   "uniques": 3
+  },
+  "2026-12-02": {
+   "count": 4,
+   "uniques": 4
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-05": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-06": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 6,
+   "uniques": 2
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-11": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-12": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 77,
+   "uniques": 3
+  },
+  "2026-12-01": {
+   "count": 125,
+   "uniques": 13
+  },
+  "2026-12-02": {
+   "count": 169,
+   "uniques": 42
+  },
+  "2026-12-03": {
+   "count": 41,
+   "uniques": 17
+  },
+  "2026-12-04": {
+   "count": 7,
+   "uniques": 7
+  },
+  "2026-12-05": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 53,
+   "uniques": 3
+  },
+  "2026-12-08": {
+   "count": 36,
+   "uniques": 7
+  },
+  "2026-12-09": {
+   "count": 28,
+   "uniques": 15
+  },
+  "2026-12-10": {
+   "count": 6,
+   "uniques": 3
+  },
+  "2026-12-11": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-12": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-13": {
+   "count": 4,
+   "uniques": 4
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/0-draft/aws-connectivity/pulls",
+    "title": "/pulls",
+    "count": 7,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/40",
+    "title": "/pull/40",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-connectivity/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/36",
+    "title": "/pull/36",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/.gitignore",
+    "title": "/blob/main/.gitignore",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/docs/direct-connect/09-monitoring-and-troubleshooting.md",
+    "title": "/blob/main/docs/direct-connect/09-monitoring-and-troubleshooting.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/docs/direct-connect/10-pricing.md",
+    "title": "/blob/main/docs/direct-connect/10-pricing.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/playwright.config.ts",
+    "title": "/blob/main/playwright.config.ts",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 31,
+    "uniques": 11
+   },
+   "clones": {
+    "count": 551,
+    "uniques": 101
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [],
+ "repo": {
+  "full_name": "0-draft/aws-connectivity",
+  "owner": "0-draft",
+  "name": "aws-connectivity",
+  "private": false,
+  "description": "Every way from a corporate network into AWS, drawn as a road map (VPN, Direct Connect, SD-WAN, hubs, PrivateLink, hybrid DNS), plus a Direct Connect deep dive with labs. Bilingual (EN/JA).",
+  "html_url": "https://github.com/0-draft/aws-connectivity",
+  "language": "TypeScript"
+ },
+ "forks": 0
+}

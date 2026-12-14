@@ -1,0 +1,229 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 8,
+   "uniques": 4
+  },
+  "2026-12-05": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-06": {
+   "count": 3,
+   "uniques": 1
+  },
+  "2026-12-07": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-09": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 37,
+   "uniques": 24
+  },
+  "2026-12-04": {
+   "count": 41,
+   "uniques": 25
+  },
+  "2026-12-05": {
+   "count": 112,
+   "uniques": 47
+  },
+  "2026-12-06": {
+   "count": 108,
+   "uniques": 40
+  },
+  "2026-12-07": {
+   "count": 16,
+   "uniques": 8
+  },
+  "2026-12-08": {
+   "count": 5,
+   "uniques": 3
+  },
+  "2026-12-09": {
+   "count": 4,
+   "uniques": 3
+  },
+  "2026-12-10": {
+   "count": 4,
+   "uniques": 3
+  },
+  "2026-12-11": {
+   "count": 7,
+   "uniques": 6
+  },
+  "2026-12-12": {
+   "count": 9,
+   "uniques": 6
+  },
+  "2026-12-13": {
+   "count": 5,
+   "uniques": 4
+  }
+ },
+ "stars": {
+  "2026-12-14": 1
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 13,
+    "uniques": 2
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/kanywst/agentroi",
+    "title": "Overview",
+    "count": 13,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/agentroi/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/pull/5",
+    "title": "/pull/5",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/releases/tag/v0.1.0",
+    "title": "/releases/tag/v0.1.0",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/releases/tag/v0.1.1",
+    "title": "/releases/tag/v0.1.1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/releases/tag/v0.2.0",
+    "title": "/releases/tag/v0.2.0",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 19,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 348,
+    "uniques": 146
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [
+  {
+   "tag": "v0.1.0",
+   "date": "2026-12-03",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/agentroi/releases/tag/v0.1.0"
+  },
+  {
+   "tag": "v0.1.1",
+   "date": "2026-12-04",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/agentroi/releases/tag/v0.1.1"
+  },
+  {
+   "tag": "v0.2.0",
+   "date": "2026-12-05",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/agentroi/releases/tag/v0.2.0"
+  },
+  {
+   "tag": "v0.3.0",
+   "date": "2026-12-06",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/agentroi/releases/tag/v0.3.0"
+  }
+ ],
+ "repo": {
+  "full_name": "kanywst/agentroi",
+  "owner": "kanywst",
+  "name": "agentroi",
+  "private": false,
+  "description": "Are your AI coding-agent subscriptions paying off? Prices your local agent logs at API rates and divides by what you pay.",
+  "html_url": "https://github.com/kanywst/agentroi",
+  "language": "Go"
+ },
+ "forks": 0
+}

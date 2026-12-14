@@ -1,0 +1,222 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 5,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 12,
+   "uniques": 5
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 9,
+   "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-10": {
+   "count": 4,
+   "uniques": 1
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 83,
+   "uniques": 25
+  },
+  "2026-12-01": {
+   "count": 43,
+   "uniques": 18
+  },
+  "2026-12-02": {
+   "count": 216,
+   "uniques": 55
+  },
+  "2026-12-03": {
+   "count": 149,
+   "uniques": 65
+  },
+  "2026-12-04": {
+   "count": 63,
+   "uniques": 23
+  },
+  "2026-12-05": {
+   "count": 85,
+   "uniques": 30
+  },
+  "2026-12-06": {
+   "count": 143,
+   "uniques": 9
+  },
+  "2026-12-07": {
+   "count": 112,
+   "uniques": 28
+  },
+  "2026-12-08": {
+   "count": 100,
+   "uniques": 34
+  },
+  "2026-12-09": {
+   "count": 78,
+   "uniques": 6
+  },
+  "2026-12-10": {
+   "count": 38,
+   "uniques": 14
+  },
+  "2026-12-11": {
+   "count": 111,
+   "uniques": 47
+  },
+  "2026-12-12": {
+   "count": 24,
+   "uniques": 11
+  },
+  "2026-12-13": {
+   "count": 54,
+   "uniques": 18
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 5,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/0-draft/identity-deep-dive/pulls",
+    "title": "/pulls",
+    "count": 9,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/identity-deep-dive",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/141",
+    "title": "/pull/141",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/139",
+    "title": "/pull/139",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/148",
+    "title": "/pull/148",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/136",
+    "title": "/pull/136",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/137",
+    "title": "/pull/137",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/138",
+    "title": "/pull/138",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/140",
+    "title": "/pull/140",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/142",
+    "title": "/pull/142",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 36,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 1299,
+    "uniques": 320
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [],
+ "repo": {
+  "full_name": "0-draft/identity-deep-dive",
+  "owner": "0-draft",
+  "name": "identity-deep-dive",
+  "private": false,
+  "description": "Collect, score, and surface deep-dive candidates across OAuth WG, WIMSE, and OpenID Foundation specs",
+  "html_url": "https://github.com/0-draft/identity-deep-dive",
+  "language": "Python"
+ },
+ "forks": 0
+}

@@ -1,0 +1,271 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 5,
+   "uniques": 1
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 8,
+   "uniques": 4
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 3,
+   "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 17,
+   "uniques": 5
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 12,
+   "uniques": 3
+  },
+  "2026-12-03": {
+   "count": 13,
+   "uniques": 8
+  },
+  "2026-12-04": {
+   "count": 6,
+   "uniques": 6
+  },
+  "2026-12-05": {
+   "count": 65,
+   "uniques": 17
+  },
+  "2026-12-06": {
+   "count": 11,
+   "uniques": 3
+  },
+  "2026-12-07": {
+   "count": 37,
+   "uniques": 10
+  },
+  "2026-12-08": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-09": {
+   "count": 64,
+   "uniques": 15
+  },
+  "2026-12-10": {
+   "count": 17,
+   "uniques": 4
+  },
+  "2026-12-11": {
+   "count": 65,
+   "uniques": 20
+  },
+  "2026-12-12": {
+   "count": 25,
+   "uniques": 6
+  },
+  "2026-12-13": {
+   "count": 15,
+   "uniques": 4
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 6,
+    "uniques": 2
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/kanywst/gitsona",
+    "title": "Overview",
+    "count": 6,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/gitsona/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/gitsona/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/gitsona/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/gitsona/pull/17",
+    "title": "/pull/17",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/gitsona/pull/18",
+    "title": "/pull/18",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/gitsona/pull/19",
+    "title": "/pull/19",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/gitsona/pull/20",
+    "title": "/pull/20",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/gitsona/pull/21",
+    "title": "/pull/21",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/gitsona/pull/22",
+    "title": "/pull/22",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 22,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 350,
+    "uniques": 84
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [
+  {
+   "tag": "v0.1.1",
+   "date": "2026-11-17",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/gitsona/releases/tag/v0.1.1"
+  },
+  {
+   "tag": "v0.1.0",
+   "date": "2026-11-17",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/gitsona/releases/tag/v0.1.0"
+  },
+  {
+   "tag": "v0.2.1",
+   "date": "2026-11-19",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/gitsona/releases/tag/v0.2.1"
+  },
+  {
+   "tag": "v0.2.0",
+   "date": "2026-11-19",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/gitsona/releases/tag/v0.2.0"
+  },
+  {
+   "tag": "v0.1.3",
+   "date": "2026-11-19",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/gitsona/releases/tag/v0.1.3"
+  },
+  {
+   "tag": "v0.1.2",
+   "date": "2026-11-19",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/gitsona/releases/tag/v0.1.2"
+  },
+  {
+   "tag": "v0.2.2",
+   "date": "2026-12-05",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/gitsona/releases/tag/v0.2.2"
+  },
+  {
+   "tag": "v0.3.0",
+   "date": "2026-12-09",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/gitsona/releases/tag/v0.3.0"
+  }
+ ],
+ "repo": {
+  "full_name": "kanywst/gitsona",
+  "owner": "kanywst",
+  "name": "gitsona",
+  "private": false,
+  "description": "Draw your GitHub profile README from what you actually do on GitHub. One command, no hosted service.",
+  "html_url": "https://github.com/kanywst/gitsona",
+  "language": "TypeScript"
+ },
+ "forks": 0
+}

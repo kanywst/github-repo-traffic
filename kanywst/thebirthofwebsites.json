@@ -1,0 +1,222 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-01": {
+   "count": 5,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 8,
+   "uniques": 2
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 12,
+   "uniques": 4
+  },
+  "2026-12-10": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-01": {
+   "count": 52,
+   "uniques": 16
+  },
+  "2026-12-02": {
+   "count": 57,
+   "uniques": 22
+  },
+  "2026-12-03": {
+   "count": 15,
+   "uniques": 9
+  },
+  "2026-12-04": {
+   "count": 4,
+   "uniques": 3
+  },
+  "2026-12-05": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-06": {
+   "count": 14,
+   "uniques": 2
+  },
+  "2026-12-07": {
+   "count": 44,
+   "uniques": 15
+  },
+  "2026-12-08": {
+   "count": 30,
+   "uniques": 17
+  },
+  "2026-12-09": {
+   "count": 143,
+   "uniques": 30
+  },
+  "2026-12-10": {
+   "count": 54,
+   "uniques": 22
+  },
+  "2026-12-11": {
+   "count": 13,
+   "uniques": 8
+  },
+  "2026-12-12": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-13": {
+   "count": 21,
+   "uniques": 4
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 6,
+    "uniques": 2
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/kanywst/thebirthofwebsites/pulls",
+    "title": "/pulls",
+    "count": 8,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/143",
+    "title": "/pull/143",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/150",
+    "title": "/pull/150",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/151",
+    "title": "/pull/151",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/blob/master/README.md",
+    "title": "/blob/master/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/commits/master",
+    "title": "/commits/master",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/commits/master/README.md",
+    "title": "/commits/master/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/136",
+    "title": "/pull/136",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/137",
+    "title": "/pull/137",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 32,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 454,
+    "uniques": 133
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [],
+ "repo": {
+  "full_name": "kanywst/thebirthofwebsites",
+  "owner": "kanywst",
+  "name": "thebirthofwebsites",
+  "private": false,
+  "description": "A visual timeline of IT history, exploring the founding dates and origins of major tech companies, web services, programming languages, and operating systems.",
+  "html_url": "https://github.com/kanywst/thebirthofwebsites",
+  "language": "JavaScript"
+ },
+ "forks": 0
+}

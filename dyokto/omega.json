@@ -1,0 +1,408 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-01": {
+   "count": 5,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 8,
+   "uniques": 3
+  },
+  "2026-12-03": {
+   "count": 21,
+   "uniques": 6
+  },
+  "2026-12-04": {
+   "count": 21,
+   "uniques": 5
+  },
+  "2026-12-05": {
+   "count": 13,
+   "uniques": 3
+  },
+  "2026-12-06": {
+   "count": 4,
+   "uniques": 1
+  },
+  "2026-12-07": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 12,
+   "uniques": 1
+  },
+  "2026-12-09": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-10": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-13": {
+   "count": 1,
+   "uniques": 1
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 128,
+   "uniques": 6
+  },
+  "2026-12-01": {
+   "count": 203,
+   "uniques": 35
+  },
+  "2026-12-02": {
+   "count": 165,
+   "uniques": 65
+  },
+  "2026-12-03": {
+   "count": 287,
+   "uniques": 35
+  },
+  "2026-12-04": {
+   "count": 247,
+   "uniques": 28
+  },
+  "2026-12-05": {
+   "count": 801,
+   "uniques": 62
+  },
+  "2026-12-06": {
+   "count": 44,
+   "uniques": 30
+  },
+  "2026-12-07": {
+   "count": 268,
+   "uniques": 38
+  },
+  "2026-12-08": {
+   "count": 209,
+   "uniques": 21
+  },
+  "2026-12-09": {
+   "count": 173,
+   "uniques": 45
+  },
+  "2026-12-10": {
+   "count": 11,
+   "uniques": 5
+  },
+  "2026-12-11": {
+   "count": 26,
+   "uniques": 19
+  },
+  "2026-12-12": {
+   "count": 7,
+   "uniques": 6
+  },
+  "2026-12-13": {
+   "count": 49,
+   "uniques": 7
+  }
+ },
+ "stars": {
+  "2026-12-14": 3
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 35,
+    "uniques": 7
+   },
+   {
+    "referrer": "Bing",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/dyokto/omega",
+    "title": "Overview",
+    "count": 34,
+    "uniques": 7
+   },
+   {
+    "path": "/dyokto/omega/pulls",
+    "title": "/pulls",
+    "count": 9,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/omega/pull/251",
+    "title": "/pull/251",
+    "count": 6,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/omega/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/omega/pull/280",
+    "title": "/pull/280",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/omega/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/omega/blob/main/docs/policies.md",
+    "title": "/blob/main/docs/policies.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/omega/issues/263",
+    "title": "/issues/263",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/omega/pull/266",
+    "title": "/pull/266",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/omega/commits/main",
+    "title": "/commits/main",
+    "count": 2,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 93,
+    "uniques": 21
+   },
+   "clones": {
+    "count": 2618,
+    "uniques": 365
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [
+  {
+   "tag": "v0.5.0",
+   "date": "2026-09-15",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.5.0"
+  },
+  {
+   "tag": "omega-0.5.0",
+   "date": "2026-09-15",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.5.0"
+  },
+  {
+   "tag": "v0.6.0",
+   "date": "2026-10-07",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.6.0"
+  },
+  {
+   "tag": "omega-0.6.0",
+   "date": "2026-10-07",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.6.0"
+  },
+  {
+   "tag": "v0.8.0",
+   "date": "2026-10-12",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.8.0"
+  },
+  {
+   "tag": "v0.7.0",
+   "date": "2026-10-12",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.7.0"
+  },
+  {
+   "tag": "omega-0.8.0",
+   "date": "2026-10-12",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.8.0"
+  },
+  {
+   "tag": "omega-0.7.0",
+   "date": "2026-10-12",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.7.0"
+  },
+  {
+   "tag": "v0.9.0",
+   "date": "2026-10-14",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.9.0"
+  },
+  {
+   "tag": "omega-0.9.0",
+   "date": "2026-10-14",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.9.0"
+  },
+  {
+   "tag": "v0.10.0",
+   "date": "2026-10-15",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.10.0"
+  },
+  {
+   "tag": "omega-0.10.0",
+   "date": "2026-10-15",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.10.0"
+  },
+  {
+   "tag": "v0.11.0",
+   "date": "2026-10-16",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.11.0"
+  },
+  {
+   "tag": "omega-0.11.0",
+   "date": "2026-10-16",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.11.0"
+  },
+  {
+   "tag": "v0.13.0",
+   "date": "2026-10-18",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.13.0"
+  },
+  {
+   "tag": "v0.12.0",
+   "date": "2026-10-18",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.12.0"
+  },
+  {
+   "tag": "omega-0.13.0",
+   "date": "2026-10-18",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.13.0"
+  },
+  {
+   "tag": "omega-0.12.0",
+   "date": "2026-10-18",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.12.0"
+  },
+  {
+   "tag": "v0.14.0",
+   "date": "2026-10-19",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.14.0"
+  },
+  {
+   "tag": "omega-0.14.0",
+   "date": "2026-10-19",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.14.0"
+  },
+  {
+   "tag": "v0.15.0",
+   "date": "2026-10-21",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.15.0"
+  },
+  {
+   "tag": "omega-0.15.0",
+   "date": "2026-10-21",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.15.0"
+  },
+  {
+   "tag": "v0.15.1",
+   "date": "2026-10-31",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.15.1"
+  },
+  {
+   "tag": "omega-0.15.1",
+   "date": "2026-10-31",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.15.1"
+  },
+  {
+   "tag": "v0.15.2",
+   "date": "2026-11-24",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.15.2"
+  },
+  {
+   "tag": "omega-0.15.2",
+   "date": "2026-11-24",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.15.2"
+  },
+  {
+   "tag": "v0.17.0",
+   "date": "2026-12-05",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.17.0"
+  },
+  {
+   "tag": "v0.16.0",
+   "date": "2026-12-05",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.16.0"
+  },
+  {
+   "tag": "omega-0.17.0",
+   "date": "2026-12-05",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.17.0"
+  },
+  {
+   "tag": "omega-0.16.0",
+   "date": "2026-12-05",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.16.0"
+  }
+ ],
+ "repo": {
+  "full_name": "dyokto/omega",
+  "owner": "dyokto",
+  "name": "omega",
+  "private": false,
+  "description": "SPIFFE-compatible workload identity + OpenID AuthZEN 1.0 authorization in a single Apache-2.0 binary. Cedar PDP, SPIFFE federation, tamper-evident audit log, Kubernetes operator.",
+  "html_url": "https://github.com/dyokto/omega",
+  "language": "Go"
+ },
+ "forks": 2
+}

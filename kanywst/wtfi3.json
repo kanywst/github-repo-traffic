@@ -1,0 +1,294 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 4,
+   "uniques": 1
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 1,
+   "uniques": 1
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 10,
+   "uniques": 7
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 24,
+   "uniques": 13
+  },
+  "2026-12-03": {
+   "count": 15,
+   "uniques": 9
+  },
+  "2026-12-04": {
+   "count": 7,
+   "uniques": 6
+  },
+  "2026-12-05": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-06": {
+   "count": 5,
+   "uniques": 2
+  },
+  "2026-12-07": {
+   "count": 13,
+   "uniques": 7
+  },
+  "2026-12-08": {
+   "count": 7,
+   "uniques": 5
+  },
+  "2026-12-09": {
+   "count": 59,
+   "uniques": 16
+  },
+  "2026-12-10": {
+   "count": 14,
+   "uniques": 6
+  },
+  "2026-12-11": {
+   "count": 3,
+   "uniques": 1
+  },
+  "2026-12-12": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-13": {
+   "count": 9,
+   "uniques": 3
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/kanywst/wtfi3",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/wtfi3/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi3/pull/36",
+    "title": "/pull/36",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi3/pull/42",
+    "title": "/pull/42",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi3/pull/43",
+    "title": "/pull/43",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi3/pull/44",
+    "title": "/pull/44",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi3/pull/46",
+    "title": "/pull/46",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi3/pull/47",
+    "title": "/pull/47",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi3/releases/tag/v0.9.0",
+    "title": "/releases/tag/v0.9.0",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 11,
+    "uniques": 4
+   },
+   "clones": {
+    "count": 172,
+    "uniques": 70
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [
+  {
+   "tag": "v0.4.0",
+   "date": "2026-09-14",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.4.0"
+  },
+  {
+   "tag": "v0.3.0",
+   "date": "2026-09-14",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.3.0"
+  },
+  {
+   "tag": "v0.2.0",
+   "date": "2026-09-14",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.2.0"
+  },
+  {
+   "tag": "v0.1.1",
+   "date": "2026-09-14",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.1.1"
+  },
+  {
+   "tag": "v0.5.0",
+   "date": "2026-09-15",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.5.0"
+  },
+  {
+   "tag": "v0.5.1",
+   "date": "2026-10-07",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.5.1"
+  },
+  {
+   "tag": "v0.7.0",
+   "date": "2026-10-10",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.7.0"
+  },
+  {
+   "tag": "v0.6.0",
+   "date": "2026-10-10",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.6.0"
+  },
+  {
+   "tag": "v0.8.0",
+   "date": "2026-10-25",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.8.0"
+  },
+  {
+   "tag": "v0.7.1",
+   "date": "2026-10-25",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.7.1"
+  },
+  {
+   "tag": "v0.9.0",
+   "date": "2026-11-24",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.9.0"
+  },
+  {
+   "tag": "v0.10.0",
+   "date": "2026-12-09",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.10.0"
+  }
+ ],
+ "repo": {
+  "full_name": "kanywst/wtfi3",
+  "owner": "kanywst",
+  "name": "wtfi3",
+  "private": false,
+  "description": "Visualize who talks to whom on a WiFi network you administer: devices, flows, DNS/TLS SNI hostnames, and live bandwidth. Metadata-only, no payload decryption.",
+  "html_url": "https://github.com/kanywst/wtfi3",
+  "language": "Go"
+ },
+ "forks": 0
+}

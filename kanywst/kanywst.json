@@ -1,0 +1,210 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-05": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 2,
+   "uniques": 2
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 18,
+   "uniques": 11
+  },
+  "2026-12-01": {
+   "count": 7,
+   "uniques": 5
+  },
+  "2026-12-02": {
+   "count": 23,
+   "uniques": 13
+  },
+  "2026-12-03": {
+   "count": 26,
+   "uniques": 15
+  },
+  "2026-12-04": {
+   "count": 9,
+   "uniques": 6
+  },
+  "2026-12-05": {
+   "count": 28,
+   "uniques": 13
+  },
+  "2026-12-06": {
+   "count": 28,
+   "uniques": 16
+  },
+  "2026-12-07": {
+   "count": 9,
+   "uniques": 6
+  },
+  "2026-12-08": {
+   "count": 21,
+   "uniques": 12
+  },
+  "2026-12-09": {
+   "count": 32,
+   "uniques": 16
+  },
+  "2026-12-10": {
+   "count": 11,
+   "uniques": 8
+  },
+  "2026-12-11": {
+   "count": 19,
+   "uniques": 12
+  },
+  "2026-12-12": {
+   "count": 18,
+   "uniques": 13
+  },
+  "2026-12-13": {
+   "count": 11,
+   "uniques": 8
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/kanywst/kanywst/branches",
+    "title": "/branches",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kanywst/pull/75",
+    "title": "/pull/75",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kanywst",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst/edit/main/README.md",
+    "title": "/edit/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst/forks",
+    "title": "/forks",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst/tree/main",
+    "title": "/tree/main",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 10,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 260,
+    "uniques": 105
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [],
+ "repo": {
+  "full_name": "kanywst/kanywst",
+  "owner": "kanywst",
+  "name": "kanywst",
+  "private": false,
+  "description": "My GitHub profile README.",
+  "html_url": "https://github.com/kanywst/kanywst",
+  "language": null
+ },
+ "forks": 0
+}

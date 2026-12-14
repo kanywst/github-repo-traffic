@@ -1,0 +1,229 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 3,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-03": {
+   "count": 7,
+   "uniques": 2
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 6,
+   "uniques": 3
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 22,
+   "uniques": 12
+  },
+  "2026-12-01": {
+   "count": 97,
+   "uniques": 16
+  },
+  "2026-12-02": {
+   "count": 131,
+   "uniques": 22
+  },
+  "2026-12-03": {
+   "count": 38,
+   "uniques": 13
+  },
+  "2026-12-04": {
+   "count": 55,
+   "uniques": 31
+  },
+  "2026-12-05": {
+   "count": 33,
+   "uniques": 6
+  },
+  "2026-12-06": {
+   "count": 36,
+   "uniques": 19
+  },
+  "2026-12-07": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-09": {
+   "count": 10,
+   "uniques": 4
+  },
+  "2026-12-10": {
+   "count": 62,
+   "uniques": 15
+  },
+  "2026-12-11": {
+   "count": 7,
+   "uniques": 5
+  },
+  "2026-12-12": {
+   "count": 59,
+   "uniques": 19
+  },
+  "2026-12-13": {
+   "count": 7,
+   "uniques": 6
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 5,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/kanywst/kanywst.github.io",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pull/87",
+    "title": "/pull/87",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pull/88",
+    "title": "/pull/88",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/commit/5ea550e0be0c0fe3d5a16bebddc5d68cdc55ff93",
+    "title": "/commit/5ea550e0be0c0fe3d5a16bebddc5d68cdc55ff93",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pull/77",
+    "title": "/pull/77",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pull/78",
+    "title": "/pull/78",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pull/83",
+    "title": "/pull/83",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 20,
+    "uniques": 5
+   },
+   "clones": {
+    "count": 562,
+    "uniques": 140
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [
+  {
+   "tag": "v0.1.0",
+   "date": "2026-06-21",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/kanywst.github.io/releases/tag/v0.1.0"
+  }
+ ],
+ "repo": {
+  "full_name": "kanywst/kanywst.github.io",
+  "owner": "kanywst",
+  "name": "kanywst.github.io",
+  "private": false,
+  "description": "Identity, Authorization & Cloud Native Security — a data-driven profile page (selected work, upstream contributions, 0-draft), auto-synced from the GitHub API.",
+  "html_url": "https://github.com/kanywst/kanywst.github.io",
+  "language": "TypeScript"
+ },
+ "forks": 0
+}

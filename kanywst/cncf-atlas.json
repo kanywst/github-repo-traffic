@@ -1,0 +1,204 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 4,
+   "uniques": 2
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 3,
+   "uniques": 1
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 2,
+   "uniques": 1
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 5,
+   "uniques": 3
+  },
+  "2026-12-01": {
+   "count": 15,
+   "uniques": 3
+  },
+  "2026-12-02": {
+   "count": 26,
+   "uniques": 15
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-05": {
+   "count": 5,
+   "uniques": 5
+  },
+  "2026-12-06": {
+   "count": 52,
+   "uniques": 9
+  },
+  "2026-12-07": {
+   "count": 9,
+   "uniques": 7
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-11": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-12": {
+   "count": 9,
+   "uniques": 7
+  },
+  "2026-12-13": {
+   "count": 23,
+   "uniques": 10
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/kanywst/cncf-atlas",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/295",
+    "title": "/pull/295",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/297",
+    "title": "/pull/297",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/issues/141",
+    "title": "/issues/141",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/293",
+    "title": "/pull/293",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/294",
+    "title": "/pull/294",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 12,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 154,
+    "uniques": 59
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [],
+ "repo": {
+  "full_name": "kanywst/cncf-atlas",
+  "owner": "kanywst",
+  "name": "cncf-atlas",
+  "private": false,
+  "description": "A readable map of the cloud native ecosystem: source-read deep-dives (history, architecture, adoption, code internals) for every CNCF Graduated and Incubating project and some Sandbox ones. English and Japanese.",
+  "html_url": "https://github.com/kanywst/cncf-atlas",
+  "language": "JavaScript"
+ },
+ "forks": 0
+}

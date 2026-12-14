@@ -1,0 +1,265 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 9,
+   "uniques": 5
+  },
+  "2026-12-03": {
+   "count": 8,
+   "uniques": 6
+  },
+  "2026-12-04": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-05": {
+   "count": 45,
+   "uniques": 27
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 13,
+   "uniques": 11
+  },
+  "2026-12-10": {
+   "count": 4,
+   "uniques": 1
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 6,
+   "uniques": 4
+  },
+  "2026-12-01": {
+   "count": 154,
+   "uniques": 34
+  },
+  "2026-12-02": {
+   "count": 172,
+   "uniques": 30
+  },
+  "2026-12-03": {
+   "count": 215,
+   "uniques": 25
+  },
+  "2026-12-04": {
+   "count": 246,
+   "uniques": 48
+  },
+  "2026-12-05": {
+   "count": 285,
+   "uniques": 52
+  },
+  "2026-12-06": {
+   "count": 67,
+   "uniques": 26
+  },
+  "2026-12-07": {
+   "count": 32,
+   "uniques": 16
+  },
+  "2026-12-08": {
+   "count": 10,
+   "uniques": 7
+  },
+  "2026-12-09": {
+   "count": 533,
+   "uniques": 26
+  },
+  "2026-12-10": {
+   "count": 318,
+   "uniques": 58
+  },
+  "2026-12-11": {
+   "count": 132,
+   "uniques": 33
+  },
+  "2026-12-12": {
+   "count": 10,
+   "uniques": 5
+  },
+  "2026-12-13": {
+   "count": 3,
+   "uniques": 3
+  }
+ },
+ "stars": {
+  "2026-12-14": 1
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 12,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/dyokto/visado",
+    "title": "Overview",
+    "count": 15,
+    "uniques": 10
+   },
+   {
+    "path": "/dyokto/visado/blob/main/docs/interop.md",
+    "title": "/blob/main/docs/interop.md",
+    "count": 12,
+    "uniques": 12
+   },
+   {
+    "path": "/dyokto/visado/tree/main/conformance",
+    "title": "/tree/main/conformance",
+    "count": 12,
+    "uniques": 12
+   },
+   {
+    "path": "/dyokto/visado/blob/main/docs/interop.md&source=gmail&ust=1796566996944000&sa=E",
+    "title": "/blob/main/docs/interop.md&source=gmail&ust=1796566996944000&sa=E",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/visado/tree/main/conformance&source=gmail&ust=1796566996944000&sa=E",
+    "title": "/tree/main/conformance&source=gmail&ust=1796566996944000&sa=E",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/visado/pull/58",
+    "title": "/pull/58",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/visado/pull/66",
+    "title": "/pull/66",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/pull/60",
+    "title": "/pull/60",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/visado/blob/main/docs/audit.md",
+    "title": "/blob/main/docs/audit.md",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 81,
+    "uniques": 44
+   },
+   "clones": {
+    "count": 2183,
+    "uniques": 310
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [
+  {
+   "tag": "v0.1.0",
+   "date": "2026-11-18",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/visado/releases/tag/v0.1.0"
+  },
+  {
+   "tag": "v0.2.0",
+   "date": "2026-11-19",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/visado/releases/tag/v0.2.0"
+  },
+  {
+   "tag": "v0.3.0",
+   "date": "2026-11-20",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/visado/releases/tag/v0.3.0"
+  },
+  {
+   "tag": "v0.4.0",
+   "date": "2026-11-25",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/visado/releases/tag/v0.4.0"
+  },
+  {
+   "tag": "v0.5.0",
+   "date": "2026-12-04",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/visado/releases/tag/v0.5.0"
+  },
+  {
+   "tag": "v0.5.1",
+   "date": "2026-12-05",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/visado/releases/tag/v0.5.1"
+  },
+  {
+   "tag": "v0.6.0",
+   "date": "2026-12-10",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/visado/releases/tag/v0.6.0"
+  }
+ ],
+ "repo": {
+  "full_name": "dyokto/visado",
+  "owner": "dyokto",
+  "name": "visado",
+  "private": false,
+  "description": "Verify AI agent delegation chains and workload credentials at the enforcement point, ask an AuthZEN PDP, and pass the result downstream as an OAuth Transaction Token.",
+  "html_url": "https://github.com/dyokto/visado",
+  "language": "Rust"
+ },
+ "forks": 1
+}

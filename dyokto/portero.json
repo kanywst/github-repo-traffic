@@ -1,0 +1,235 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-04": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-05": {
+   "count": 26,
+   "uniques": 7
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-10": {
+   "count": 4,
+   "uniques": 1
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 1,
+   "uniques": 1
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 58,
+   "uniques": 20
+  },
+  "2026-12-04": {
+   "count": 51,
+   "uniques": 11
+  },
+  "2026-12-05": {
+   "count": 632,
+   "uniques": 69
+  },
+  "2026-12-06": {
+   "count": 28,
+   "uniques": 16
+  },
+  "2026-12-07": {
+   "count": 15,
+   "uniques": 10
+  },
+  "2026-12-08": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-09": {
+   "count": 113,
+   "uniques": 18
+  },
+  "2026-12-10": {
+   "count": 529,
+   "uniques": 46
+  },
+  "2026-12-11": {
+   "count": 36,
+   "uniques": 17
+  },
+  "2026-12-12": {
+   "count": 68,
+   "uniques": 30
+  },
+  "2026-12-13": {
+   "count": 2,
+   "uniques": 1
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 2
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/dyokto/portero/pulls",
+    "title": "/pulls",
+    "count": 11,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero",
+    "title": "Overview",
+    "count": 6,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/portero/pull/14",
+    "title": "/pull/14",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/pull/13",
+    "title": "/pull/13",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/blob/main/CONTRIBUTING.md",
+    "title": "/blob/main/CONTRIBUTING.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/pull/10",
+    "title": "/pull/10",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/pull/11",
+    "title": "/pull/11",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/pull/17",
+    "title": "/pull/17",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 37,
+    "uniques": 11
+   },
+   "clones": {
+    "count": 1535,
+    "uniques": 215
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [
+  {
+   "tag": "v0.1.0",
+   "date": "2026-12-03",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/portero/releases/tag/v0.1.0"
+  },
+  {
+   "tag": "v0.1.1",
+   "date": "2026-12-05",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/portero/releases/tag/v0.1.1"
+  }
+ ],
+ "repo": {
+  "full_name": "dyokto/portero",
+  "owner": "dyokto",
+  "name": "portero",
+  "private": false,
+  "description": "Policy enforcement point for Envoy, Traefik, nginx and Caddy that asks any OpenID AuthZEN 1.0 PDP, with a decision cache.",
+  "html_url": "https://github.com/dyokto/portero",
+  "language": "Rust"
+ },
+ "forks": 0
+}

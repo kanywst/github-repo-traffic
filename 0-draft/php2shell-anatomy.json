@@ -1,0 +1,185 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-07": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 4,
+   "uniques": 2
+  },
+  "2026-12-01": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-02": {
+   "count": 16,
+   "uniques": 8
+  },
+  "2026-12-03": {
+   "count": 34,
+   "uniques": 19
+  },
+  "2026-12-04": {
+   "count": 22,
+   "uniques": 13
+  },
+  "2026-12-05": {
+   "count": 21,
+   "uniques": 4
+  },
+  "2026-12-06": {
+   "count": 9,
+   "uniques": 4
+  },
+  "2026-12-07": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-09": {
+   "count": 17,
+   "uniques": 9
+  },
+  "2026-12-10": {
+   "count": 18,
+   "uniques": 8
+  },
+  "2026-12-11": {
+   "count": 19,
+   "uniques": 11
+  },
+  "2026-12-12": {
+   "count": 6,
+   "uniques": 5
+  },
+  "2026-12-13": {
+   "count": 7,
+   "uniques": 6
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/0-draft/php2shell-anatomy",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 7
+   },
+   {
+    "path": "/0-draft/php2shell-anatomy/pull/17",
+    "title": "/pull/17",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/php2shell-anatomy/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 10,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 179,
+    "uniques": 67
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [],
+ "repo": {
+  "full_name": "0-draft/php2shell-anatomy",
+  "owner": "0-draft",
+  "name": "php2shell-anatomy",
+  "private": false,
+  "description": "Defensive awareness site dissecting the php2shell PHP zero-day (CVE-2026-109618 / CVE-2026-109619): why it's critical, who's affected, and how to patch in time.",
+  "html_url": "https://github.com/0-draft/php2shell-anatomy",
+  "language": "TypeScript"
+ },
+ "forks": 0
+}

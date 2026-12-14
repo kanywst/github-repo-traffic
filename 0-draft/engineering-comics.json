@@ -1,0 +1,198 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 9,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-03": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-07": {
+   "count": 4,
+   "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 54,
+   "uniques": 4
+  },
+  "2026-12-01": {
+   "count": 66,
+   "uniques": 14
+  },
+  "2026-12-02": {
+   "count": 39,
+   "uniques": 21
+  },
+  "2026-12-03": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-04": {
+   "count": 8,
+   "uniques": 6
+  },
+  "2026-12-05": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 87,
+   "uniques": 3
+  },
+  "2026-12-08": {
+   "count": 12,
+   "uniques": 7
+  },
+  "2026-12-09": {
+   "count": 24,
+   "uniques": 12
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 18,
+   "uniques": 6
+  },
+  "2026-12-12": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-13": {
+   "count": 57,
+   "uniques": 10
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": []
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/0-draft/wtfe2/pulls",
+    "title": "/pulls",
+    "count": 8,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/wtfe2/pull/8",
+    "title": "/pull/8",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/wtfe2",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/wtfe2/pull/10",
+    "title": "/pull/10",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/wtfe2/pull/11",
+    "title": "/pull/11",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/wtfe2/pull/12",
+    "title": "/pull/12",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/wtfe2/pull/7",
+    "title": "/pull/7",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 15,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 369,
+    "uniques": 77
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [],
+ "repo": {
+  "full_name": "0-draft/engineering-comics",
+  "owner": "0-draft",
+  "name": "engineering-comics",
+  "private": false,
+  "description": "WTF, Engineer? — comics about building software, lettered in Japanese where the license allows",
+  "html_url": "https://github.com/0-draft/engineering-comics",
+  "language": "TypeScript"
+ },
+ "forks": 0
+}

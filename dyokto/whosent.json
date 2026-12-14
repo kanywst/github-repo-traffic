@@ -1,0 +1,283 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 3,
+   "uniques": 3
+  },
+  "2026-12-03": {
+   "count": 5,
+   "uniques": 4
+  },
+  "2026-12-04": {
+   "count": 3,
+   "uniques": 1
+  },
+  "2026-12-05": {
+   "count": 9,
+   "uniques": 3
+  },
+  "2026-12-06": {
+   "count": 6,
+   "uniques": 1
+  },
+  "2026-12-07": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-13": {
+   "count": 3,
+   "uniques": 3
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 26,
+   "uniques": 12
+  },
+  "2026-12-01": {
+   "count": 60,
+   "uniques": 24
+  },
+  "2026-12-02": {
+   "count": 124,
+   "uniques": 50
+  },
+  "2026-12-03": {
+   "count": 73,
+   "uniques": 41
+  },
+  "2026-12-04": {
+   "count": 124,
+   "uniques": 34
+  },
+  "2026-12-05": {
+   "count": 77,
+   "uniques": 28
+  },
+  "2026-12-06": {
+   "count": 63,
+   "uniques": 22
+  },
+  "2026-12-07": {
+   "count": 31,
+   "uniques": 12
+  },
+  "2026-12-08": {
+   "count": 16,
+   "uniques": 9
+  },
+  "2026-12-09": {
+   "count": 29,
+   "uniques": 13
+  },
+  "2026-12-10": {
+   "count": 17,
+   "uniques": 10
+  },
+  "2026-12-11": {
+   "count": 27,
+   "uniques": 23
+  },
+  "2026-12-12": {
+   "count": 5,
+   "uniques": 4
+  },
+  "2026-12-13": {
+   "count": 10,
+   "uniques": 6
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 6,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/dyokto/whosent",
+    "title": "Overview",
+    "count": 8,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/whosent/pull/38",
+    "title": "/pull/38",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/pull/47",
+    "title": "/pull/47",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/blob/main/docs/adapters.md",
+    "title": "/blob/main/docs/adapters.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/blob/main/docs/inputs.md",
+    "title": "/blob/main/docs/inputs.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/forks",
+    "title": "/forks",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/issues/42",
+    "title": "/issues/42",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/pull/37",
+    "title": "/pull/37",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 34,
+    "uniques": 15
+   },
+   "clones": {
+    "count": 682,
+    "uniques": 233
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [
+  {
+   "tag": "v0.1.0",
+   "date": "2026-10-11",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.1.0"
+  },
+  {
+   "tag": "v0.3.0",
+   "date": "2026-10-12",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.3.0"
+  },
+  {
+   "tag": "v0.2.2",
+   "date": "2026-10-12",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.2.2"
+  },
+  {
+   "tag": "v0.2.1",
+   "date": "2026-10-12",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.2.1"
+  },
+  {
+   "tag": "v0.2.0",
+   "date": "2026-10-12",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.2.0"
+  },
+  {
+   "tag": "v0.4.0",
+   "date": "2026-10-14",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.4.0"
+  },
+  {
+   "tag": "v0.5.0",
+   "date": "2026-10-29",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.5.0"
+  },
+  {
+   "tag": "v0.4.1",
+   "date": "2026-10-29",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.4.1"
+  },
+  {
+   "tag": "v0.6.0",
+   "date": "2026-11-13",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.6.0"
+  },
+  {
+   "tag": "v0.6.1",
+   "date": "2026-12-01",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.6.1"
+  }
+ ],
+ "repo": {
+  "full_name": "dyokto/whosent",
+  "owner": "dyokto",
+  "name": "whosent",
+  "private": false,
+  "description": "Who sent this agent? A TUI for delegation chains: JWT token exchange (act), Biscuit, UCAN and macaroons. Shows the human at the root, how authority narrows hop by hop, and where trust breaks.",
+  "html_url": "https://github.com/dyokto/whosent",
+  "language": "Go"
+ },
+ "forks": 2
+}

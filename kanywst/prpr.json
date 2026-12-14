@@ -1,0 +1,295 @@
+{
+ "views": {
+  "2026-11-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-01": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-02": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-05": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 12,
+   "uniques": 3
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-11-30": {
+   "count": 34,
+   "uniques": 11
+  },
+  "2026-12-01": {
+   "count": 35,
+   "uniques": 13
+  },
+  "2026-12-02": {
+   "count": 8,
+   "uniques": 5
+  },
+  "2026-12-03": {
+   "count": 4,
+   "uniques": 3
+  },
+  "2026-12-04": {
+   "count": 7,
+   "uniques": 5
+  },
+  "2026-12-05": {
+   "count": 5,
+   "uniques": 4
+  },
+  "2026-12-06": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-07": {
+   "count": 78,
+   "uniques": 22
+  },
+  "2026-12-08": {
+   "count": 26,
+   "uniques": 14
+  },
+  "2026-12-09": {
+   "count": 77,
+   "uniques": 21
+  },
+  "2026-12-10": {
+   "count": 7,
+   "uniques": 4
+  },
+  "2026-12-11": {
+   "count": 12,
+   "uniques": 7
+  },
+  "2026-12-12": {
+   "count": 6,
+   "uniques": 4
+  },
+  "2026-12-13": {
+   "count": 5,
+   "uniques": 4
+  }
+ },
+ "stars": {
+  "2026-12-14": 0
+ },
+ "referrers": {
+  "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 3
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-14": [
+   {
+    "path": "/kanywst/prpr/pull/40",
+    "title": "/pull/40",
+    "count": 7,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/prpr/actions/runs/47855883172/job/146769333732",
+    "title": "/actions/runs/47855883172/job/146769333732",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/pull/39",
+    "title": "/pull/39",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/pull/42",
+    "title": "/pull/42",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/releases/tag/v0.8.0",
+    "title": "/releases/tag/v0.8.0",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-14": {
+   "views": {
+    "count": 16,
+    "uniques": 5
+   },
+   "clones": {
+    "count": 307,
+    "uniques": 100
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-14"
+ ],
+ "since": "2026-12-01",
+ "updated": "2026-12-14",
+ "releases": [
+  {
+   "tag": "v0.1.1",
+   "date": "2026-09-15",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.1.1"
+  },
+  {
+   "tag": "v0.1.0",
+   "date": "2026-09-15",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.1.0"
+  },
+  {
+   "tag": "v0.2.0",
+   "date": "2026-09-23",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.2.0"
+  },
+  {
+   "tag": "v0.3.0",
+   "date": "2026-09-24",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.3.0"
+  },
+  {
+   "tag": "v0.3.1",
+   "date": "2026-10-04",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.3.1"
+  },
+  {
+   "tag": "v0.3.2",
+   "date": "2026-10-07",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.3.2"
+  },
+  {
+   "tag": "v0.4.0",
+   "date": "2026-10-10",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.4.0"
+  },
+  {
+   "tag": "v0.3.3",
+   "date": "2026-10-10",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.3.3"
+  },
+  {
+   "tag": "v0.5.0",
+   "date": "2026-10-25",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.5.0"
+  },
+  {
+   "tag": "v0.4.1",
+   "date": "2026-10-25",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.4.1"
+  },
+  {
+   "tag": "v0.6.0",
+   "date": "2026-11-09",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.6.0"
+  },
+  {
+   "tag": "v0.7.0",
+   "date": "2026-11-24",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.7.0"
+  },
+  {
+   "tag": "v0.6.1",
+   "date": "2026-11-24",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.6.1"
+  },
+  {
+   "tag": "v0.8.0",
+   "date": "2026-12-09",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/prpr/releases/tag/v0.8.0"
+  }
+ ],
+ "repo": {
+  "full_name": "kanywst/prpr",
+  "owner": "kanywst",
+  "name": "prpr",
+  "private": false,
+  "description": "A TUI that gathers every open GitHub PR you can see into one list — enter to open it, and it disappears once it merges.",
+  "html_url": "https://github.com/kanywst/prpr",
+  "language": "Go"
+ },
+ "forks": 0
+}
