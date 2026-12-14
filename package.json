@@ -1,0 +1,10 @@
+{
+  "name": "repo-traffic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/sample.mjs && DATA_DIR=sample OUT_DIR=preview node scripts/build.mjs && python3 -m http.server 8765 -d preview"
+  }
+}

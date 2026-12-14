@@ -1,0 +1,87 @@
+name: Collect traffic
+
+on:
+  schedule:
+    - cron: "40 23 * * *" # daily, near the end of the UTC day GitHub buckets traffic by
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "scripts/build.mjs", ".github/workflows/collect.yml"]
+
+concurrency:
+  group: traffic
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# History lives on the `data` branch, mounted at ./data, so main stays code-only
+# and a copy made with "Use this template" starts with an empty history.
+jobs:
+  collect:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Mount data branch
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth=1 origin data
+            git worktree add -B data data FETCH_HEAD
+          else
+            git worktree add --orphan -b data data
+          fi
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Collect
+        run: node scripts/collect.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+          OWNERS: ${{ vars.OWNERS }}
+          EXCLUDE: ${{ vars.EXCLUDE }}
+          INCLUDE_PRIVATE: ${{ vars.INCLUDE_PRIVATE }}
+          INCLUDE_FORKS: ${{ vars.INCLUDE_FORKS }}
+      - name: Commit data
+        working-directory: data
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          git add -A .
+          git diff --cached --quiet || git commit -m "chore(data): collect traffic $(date -u +%F)"
+          git push origin data
+
+  deploy:
+    needs: collect
+    if: always() && (needs.collect.result == 'success' || needs.collect.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Mount data branch
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth=1 origin data
+            git worktree add --detach data FETCH_HEAD
+          else
+            mkdir data
+          fi
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node scripts/build.mjs
+        env:
+          INCLUDE_PRIVATE: ${{ vars.INCLUDE_PRIVATE }}
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v5
