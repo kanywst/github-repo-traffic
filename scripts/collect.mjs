@@ -255,38 +255,55 @@ async function collect(repo) {
 // file, delete what must not stay published (gone, or private while private repos
 // are off), and leave the rest for build.mjs to skip (it publishes only `active`).
 async function reconcile(selectedRepos) {
+  for (const file of await dataFiles()) {
+    try {
+      await reconcileFile(file, selectedRepos);
+    } catch (e) {
+      console.warn(`reconcile ${file}: ${e.message}`); // never lose this run's collection over one file
+    }
+  }
+}
+
+async function reconcileFile(file, selectedRepos) {
   const byName = new Map(selectedRepos.map((r) => [r.full_name, r]));
   const byId = new Map(selectedRepos.map((r) => [r.id, r]));
-  for (const file of await dataFiles()) {
-    let rec;
+  let rec;
+  try {
+    rec = JSON.parse(await readFile(file, "utf8"));
+  } catch {
+    return; // unreadable: collect() reports it if the repo is still selected
+  }
+  const name = rec.repo?.full_name;
+  if (!name) return;
+  // Same name and (when known) same id: this file belongs to a selected repo.
+  // A different id means the old repo moved away and a new one took its name.
+  const same = byName.get(name);
+  if (same && (!rec.repo.id || same.id === rec.repo.id)) return;
+  let live = rec.repo.id ? byId.get(rec.repo.id) : null;
+  if (!live) {
     try {
-      rec = JSON.parse(await readFile(file, "utf8"));
-    } catch {
-      continue; // unreadable: collect() reports it if the repo is still selected
-    }
-    const name = rec.repo?.full_name;
-    if (!name || byName.has(name)) continue;
-    let live = rec.repo.id ? byId.get(rec.repo.id) : null;
-    if (!live) {
-      try {
-        live = (await gh(`/repos/${name}`)).body; // follows rename/transfer redirects
-      } catch (e) {
-        if (e.status === 404) {
-          await rm(file);
-          console.log(`removed ${name} (gone or not visible to this token)`);
-        }
-        continue; // 5xx / rate limit: leave it for the next run
+      live = (await gh(`/repos/${name}`)).body; // follows rename/transfer redirects
+    } catch (e) {
+      if (e.status === 404) {
+        await rm(file);
+        console.log(`removed ${name} (gone or not visible to this token)`);
       }
+      return; // 5xx / rate limit: leave it for the next run
     }
-    if (live.private && !INCLUDE_PRIVATE) {
-      await rm(file);
-      console.log(`removed ${name} (now private)`);
-    } else if (live.full_name !== name && byName.has(live.full_name)) {
-      const target = fileFor(live.full_name);
-      await writeRec(target, mergeRec(await readRec(target), rec));
-      await rm(file);
-      console.log(`merged ${name} -> ${live.full_name}`);
-    }
+  }
+  if (same && live.id === same.id) {
+    // The old repo is out of scope and its name now belongs to another repo:
+    // its history must not be merged into the newcomer's.
+    await rm(file);
+    console.log(`removed ${name} (old history; the name now belongs to another repo)`);
+  } else if (live.private && !INCLUDE_PRIVATE) {
+    await rm(file);
+    console.log(`removed ${name} (now private)`);
+  } else if (live.full_name !== name && byName.has(live.full_name)) {
+    const target = fileFor(live.full_name);
+    await writeRec(target, mergeRec(await readRec(target), rec));
+    await rm(file);
+    console.log(`merged ${name} -> ${live.full_name}`);
   }
 }
 
@@ -303,9 +320,15 @@ if (INCLUDE_PRIVATE && process.env.GITHUB_REPOSITORY) {
 const viewer = await gh("/user")
   .then(({ body }) => ({ login: body.login, name: body.name, avatar_url: body.avatar_url, html_url: body.html_url }))
   .catch(() => null);
+if (!OWNERS_RAW.length && !viewer) {
+  console.error("GET /user failed, so the token owner (the default OWNERS) is unknown. Set OWNERS or rerun.");
+  process.exit(1);
+}
 const owners = OWNERS_RAW.includes("*") ? null : OWNERS_RAW.length ? OWNERS_RAW : viewer ? [viewer.login.toLowerCase()] : [];
 const repos = await listRepos(owners);
 console.log(`collecting ${repos.length} repos`);
+// Renames first, so a new repo that took an old name never inherits the old history.
+await reconcile(repos);
 let failed = 0;
 const errors = [];
 // Small worker pool: traffic endpoints are cheap but secondary rate limits bite on bursts.
@@ -324,16 +347,14 @@ await Promise.all(
     }
   }),
 );
-await reconcile(repos);
 errors.sort((a, b) => a.repo.localeCompare(b.repo));
 await mkdir(DATA_DIR, { recursive: true });
-await writeFile(
-  path.join(DATA_DIR, "_status.json"),
-  JSON.stringify(
-    { collected: utcDay(), viewer, repos: repos.length, active: repos.map((r) => r.full_name).sort(), errors },
-    null,
-    1,
-  ) + "\n",
-);
+await writeRec(path.join(DATA_DIR, "_status.json"), {
+  collected: utcDay(),
+  viewer,
+  repos: repos.length,
+  active: repos.map((r) => r.full_name).sort(),
+  errors,
+});
 console.log(`done: ${repos.length - failed} ok, ${failed} failed`);
 if (repos.length && failed === repos.length) process.exit(1);
