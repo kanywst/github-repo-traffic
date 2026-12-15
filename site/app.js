@@ -41,11 +41,24 @@ const dateRange = (a, b) => {
   for (let d = a; d <= b; d = addDays(d, 1)) out.push(d);
   return out;
 };
+// localStorage throws when site data is blocked; a preference must never break the page
+const pref = {
+  get: (k) => {
+    try {
+      return localStorage.getItem(k);
+    } catch {
+      return null;
+    }
+  },
+  set: (k, v) => {
+    try {
+      localStorage.setItem(k, v);
+    } catch {}
+  },
+};
 const weekStart = (d) => addDays(d, -((toDate(d).getUTCDay() + 6) % 7));
 const sum = (arr) => arr.reduce((a, v) => a + (v ?? 0), 0);
 const maxOf = (arr, floor = -Infinity) => arr.reduce((m, v) => (v != null && v > m ? v : m), floor);
-// like sum, but "nothing collected" stays null instead of reading as 0
-const sumOrNull = (arr) => (hasAny(arr) ? sum(arr) : null);
 const hasAny = (arr) => arr.some((v) => v != null);
 const median = (a) => {
   const s = [...a].sort((x, y) => x - y);
@@ -280,7 +293,8 @@ function lineChart(host, opts) {
       }
       const seg = `${x(i).toFixed(1)},${y(b).toFixed(1)}`;
       const from = `M${x(i - 1).toFixed(1)},${y(a).toFixed(1)}`;
-      if (dashed[i] || dashed[i - 1]) {
+      const sd = s.dashed ?? dashed;
+      if (sd[i] || sd[i - 1]) {
         dashD += `${from}L${seg}`;
         pen = false;
       } else {
@@ -335,7 +349,7 @@ function lineChart(host, opts) {
   const hl = sv("path", { fill: "none", stroke: cssVar("--text-primary"), "stroke-width": 2.5, "stroke-linejoin": "round", visibility: "hidden" });
   svg.append(hl, hair, ...dots);
   const hit = sv("rect", {
-    x: m.l - half, y: 0, width: pw + 2 * half, height: H, fill: "transparent", tabindex: 0,
+    x: m.l - half, y: 0, width: pw + 2 * half, height: H, fill: "transparent", tabindex: 0, "data-fk": `chart:${csv}`,
     role: "img", "aria-roledescription": "chart", "aria-label": `${name}: use left and right arrow keys to read values; full values are in the Table below`,
   });
   svg.append(hit);
@@ -447,7 +461,7 @@ function lineChart(host, opts) {
     table.append(tr);
   }
   wrap.append(table);
-  const dl = el("button", { type: "button", class: "ghostbtn small" }, "Download CSV");
+  const dl = el("button", { type: "button", class: "ghostbtn small", "data-fk": `csv:${csv}` }, "Download CSV");
   dl.addEventListener("click", () =>
     downloadCSV(`${csv || "chart"}.csv`, [
       [weekly ? "week" : "date", ...series.map((s) => s.name)],
@@ -459,20 +473,20 @@ function lineChart(host, opts) {
 }
 
 // One small chart per repo, all on the same x range; nothing folded away.
-function renderMultiples(per, B, labels, weekly, dashed = []) {
+function renderMultiples(per, B, labels, weekly, dashedFor) {
   const host = $("#multiples");
   host.replaceChildren();
   host.closest(".card").hidden = per.length < 2;
   if (per.length < 2) return;
   const rows = per
-    .map((p) => ({ p, vals: B(p.views).values }))
+    .map((p) => ({ p, vals: B(p.views).values, dashed: dashedFor(p.views) }))
     .sort((a, b) => b.p.tot.views - a.p.tot.views || a.p.r.full_name.localeCompare(b.p.r.full_name));
   const sharedMax = maxOf(rows.map((r) => maxOf(r.vals, 1)), 1);
   $("#multiples-hint").textContent = `views · ${rows.length} repos · ${state.scale === "shared" ? "shared" : "own"} y-scale`;
   const W = 200;
   const H = 44;
   const n = labels.length;
-  for (const { p, vals } of rows) {
+  for (const { p, vals, dashed } of rows) {
     const max = state.scale === "shared" ? sharedMax : maxOf(vals, 1);
     const x = (i) => (n === 1 ? W / 2 : (i * W) / (n - 1));
     const y = (v) => H - 1 - (v / max) * (H - 3);
@@ -655,7 +669,7 @@ function renderAll() {
   const uncovered = cov.map((n) => n === 0);
   // a day is incomplete if it is still being counted or only some repos were collected
   const dayIncomplete = cov.map((n, i) => (n > 0 && n < M) || (partial && i === N - 1));
-  // previous period counts as complete only if every selected repo was collected through all of it
+  // deltas pair day j with day j-shift, only where both were collected (see p.cmp)
   const cmpTotal = (k) => {
     const xs = per.map((p) => p.cmp[k]).filter(Boolean);
     return xs.length ? [sum(xs.map((x) => x[0])), sum(xs.map((x) => x[1]))] : null;
@@ -712,6 +726,9 @@ function renderAll() {
     : [];
   const ub = vb.groups.map((g) => g.every((i) => uncovered[i]));
   const dashed = vb.groups.map((g, b) => !ub[b] && ((weekly && g.length < 7) || g.some((i) => dayIncomplete[i] || uncovered[i])));
+  // one repo's own line: dashed where its bucket is partial or it missed a day
+  const dashedFor = (vals) =>
+    vb.groups.map((g) => g.some((i) => vals[i] != null) && ((weekly && g.length < 7) || g.some((i) => vals[i] == null) || (partial && g.includes(N - 1))));
   const notes = vb.groups.map((g) => {
     const out = [];
     if (weekly && g.length < 7) out.push(`${g.length} of 7 days`);
@@ -767,7 +784,7 @@ function renderAll() {
   const top = byRank.filter((p) => rank(p) < TOP_REPOS);
   const byRepo = [
     ...byRank.filter((p) => rank(p) >= TOP_REPOS && p.tot.views > 0).map((p) => ({ name: label(p), color: ghost, context: true, values: B(p.views).values })),
-    ...top.map((p) => ({ name: label(p), color: c(colorOf(p.r)), values: B(p.views).values })),
+    ...top.map((p) => ({ name: label(p), color: c(colorOf(p.r)), values: B(p.views).values, dashed: dashedFor(p.views) })),
   ];
   $("#chart-byrepo").hidden = !!state.repo;
   if (!state.repo)
@@ -780,7 +797,7 @@ function renderAll() {
     series: [{ name: "Stars", color: c(PALETTE[0]), values: st.values }],
   });
 
-  renderMultiples(per, B, vb.labels, weekly, dashed);
+  renderMultiples(per, B, vb.labels, weekly, dashedFor);
   renderInsights(per, spk, repos, dates);
   renderTable(per, B);
   // "since" only means something for entries that appeared after collection began
@@ -814,10 +831,13 @@ function renderPeriod(dates) {
   const { start } = windowFor(state.days, state.offset + 1);
   const prevOff = !state.days || addDays(start, state.days - 1) < FIRST;
   const nextOff = !state.days || state.offset === 0;
-  for (const [id, off, other] of [["#prev", prevOff, "#next"], ["#next", nextOff, "#prev"]]) {
-    const b = $(id);
-    if (off && document.activeElement === b) $(other).disabled ? $("#period-label").focus() : $(other).focus();
-    b.disabled = off;
+  const had = document.activeElement;
+  $("#prev").disabled = prevOff;
+  $("#next").disabled = nextOff;
+  // a button that just got disabled drops focus; hand it to the other one, else the label
+  if ((had === $("#prev") && prevOff) || (had === $("#next") && nextOff)) {
+    const other = had === $("#prev") ? $("#next") : $("#prev");
+    (other.disabled ? $("#period-label") : other).focus();
   }
 }
 
@@ -1024,7 +1044,7 @@ function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
   Object.assign(state, DEFAULTS);
   if (p.has("days")) state.days = RANGES.includes(Number(p.get("days"))) ? Number(p.get("days")) : DEFAULTS.days;
-  const maxOffset = state.days && FIRST ? Math.ceil((Date.parse(LAST) - Date.parse(FIRST)) / DAY_MS / state.days) : 0;
+  const maxOffset = state.days && FIRST ? Math.floor((Date.parse(LAST) - Date.parse(FIRST)) / DAY_MS / state.days) : 0;
   state.offset = Math.min(maxOffset, Math.max(0, Math.trunc(Number(p.get("offset")) || 0)));
   state.owner = p.get("owner") || "";
   state.repo = p.get("repo") || "";
@@ -1094,7 +1114,7 @@ function bindKeys() {
     if (e.metaKey || e.ctrlKey || e.altKey || $("#help").open) return;
     const k = e.key.toLowerCase();
     // Esc and ? always work; single-character shortcuts can be turned off (WCAG 2.1.4)
-    if (k !== "escape" && k !== "?" && localStorage.getItem("shortcuts") === "off") return;
+    if (k !== "escape" && k !== "?" && pref.get("shortcuts") === "off") return;
     if (e.target.closest?.("input:not([type=checkbox]),select,textarea,[contenteditable]")) return;
     // arrows belong to whatever control has focus; they page periods only from the page itself
     if ((k === "arrowleft" || k === "arrowright") && e.target !== document.body) return;
@@ -1183,8 +1203,8 @@ async function main() {
   $("#clear").addEventListener("click", clearFilters);
   $("#help-open").addEventListener("click", () => $("#help").showModal());
   const sc = $("#shortcuts-on");
-  sc.checked = localStorage.getItem("shortcuts") !== "off";
-  sc.addEventListener("change", () => localStorage.setItem("shortcuts", sc.checked ? "on" : "off"));
+  sc.checked = pref.get("shortcuts") !== "off";
+  sc.addEventListener("change", () => pref.set("shortcuts", sc.checked ? "on" : "off"));
   addEventListener("hashchange", () => {
     readHash();
     syncControls();
