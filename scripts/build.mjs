@@ -97,14 +97,13 @@ for await (const file of walk(DATA_DIR)) {
 repos.sort((a, b) => a.full_name.localeCompare(b.full_name));
 
 // Only fields that describe what is published; never the active list or the
-// errors of repos this build does not publish (they may name private repos).
-const shown = new Set(repos.map((r) => r.full_name));
+// errors of repos outside the last collection's scope.
 const status = raw
   ? {
       collected: raw.collected,
       viewer: raw.viewer ?? null,
       repos: repos.length,
-      errors: (Array.isArray(raw.errors) ? raw.errors : []).filter((e) => !e.private && (!active || shown.has(e.repo) || active.has(e.repo))),
+      errors: (Array.isArray(raw.errors) ? raw.errors : []).filter((e) => (INCLUDE_PRIVATE || !e.private) && (!active || active.has(e.repo))),
     }
   : null;
 
