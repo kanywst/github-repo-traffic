@@ -42,8 +42,10 @@ const dateRange = (a, b) => {
   return out;
 };
 // localStorage throws when site data is blocked; a preference must never break the page
+const prefMem = new Map(); // this visit's choices, kept when storage is blocked
 const pref = {
   get: (k) => {
+    if (prefMem.has(k)) return prefMem.get(k);
     try {
       return localStorage.getItem(k);
     } catch {
@@ -51,6 +53,7 @@ const pref = {
     }
   },
   set: (k, v) => {
+    prefMem.set(k, v);
     try {
       localStorage.setItem(k, v);
     } catch {}
@@ -163,12 +166,15 @@ function niceScale(max) {
 
 let chartSeq = 0;
 /**
- * opts: labels, series[{name,color,values,ghost?,context?,dates?}], weekly,
+ * opts: labels, series[{name,color,values,ghost?,context?,dates?,dashed?}] (dashed? overrides the chart-wide dashed for that line), weekly,
  * dashed[bool] (bucket incomplete: partial day/week or not every repo collected),
  * notes[string] (tooltip note per bucket), uncovered[bool], marks[{i,kind,text}], csv, name
  */
+const openTables = new Set(); // a re-render keeps each chart's Table as the user left it
 function lineChart(host, opts) {
   const { labels, series, weekly, dashed = [], notes = [], uncovered = [], marks = [], csv, name = "Chart" } = opts;
+  // the toggle event lands a task later, so also read the open state off the DOM being replaced
+  if (host.querySelector("details.tableview")?.open) openTables.add(csv);
   host.replaceChildren();
   if (!labels.length || !series.some((s) => hasAny(s.values))) {
     const msg = uncovered.length && uncovered.every(Boolean) ? "Not collected yet for this range" : "No traffic in this range";
@@ -448,7 +454,9 @@ function lineChart(host, opts) {
 
   // table view + CSV: every plotted value without hovering
   const det = el("details", { class: "tableview" });
-  const sum_ = el("summary", {}, "Table");
+  det.open = openTables.has(csv);
+  det.addEventListener("toggle", () => (det.open ? openTables.add(csv) : openTables.delete(csv)));
+  const sum_ = el("summary", { "data-fk": `table:${csv}` }, "Table");
   det.append(sum_);
   const wrap = el("div", { class: "tablewrap" });
   const table = el("table");
