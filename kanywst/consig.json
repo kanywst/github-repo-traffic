@@ -191,7 +191,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -202,13 +202,22 @@
   }
  ],
  "repo": {
+  "id": 1485044006,
   "full_name": "kanywst/consig",
   "owner": "kanywst",
   "name": "consig",
   "private": false,
+  "fork": false,
   "description": "An advisor that listens to your calls, meetings and videos on macOS and fact-checks what is said, live, with Claude Code",
   "html_url": "https://github.com/kanywst/consig",
   "language": "Swift"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

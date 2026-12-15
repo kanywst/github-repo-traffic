@@ -287,7 +287,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -352,13 +352,22 @@
   }
  ],
  "repo": {
+  "id": 1413317351,
   "full_name": "dyokto/whosent",
   "owner": "dyokto",
   "name": "whosent",
   "private": false,
+  "fork": false,
   "description": "Who sent this agent? A TUI for delegation chains: JWT token exchange (act), Biscuit, UCAN and macaroons. Shows the human at the root, how authority narrows hop by hop, and where trust breaks.",
   "html_url": "https://github.com/dyokto/whosent",
   "language": "Go"
  },
- "forks": 2
+ "forks": 2,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

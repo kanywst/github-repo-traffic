@@ -307,7 +307,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -408,13 +408,22 @@
   }
  ],
  "repo": {
+  "id": 1268424025,
   "full_name": "kanywst/a2acode",
   "owner": "kanywst",
   "name": "a2acode",
   "private": false,
+  "fork": false,
   "description": "Serve any ACP coding agent — Claude Code, Codex, opencode — over the A2A protocol, with tool progress, file diffs, and permission prompts preserved.",
   "html_url": "https://github.com/kanywst/a2acode",
   "language": "Python"
  },
- "forks": 3
+ "forks": 3,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

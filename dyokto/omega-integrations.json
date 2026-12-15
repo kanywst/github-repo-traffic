@@ -165,13 +165,22 @@
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1496414057,
   "full_name": "dyokto/omega-integrations",
   "owner": "dyokto",
   "name": "omega-integrations",
   "private": false,
+  "fork": false,
   "description": "Reference manifests and small adapters that connect Omega to service meshes, gateways and other Kubernetes tools.",
   "html_url": "https://github.com/dyokto/omega-integrations",
-  "language": null
+  "language": "Shell"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-12-01",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

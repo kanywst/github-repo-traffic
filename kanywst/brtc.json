@@ -261,7 +261,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -386,13 +386,22 @@
   }
  ],
  "repo": {
+  "id": 1175736564,
   "full_name": "kanywst/brtc",
   "owner": "kanywst",
   "name": "brtc",
   "private": false,
+  "fork": false,
   "description": "Cost calculator for offline password brute-force attacks: time + USD per GPU profile, with a CI gatekeeper.",
   "html_url": "https://github.com/kanywst/brtc",
   "language": "Go"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

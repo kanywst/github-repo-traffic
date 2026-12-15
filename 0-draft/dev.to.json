@@ -287,17 +287,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1130319996,
   "full_name": "0-draft/dev.to",
   "owner": "0-draft",
   "name": "dev.to",
   "private": false,
+  "fork": false,
   "description": "Dev.to Articles Management",
   "html_url": "https://github.com/0-draft/dev.to",
   "language": "D2"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

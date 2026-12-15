@@ -275,17 +275,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1447367296,
   "full_name": "0-draft/why-hackers-dont-get-caught",
   "owner": "0-draft",
   "name": "why-hackers-dont-get-caught",
   "private": false,
+  "fork": false,
   "description": "Why hackers don't get caught: how attackers hide, layer by layer, why so many named attackers stay out of reach, and the one layer that gave away those who were caught. Visual explainer, EN/JA, every claim sourced.",
   "html_url": "https://github.com/0-draft/why-hackers-dont-get-caught",
   "language": "Astro"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

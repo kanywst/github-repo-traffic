@@ -287,17 +287,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1479448510,
   "full_name": "dyokto/.github",
   "owner": "dyokto",
   "name": ".github",
   "private": false,
+  "fork": false,
   "description": "Dyokto organization profile, shared rules and brand",
   "html_url": "https://github.com/dyokto/.github",
   "language": "JavaScript"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

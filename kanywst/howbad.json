@@ -263,7 +263,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -304,13 +304,22 @@
   }
  ],
  "repo": {
+  "id": 1415648317,
   "full_name": "kanywst/howbad",
   "owner": "kanywst",
   "name": "howbad",
   "private": false,
+  "fork": false,
   "description": "If a coding agent on your machine got prompt-injected right now, how bad would it be? Finds the credentials it could use and asks each provider what they can do.",
   "html_url": "https://github.com/kanywst/howbad",
   "language": "Go"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

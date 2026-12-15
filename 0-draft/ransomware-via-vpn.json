@@ -287,17 +287,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1433238154,
   "full_name": "0-draft/ransomware-via-vpn",
   "owner": "0-draft",
   "name": "ransomware-via-vpn",
   "private": false,
+  "fork": false,
   "description": "Why VPN appliances are the main way ransomware gets into Japanese organizations (61 of 92 known entry routes in 2025, NPA): statistics, real cases, 31 exploited VPN flaws. EN / 日本語.",
   "html_url": "https://github.com/0-draft/ransomware-via-vpn",
   "language": "Astro"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

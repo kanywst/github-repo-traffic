@@ -239,17 +239,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1458093943,
   "full_name": "0-draft/engineering-comics",
   "owner": "0-draft",
   "name": "engineering-comics",
   "private": false,
+  "fork": false,
   "description": "WTF, Engineer? — comics about building software, lettered in Japanese where the license allows",
   "html_url": "https://github.com/0-draft/engineering-comics",
   "language": "TypeScript"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

@@ -251,17 +251,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1276065063,
   "full_name": "kanywst/cncf-atlas",
   "owner": "kanywst",
   "name": "cncf-atlas",
   "private": false,
+  "fork": false,
   "description": "A readable map of the cloud native ecosystem: source-read deep-dives (history, architecture, adoption, code internals) for every CNCF Graduated and Incubating project and some Sandbox ones. English and Japanese.",
   "html_url": "https://github.com/kanywst/cncf-atlas",
   "language": "JavaScript"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

@@ -179,17 +179,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1220023108,
   "full_name": "0-draft/.github",
   "owner": "0-draft",
   "name": ".github",
   "private": false,
+  "fork": false,
   "description": null,
   "html_url": "https://github.com/0-draft/.github",
   "language": null
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

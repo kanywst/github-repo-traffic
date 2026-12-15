@@ -317,7 +317,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -406,13 +406,22 @@
   }
  ],
  "repo": {
+  "id": 1304218879,
   "full_name": "kanywst/wtfi2",
   "owner": "kanywst",
   "name": "wtfi2",
   "private": false,
+  "fork": false,
   "description": "Live, visual network-path diagnostic that pinpoints exactly where your Wi-Fi connection dies — and how to fix it. Rust + ratatui TUI.",
   "html_url": "https://github.com/kanywst/wtfi2",
   "language": "Rust"
  },
- "forks": 3
+ "forks": 3,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

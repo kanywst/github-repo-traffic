@@ -275,7 +275,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -310,13 +310,22 @@
   }
  ],
  "repo": {
+  "id": 1445220622,
   "full_name": "kanywst/chonk",
   "owner": "kanywst",
   "name": "chonk",
   "private": false,
+  "fork": false,
   "description": "See what is eating your disk, why it exists, and the right way to get it back. A TUI that groups every byte by owner and reclaims with each owner's own command.",
   "html_url": "https://github.com/kanywst/chonk",
   "language": "Go"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

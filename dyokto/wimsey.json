@@ -307,7 +307,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -402,13 +402,22 @@
   }
  ],
  "repo": {
+  "id": 1284082295,
   "full_name": "dyokto/wimsey",
   "owner": "dyokto",
   "name": "wimsey",
   "private": false,
+  "fork": false,
   "description": "A vendor-neutral WIMSE (Workload Identity in Multi System Environments) reference implementation in Rust — WIT, WPT, RFC 9421 HTTP signatures, and mTLS/WIC.",
   "html_url": "https://github.com/dyokto/wimsey",
   "language": "Rust"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

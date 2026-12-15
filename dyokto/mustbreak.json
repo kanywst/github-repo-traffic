@@ -287,7 +287,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -316,13 +316,22 @@
   }
  ],
  "repo": {
+  "id": 1481418224,
   "full_name": "dyokto/mustbreak",
   "owner": "dyokto",
   "name": "mustbreak",
   "private": false,
+  "fork": false,
   "description": "Negative tests for OAuth, MCP authorization, ID-JAG and AuthZEN implementations",
   "html_url": "https://github.com/dyokto/mustbreak",
   "language": "Go"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

@@ -165,13 +165,22 @@
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1496470113,
   "full_name": "dyokto/omega-java",
   "owner": "dyokto",
   "name": "omega-java",
   "private": false,
+  "fork": false,
   "description": "Java client for omega: AuthZEN 1.0 access decisions and SPIFFE X.509-SVIDs from omega agent",
   "html_url": "https://github.com/dyokto/omega-java",
   "language": "Java"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-12-01",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

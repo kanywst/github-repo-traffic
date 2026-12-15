@@ -263,7 +263,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -352,13 +352,22 @@
   }
  ],
  "repo": {
+  "id": 1369814070,
   "full_name": "kanywst/prpr",
   "owner": "kanywst",
   "name": "prpr",
   "private": false,
+  "fork": false,
   "description": "A TUI that gathers every open GitHub PR you can see into one list — enter to open it, and it disappears once it merges.",
   "html_url": "https://github.com/kanywst/prpr",
   "language": "Go"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

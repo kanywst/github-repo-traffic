@@ -287,7 +287,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -304,13 +304,22 @@
   }
  ],
  "repo": {
+  "id": 1482762888,
   "full_name": "dyokto/portero",
   "owner": "dyokto",
   "name": "portero",
   "private": false,
+  "fork": false,
   "description": "Policy enforcement point for Envoy, Traefik, nginx and Caddy that asks any OpenID AuthZEN 1.0 PDP, with a decision cache.",
   "html_url": "https://github.com/dyokto/portero",
   "language": "Rust"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

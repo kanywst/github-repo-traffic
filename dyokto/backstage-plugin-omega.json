@@ -165,13 +165,22 @@
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1496474272,
   "full_name": "dyokto/backstage-plugin-omega",
   "owner": "dyokto",
   "name": "backstage-plugin-omega",
   "private": false,
+  "fork": false,
   "description": "Backstage plugins that show an entity's omega workload identity and the Cedar policies that name it",
   "html_url": "https://github.com/dyokto/backstage-plugin-omega",
   "language": "TypeScript"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-12-01",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

@@ -297,7 +297,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -452,13 +452,22 @@
   }
  ],
  "repo": {
+  "id": 1198362740,
   "full_name": "dyokto/opa-authzen-plugin",
   "owner": "dyokto",
   "name": "opa-authzen-plugin",
   "private": false,
+  "fork": false,
   "description": "OPA extended with the OpenID AuthZEN Authorization API 1.0",
   "html_url": "https://github.com/dyokto/opa-authzen-plugin",
   "language": "Go"
  },
- "forks": 6
+ "forks": 6,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

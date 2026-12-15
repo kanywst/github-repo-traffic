@@ -165,13 +165,22 @@
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1496466040,
   "full_name": "dyokto/omega-python",
   "owner": "dyokto",
   "name": "omega-python",
   "private": false,
+  "fork": false,
   "description": "Python client for omega: OpenID AuthZEN 1.0 decisions and SPIFFE workload identity",
   "html_url": "https://github.com/dyokto/omega-python",
   "language": "Python"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-12-01",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

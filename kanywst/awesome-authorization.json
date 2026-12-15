@@ -271,17 +271,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1214094888,
   "full_name": "kanywst/awesome-authorization",
   "owner": "kanywst",
   "name": "awesome-authorization",
   "private": false,
+  "fork": false,
   "description": "Actively maintained curated list of authorization and access control: policy engines (OPA, Cedar, Zanzibar/ReBAC), standards (AuthZEN, OAuth), AuthZ-as-a-Service, models, and real-world designs.",
   "html_url": "https://github.com/kanywst/awesome-authorization",
   "language": "JavaScript"
  },
- "forks": 10
+ "forks": 10,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

@@ -275,17 +275,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 769205469,
   "full_name": "kanywst/dotfiles",
   "owner": "kanywst",
   "name": "dotfiles",
   "private": false,
+  "fork": false,
   "description": "My personal macOS dev environment: zsh + stow + starship + atuin + mise + nix-darwin, no plugin manager. Not meant for outside use.",
   "html_url": "https://github.com/kanywst/dotfiles",
   "language": "Shell"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

@@ -287,7 +287,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -376,13 +376,22 @@
   }
  ],
  "repo": {
+  "id": 1251382979,
   "full_name": "dyokto/mcp-opa-authz",
   "owner": "dyokto",
   "name": "mcp-opa-authz",
   "private": false,
+  "fork": false,
   "description": "MCP server giving LLM agents real authorization answers: evaluate Rego in-process via OPA, or ask an OpenID AuthZEN 1.0 PDP",
   "html_url": "https://github.com/dyokto/mcp-opa-authz",
   "language": "Go"
  },
- "forks": 2
+ "forks": 2,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

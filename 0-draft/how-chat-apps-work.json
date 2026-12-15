@@ -251,17 +251,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1461486966,
   "full_name": "0-draft/how-chat-apps-work",
   "owner": "0-draft",
   "name": "how-chat-apps-work",
   "private": false,
+  "fork": false,
   "description": "How a chat message travels from send to read receipt, step by step: persistent connections, ACKs and idempotent retries, push notifications, E2EE, group fan-out. Interactive sequence diagrams in English and Japanese.",
   "html_url": "https://github.com/0-draft/how-chat-apps-work",
   "language": "TypeScript"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

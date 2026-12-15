@@ -239,17 +239,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1491404807,
   "full_name": "kanywst/nojuniorpanic",
   "owner": "kanywst",
   "name": "nojuniorpanic",
   "private": false,
+  "fork": false,
   "description": "Someone junior to you is better at something. That's normal. What you do next is what matters.",
   "html_url": "https://github.com/kanywst/nojuniorpanic",
   "language": "JavaScript"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

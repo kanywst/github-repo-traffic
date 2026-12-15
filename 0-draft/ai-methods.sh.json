@@ -165,13 +165,22 @@
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1496375066,
   "full_name": "0-draft/ai-methods.sh",
   "owner": "0-draft",
   "name": "ai-methods.sh",
   "private": false,
+  "fork": false,
   "description": "Who's driving? A sourced field guide to AI-driven development methods: AI-DLC, spec-driven development, BMAD, Superpowers, vibe coding, context engineering and more.",
   "html_url": "https://github.com/0-draft/ai-methods.sh",
   "language": "Astro"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-12-01",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

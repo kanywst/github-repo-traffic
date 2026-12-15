@@ -165,13 +165,22 @@
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1496480373,
   "full_name": "kanywst/github-repo-traffic",
   "owner": "kanywst",
   "name": "github-repo-traffic",
   "private": false,
+  "fork": false,
   "description": "Dashboard for GitHub traffic across your repos and orgs, with history kept past the 14-day limit",
   "html_url": "https://github.com/kanywst/github-repo-traffic",
   "language": "JavaScript"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-12-01",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

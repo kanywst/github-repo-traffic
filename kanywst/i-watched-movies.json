@@ -297,7 +297,7 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [
   {
@@ -320,13 +320,22 @@
   }
  ],
  "repo": {
+  "id": 1132607313,
   "full_name": "kanywst/i-watched-movies",
   "owner": "kanywst",
   "name": "i-watched-movies",
   "private": false,
+  "fork": false,
   "description": "My personal log of movies I've watched: scores, watchlist and taste stats, built from markdown files",
   "html_url": "https://github.com/kanywst/i-watched-movies",
   "language": "TypeScript"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }

@@ -213,17 +213,26 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "since": "2026-12-01",
+ "since": "2026-11-30",
  "updated": "2026-12-15",
  "releases": [],
  "repo": {
+  "id": 1449428737,
   "full_name": "0-draft/claude-english-coach",
   "owner": "0-draft",
   "name": "claude-english-coach",
   "private": false,
+  "fork": false,
   "description": "A template repo for learning English with Claude Code: corrections, a mistake log, vocab and quizzes in plain Markdown.",
   "html_url": "https://github.com/0-draft/claude-english-coach",
   "language": "HTML"
  },
- "forks": 0
+ "forks": 0,
+ "covered": [
+  [
+   "2026-11-30",
+   "2026-12-15"
+  ]
+ ],
+ "collected": "2026-12-15"
 }
