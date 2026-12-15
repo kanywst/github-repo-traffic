@@ -80,8 +80,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          # a run that queued behind a newer push must still deploy the latest site code
-          ref: ${{ github.event.repository.default_branch }}
+          # deploy the branch head, not the run's SHA, so a run that queued behind a newer push
+          # never rolls the site back (schedule runs have no event payload: fall back to github.ref)
+          ref: ${{ github.event.repository.default_branch || github.ref }}
       - name: Mount data branch
         run: |
           set +e
