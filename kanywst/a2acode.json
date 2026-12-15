@@ -116,10 +116,28 @@
   }
  },
  "stars": {
-  "2026-12-14": 15
+  "2026-12-14": 15,
+  "2026-12-15": 15
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "Google",
+    "count": 18,
+    "uniques": 14
+   },
+   {
+    "referrer": "github.com",
+    "count": 5,
+    "uniques": 2
+   },
+   {
+    "referrer": "chatgpt.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "Google",
     "count": 18,
@@ -199,6 +217,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-15": [
+   {
+    "path": "/kanywst/a2acode",
+    "title": "Overview",
+    "count": 54,
+    "uniques": 43
+   },
+   {
+    "path": "/kanywst/a2acode/pulls",
+    "title": "/pulls",
+    "count": 8,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/pull/104",
+    "title": "/pull/104",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/pull/105",
+    "title": "/pull/105",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/tree/main/src/a2acode",
+    "title": "/tree/main/src/a2acode",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/assets/demo.gif",
+    "title": "/blob/main/assets/demo.gif",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/src/a2acode/backends/claude.py",
+    "title": "/blob/main/src/a2acode/backends/claude.py",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/uv.lock",
+    "title": "/blob/main/uv.lock",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/commit/792113f2da0e8f3d3b85c5114450f94af6fa9f86",
+    "title": "/commit/792113f2da0e8f3d3b85c5114450f94af6fa9f86",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/commit/7ed55f6c36ae5b232d487edb3064d627e2b40ae2",
+    "title": "/commit/7ed55f6c36ae5b232d487edb3064d627e2b40ae2",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -211,13 +291,24 @@
     "count": 398,
     "uniques": 176
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 82,
+    "uniques": 46
+   },
+   "clones": {
+    "count": 398,
+    "uniques": 176
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.1.0",

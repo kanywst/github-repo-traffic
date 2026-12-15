@@ -116,13 +116,71 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
-  "2026-12-14": []
+  "2026-12-14": [],
+  "2026-12-15": []
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/0-draft/ccretro/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/17",
+    "title": "/pull/17",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/ccretro",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ccretro/pull/12",
+    "title": "/pull/12",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ccretro/pull/13",
+    "title": "/pull/13",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ccretro/pull/14",
+    "title": "/pull/14",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ccretro/pull/15",
+    "title": "/pull/15",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/19",
+    "title": "/pull/19",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/0-draft/ccretro/pulls",
     "title": "/pulls",
@@ -189,13 +247,24 @@
     "count": 514,
     "uniques": 87
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 12,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 514,
+    "uniques": 87
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.3.0",

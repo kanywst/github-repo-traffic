@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 6,
+    "uniques": 5
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 6,
@@ -129,6 +137,62 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/kanywst/dotfiles",
+    "title": "Overview",
+    "count": 8,
+    "uniques": 8
+   },
+   {
+    "path": "/kanywst/dotfiles/commits/main",
+    "title": "/commits/main",
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/dotfiles/pull/36",
+    "title": "/pull/36",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/dotfiles/pull/37",
+    "title": "/pull/37",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/dotfiles/blob/main/homebrew/.config/homebrew/trust.json",
+    "title": "/blob/main/homebrew/.config/homebrew/trust.json",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/dotfiles/pull/11",
+    "title": "/pull/11",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/dotfiles/pull/38",
+    "title": "/pull/38",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/dotfiles/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/dotfiles/tree/main/homebrew/.config/homebrew",
+    "title": "/tree/main/homebrew/.config/homebrew",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/kanywst/dotfiles",
     "title": "Overview",
@@ -195,13 +259,24 @@
     "count": 128,
     "uniques": 39
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 24,
+    "uniques": 11
+   },
+   "clones": {
+    "count": 128,
+    "uniques": 39
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "kanywst/dotfiles",

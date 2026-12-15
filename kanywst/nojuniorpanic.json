@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 28,
+    "uniques": 6
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 28,
@@ -129,6 +137,44 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/kanywst/nojuniorpanic",
+    "title": "Overview",
+    "count": 40,
+    "uniques": 6
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/commit/814007260d6f394a089e309d39ae1d7c9175dff1",
+    "title": "/commit/814007260d6f394a089e309d39ae1d7c9175dff1",
+    "count": 21,
+    "uniques": 5
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/commits/main",
+    "title": "/commits/main",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/tree/main/src",
+    "title": "/tree/main/src",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/commit/7b843147b8ade605b971b1821cbc75b6f1db035c",
+    "title": "/commit/7b843147b8ade605b971b1821cbc75b6f1db035c",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/tree/main/src/img",
+    "title": "/tree/main/src/img",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/kanywst/nojuniorpanic",
     "title": "Overview",
@@ -177,13 +223,24 @@
     "count": 80,
     "uniques": 44
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 68,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 80,
+    "uniques": 44
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "kanywst/nojuniorpanic",

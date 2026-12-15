@@ -116,10 +116,23 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "Google",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "Google",
     "count": 3,
@@ -176,6 +189,50 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-15": [
+   {
+    "path": "/kanywst/brtc",
+    "title": "Overview",
+    "count": 6,
+    "uniques": 6
+   },
+   {
+    "path": "/kanywst/brtc/pull/72",
+    "title": "/pull/72",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/brtc/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/brtc/pull/73",
+    "title": "/pull/73",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/brtc/pull/74",
+    "title": "/pull/74",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/brtc/pull/75",
+    "title": "/pull/75",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/brtc/tree/main",
+    "title": "/tree/main",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -188,13 +245,24 @@
     "count": 253,
     "uniques": 86
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 14,
+    "uniques": 8
+   },
+   "clones": {
+    "count": 253,
+    "uniques": 86
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v1.0.0",

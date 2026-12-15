@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 2
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -129,6 +137,62 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/kanywst/chonk",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/chonk/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/pull/15",
+    "title": "/pull/15",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/pull/16",
+    "title": "/pull/16",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/pull/17",
+    "title": "/pull/17",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/pull/18",
+    "title": "/pull/18",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/pull/19",
+    "title": "/pull/19",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/releases",
+    "title": "/releases",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/releases/tag/v0.4.1",
+    "title": "/releases/tag/v0.4.1",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/kanywst/chonk",
     "title": "Overview",
@@ -195,13 +259,24 @@
     "count": 203,
     "uniques": 69
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 11,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 203,
+    "uniques": 69
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.1.0",

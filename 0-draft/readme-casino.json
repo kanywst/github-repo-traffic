@@ -116,10 +116,23 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "referrer": "0-draft.github.io",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -194,6 +207,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-15": [
+   {
+    "path": "/0-draft/casino",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/casino/pull/16",
+    "title": "/pull/16",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/readme-casino",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/casino/pull/15",
+    "title": "/pull/15",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/casino/commit/3e566b8f4c7929931d215ebdcc5d57c2bba9aa51",
+    "title": "/commit/3e566b8f4c7929931d215ebdcc5d57c2bba9aa51",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/casino/issues/new",
+    "title": "/issues/new",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/casino/pull/15/checks",
+    "title": "/pull/15/checks",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/casino/pull/15/commits/997fee3ec833c11bf0ab673d0b5d195e9ed4e708",
+    "title": "/pull/15/commits/997fee3ec833c11bf0ab673d0b5d195e9ed4e708",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/casino/pull/17",
+    "title": "/pull/17",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/casino/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -206,13 +281,24 @@
     "count": 145,
     "uniques": 75
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 14,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 145,
+    "uniques": 75
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "0-draft/readme-casino",

@@ -116,10 +116,23 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "Google",
+    "count": 9,
+    "uniques": 8
+   },
+   {
+    "referrer": "chatgpt.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "Google",
     "count": 9,
@@ -152,6 +165,26 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-15": [
+   {
+    "path": "/0-draft/claude-english-coach",
+    "title": "Overview",
+    "count": 15,
+    "uniques": 14
+   },
+   {
+    "path": "/0-draft/claude-english-coach/tree/main",
+    "title": "/tree/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-english-coach/tree/main/app",
+    "title": "/tree/main/app",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -164,13 +197,24 @@
     "count": 51,
     "uniques": 37
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 17,
+    "uniques": 14
+   },
+   "clones": {
+    "count": 51,
+    "uniques": 37
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "0-draft/claude-english-coach",

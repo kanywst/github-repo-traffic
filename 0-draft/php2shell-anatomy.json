@@ -116,10 +116,23 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 3,
@@ -152,6 +165,26 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-15": [
+   {
+    "path": "/0-draft/php2shell-anatomy",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 7
+   },
+   {
+    "path": "/0-draft/php2shell-anatomy/pull/17",
+    "title": "/pull/17",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/php2shell-anatomy/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -164,13 +197,24 @@
     "count": 179,
     "uniques": 67
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 10,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 179,
+    "uniques": 67
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "0-draft/php2shell-anatomy",

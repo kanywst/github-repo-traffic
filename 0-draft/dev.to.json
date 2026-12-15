@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 1
+  "2026-12-14": 1,
+  "2026-12-15": 1
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 1,
@@ -129,6 +137,68 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/0-draft/dev.to",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/38",
+    "title": "/pull/38",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/dev.to/pull/45",
+    "title": "/pull/45",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/issues/2",
+    "title": "/issues/2",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/31",
+    "title": "/pull/31",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/32",
+    "title": "/pull/32",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/33",
+    "title": "/pull/33",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/34",
+    "title": "/pull/34",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/35",
+    "title": "/pull/35",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/0-draft/dev.to",
     "title": "Overview",
@@ -201,13 +271,24 @@
     "count": 353,
     "uniques": 119
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 20,
+    "uniques": 9
+   },
+   "clones": {
+    "count": 353,
+    "uniques": 119
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "0-draft/dev.to",

@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 1
+  "2026-12-14": 1,
+  "2026-12-15": 1
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 9,
+    "uniques": 2
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 9,
@@ -129,6 +137,68 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/0-draft/authz-side-by-side",
+    "title": "Overview",
+    "count": 10,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pulls",
+    "title": "/pulls",
+    "count": 10,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/58",
+    "title": "/pull/58",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-playground",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/authz-playground/pull/55",
+    "title": "/pull/55",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/62",
+    "title": "/pull/62",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-playground/pull/54",
+    "title": "/pull/54",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/authz-playground/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/58/changes",
+    "title": "/pull/58/changes",
+    "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/0-draft/authz-side-by-side",
     "title": "Overview",
@@ -201,13 +271,24 @@
     "count": 323,
     "uniques": 119
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 56,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 323,
+    "uniques": 119
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "0-draft/authz-side-by-side",

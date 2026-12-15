@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 6,
+    "uniques": 2
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 6,
@@ -129,6 +137,68 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/kanywst/thebirthofwebsites/pulls",
+    "title": "/pulls",
+    "count": 8,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/143",
+    "title": "/pull/143",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/150",
+    "title": "/pull/150",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/151",
+    "title": "/pull/151",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/blob/master/README.md",
+    "title": "/blob/master/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/commits/master",
+    "title": "/commits/master",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/commits/master/README.md",
+    "title": "/commits/master/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/136",
+    "title": "/pull/136",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/137",
+    "title": "/pull/137",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/kanywst/thebirthofwebsites/pulls",
     "title": "/pulls",
@@ -201,13 +271,24 @@
     "count": 454,
     "uniques": 133
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 32,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 454,
+    "uniques": 133
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "kanywst/thebirthofwebsites",

@@ -116,10 +116,23 @@
   }
  },
  "stars": {
-  "2026-12-14": 6
+  "2026-12-14": 6,
+  "2026-12-15": 6
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 25,
+    "uniques": 6
+   },
+   {
+    "referrer": "Google",
+    "count": 3,
+    "uniques": 3
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 25,
@@ -194,6 +207,68 @@
     "count": 7,
     "uniques": 2
    }
+  ],
+  "2026-12-15": [
+   {
+    "path": "/dyokto/opa-authzen-plugin",
+    "title": "Overview",
+    "count": 38,
+    "uniques": 21
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/pulls",
+    "title": "/pulls",
+    "count": 13,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/issues",
+    "title": "/issues",
+    "count": 11,
+    "uniques": 9
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/actions/workflows/ci.yaml",
+    "title": "/actions/workflows/ci.yaml",
+    "count": 10,
+    "uniques": 10
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/pull/141",
+    "title": "/pull/141",
+    "count": 8,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/pull/156",
+    "title": "/pull/156",
+    "count": 8,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/compare/v0.1.0...v0.2.0",
+    "title": "/compare/v0.1.0...v0.2.0",
+    "count": 7,
+    "uniques": 7
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/releases/tag/v0.13.0",
+    "title": "/releases/tag/v0.13.0",
+    "count": 7,
+    "uniques": 7
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/compare/v0.6.0...v0.6.1",
+    "title": "/compare/v0.6.0...v0.6.1",
+    "count": 7,
+    "uniques": 6
+   },
+   {
+    "path": "/kanywst/opa-authzen-plugin/pulls",
+    "title": "/pulls",
+    "count": 7,
+    "uniques": 2
+   }
   ]
  },
  "rollup": {
@@ -206,13 +281,24 @@
     "count": 1329,
     "uniques": 293
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 358,
+    "uniques": 142
+   },
+   "clones": {
+    "count": 1329,
+    "uniques": 293
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.0.1",

@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "0-draft.github.io",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "0-draft.github.io",
     "count": 1,
@@ -129,6 +137,62 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/0-draft/why-hackers-dont-get-caught",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/why-hackers-dont-get-caught/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/why-hackers-dont-get-caught/pull/16",
+    "title": "/pull/16",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/why-hackers-dont-get-caught/pull/17",
+    "title": "/pull/17",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/why-hackers-dont-get-caught/pull/18",
+    "title": "/pull/18",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/why-hackers-dont-get-caught/pull/19",
+    "title": "/pull/19",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/why-hackers-dont-get-caught/pull/20",
+    "title": "/pull/20",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/why-hackers-dont-get-caught/pull/22",
+    "title": "/pull/22",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/why-hackers-dont-get-caught/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/0-draft/why-hackers-dont-get-caught",
     "title": "Overview",
@@ -195,13 +259,24 @@
     "count": 301,
     "uniques": 59
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 10,
+    "uniques": 4
+   },
+   "clones": {
+    "count": 301,
+    "uniques": 59
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "0-draft/why-hackers-dont-get-caught",

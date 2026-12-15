@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 3
+  "2026-12-14": 3,
+  "2026-12-15": 3
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 5,
+    "uniques": 3
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 5,
@@ -129,6 +137,68 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/kanywst/hammurabi",
+    "title": "Overview",
+    "count": 16,
+    "uniques": 8
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/230",
+    "title": "/pull/230",
+    "count": 5,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/hammurabi/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/hammurabi/branches",
+    "title": "/branches",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/issues/238",
+    "title": "/issues/238",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/249",
+    "title": "/pull/249",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/250",
+    "title": "/pull/250",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/branches/yours",
+    "title": "/branches/yours",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/discussions",
+    "title": "/discussions",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/kanywst/hammurabi",
     "title": "Overview",
@@ -201,13 +271,24 @@
     "count": 573,
     "uniques": 185
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 57,
+    "uniques": 27
+   },
+   "clones": {
+    "count": 573,
+    "uniques": 185
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v1.0.1",

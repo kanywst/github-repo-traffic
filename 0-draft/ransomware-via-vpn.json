@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 2
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 4,
@@ -129,6 +137,68 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/0-draft/ransomware-via-vpn",
+    "title": "Overview",
+    "count": 9,
+    "uniques": 4
+   },
+   {
+    "path": "/0-draft/vpn-is-the-door/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/vpn-is-the-door",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/vpn-is-the-door/pull/20",
+    "title": "/pull/20",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/issues/3",
+    "title": "/issues/3",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/23",
+    "title": "/pull/23",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/vpn-is-the-door/pull/16",
+    "title": "/pull/16",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/vpn-is-the-door/pull/17",
+    "title": "/pull/17",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/0-draft/ransomware-via-vpn",
     "title": "Overview",
@@ -201,13 +271,24 @@
     "count": 623,
     "uniques": 113
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 31,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 623,
+    "uniques": 113
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "0-draft/ransomware-via-vpn",

@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 6,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 6,
@@ -129,6 +137,68 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/dyokto/whosent",
+    "title": "Overview",
+    "count": 8,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/whosent/pull/38",
+    "title": "/pull/38",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/pull/47",
+    "title": "/pull/47",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/blob/main/docs/adapters.md",
+    "title": "/blob/main/docs/adapters.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/blob/main/docs/inputs.md",
+    "title": "/blob/main/docs/inputs.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/forks",
+    "title": "/forks",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/issues/42",
+    "title": "/issues/42",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/pull/37",
+    "title": "/pull/37",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/dyokto/whosent",
     "title": "Overview",
@@ -201,13 +271,24 @@
     "count": 682,
     "uniques": 233
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 34,
+    "uniques": 15
+   },
+   "clones": {
+    "count": 682,
+    "uniques": 233
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.1.0",

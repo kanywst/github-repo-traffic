@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 1,
@@ -129,6 +137,68 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/0-draft/aws-connectivity/pulls",
+    "title": "/pulls",
+    "count": 7,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/40",
+    "title": "/pull/40",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-connectivity/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/36",
+    "title": "/pull/36",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/.gitignore",
+    "title": "/blob/main/.gitignore",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/docs/direct-connect/09-monitoring-and-troubleshooting.md",
+    "title": "/blob/main/docs/direct-connect/09-monitoring-and-troubleshooting.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/docs/direct-connect/10-pricing.md",
+    "title": "/blob/main/docs/direct-connect/10-pricing.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/playwright.config.ts",
+    "title": "/blob/main/playwright.config.ts",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/0-draft/aws-connectivity/pulls",
     "title": "/pulls",
@@ -201,13 +271,24 @@
     "count": 551,
     "uniques": 101
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 31,
+    "uniques": 11
+   },
+   "clones": {
+    "count": 551,
+    "uniques": 101
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "0-draft/aws-connectivity",

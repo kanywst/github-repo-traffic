@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 5,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 5,
@@ -129,6 +137,68 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/0-draft/identity-deep-dive/pulls",
+    "title": "/pulls",
+    "count": 9,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/identity-deep-dive",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/141",
+    "title": "/pull/141",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/139",
+    "title": "/pull/139",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/148",
+    "title": "/pull/148",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/136",
+    "title": "/pull/136",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/137",
+    "title": "/pull/137",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/138",
+    "title": "/pull/138",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/140",
+    "title": "/pull/140",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/142",
+    "title": "/pull/142",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/0-draft/identity-deep-dive/pulls",
     "title": "/pulls",
@@ -201,13 +271,24 @@
     "count": 1299,
     "uniques": 320
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 36,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 1299,
+    "uniques": 320
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "0-draft/identity-deep-dive",

@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 4,
@@ -129,6 +137,50 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/dyokto/saysno",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/pull/9",
+    "title": "/pull/9",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/saysno/pull/6",
+    "title": "/pull/6",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/pull/7",
+    "title": "/pull/7",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/pull/8",
+    "title": "/pull/8",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/releases/tag/v0.1.0",
+    "title": "/releases/tag/v0.1.0",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/releases/tag/v0.1.1",
+    "title": "/releases/tag/v0.1.1",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/dyokto/saysno",
     "title": "Overview",
@@ -183,13 +235,24 @@
     "count": 594,
     "uniques": 141
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 11,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 594,
+    "uniques": 141
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.1.0",

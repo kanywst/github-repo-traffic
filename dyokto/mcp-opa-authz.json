@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 1
+  "2026-12-14": 1,
+  "2026-12-15": 1
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 8,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 8,
@@ -129,6 +137,68 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/dyokto/mcp-opa-authz",
+    "title": "Overview",
+    "count": 22,
+    "uniques": 16
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/actions/workflows/ci.yml",
+    "title": "/actions/workflows/ci.yml",
+    "count": 5,
+    "uniques": 5
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.6.0...v0.6.1",
+    "title": "/compare/v0.6.0...v0.6.1",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/pull/81",
+    "title": "/pull/81",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.1.0...v0.2.0",
+    "title": "/compare/v0.1.0...v0.2.0",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.2.0...v0.2.1",
+    "title": "/compare/v0.2.0...v0.2.1",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.2.1...v0.3.0",
+    "title": "/compare/v0.2.1...v0.3.0",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.3.1...v0.4.0",
+    "title": "/compare/v0.3.1...v0.4.0",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.4.0...v0.5.0",
+    "title": "/compare/v0.4.0...v0.5.0",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.5.0...v0.6.0",
+    "title": "/compare/v0.5.0...v0.6.0",
+    "count": 3,
+    "uniques": 3
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/dyokto/mcp-opa-authz",
     "title": "Overview",
@@ -201,13 +271,24 @@
     "count": 1549,
     "uniques": 369
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 109,
+    "uniques": 66
+   },
+   "clones": {
+    "count": 1549,
+    "uniques": 369
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.2.1",

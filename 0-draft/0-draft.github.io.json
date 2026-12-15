@@ -116,10 +116,23 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 15,
+    "uniques": 15
+   },
+   {
+    "referrer": "search.brave.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 15,
@@ -194,6 +207,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-15": [
+   {
+    "path": "/0-draft/0-draft.github.io",
+    "title": "Overview",
+    "count": 18,
+    "uniques": 17
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pulls",
+    "title": "/pulls",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pull/43",
+    "title": "/pull/43",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pull/47",
+    "title": "/pull/47",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pull/39",
+    "title": "/pull/39",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pull/44",
+    "title": "/pull/44",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pull/45",
+    "title": "/pull/45",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/blob/main/public/og.jpg",
+    "title": "/blob/main/public/og.jpg",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pull/31",
+    "title": "/pull/31",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pull/37",
+    "title": "/pull/37",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -206,13 +281,24 @@
     "count": 661,
     "uniques": 108
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 43,
+    "uniques": 22
+   },
+   "clones": {
+    "count": 661,
+    "uniques": 108
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "0-draft/0-draft.github.io",

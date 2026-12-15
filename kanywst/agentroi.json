@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 1
+  "2026-12-14": 1,
+  "2026-12-15": 1
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 13,
+    "uniques": 2
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 13,
@@ -129,6 +137,50 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/kanywst/agentroi",
+    "title": "Overview",
+    "count": 13,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/agentroi/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/pull/5",
+    "title": "/pull/5",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/releases/tag/v0.1.0",
+    "title": "/releases/tag/v0.1.0",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/releases/tag/v0.1.1",
+    "title": "/releases/tag/v0.1.1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/releases/tag/v0.2.0",
+    "title": "/releases/tag/v0.2.0",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/kanywst/agentroi",
     "title": "Overview",
@@ -183,13 +235,24 @@
     "count": 348,
     "uniques": 146
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 19,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 348,
+    "uniques": 146
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.1.0",

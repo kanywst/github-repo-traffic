@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 4,
@@ -129,6 +137,38 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/0-draft/attested",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/attested",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/whosaid",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/whosaid/pull/1",
+    "title": "/pull/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/whosaid/pull/2",
+    "title": "/pull/2",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/0-draft/attested",
     "title": "Overview",
@@ -171,13 +211,24 @@
     "count": 249,
     "uniques": 82
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 8,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 249,
+    "uniques": 82
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "kanywst/whosaid",

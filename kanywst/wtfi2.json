@@ -116,10 +116,33 @@
   }
  },
  "stars": {
-  "2026-12-14": 109
+  "2026-12-14": 109,
+  "2026-12-15": 109
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 6,
+    "uniques": 3
+   },
+   {
+    "referrer": "jupiterbroadcasting.com",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "referrer": "DuckDuckGo",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "linuxunplugged.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 6,
@@ -204,6 +227,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-15": [
+   {
+    "path": "/kanywst/wtfi2",
+    "title": "Overview",
+    "count": 23,
+    "uniques": 19
+   },
+   {
+    "path": "/kanywst/wtfi2/pulls",
+    "title": "/pulls",
+    "count": 7,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/wtfi2/releases/tag/v0.11.0",
+    "title": "/releases/tag/v0.11.0",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/94",
+    "title": "/pull/94",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/commit/bfac8eaa7a8f20a89f0b995e80e8be5b1caadd6f",
+    "title": "/commit/bfac8eaa7a8f20a89f0b995e80e8be5b1caadd6f",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/94/changes",
+    "title": "/pull/94/changes",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/96",
+    "title": "/pull/96",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/97",
+    "title": "/pull/97",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/98",
+    "title": "/pull/98",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -216,13 +301,24 @@
     "count": 328,
     "uniques": 135
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 42,
+    "uniques": 21
+   },
+   "clones": {
+    "count": 328,
+    "uniques": 135
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.1.0",

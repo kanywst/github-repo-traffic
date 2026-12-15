@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 2
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -129,6 +137,56 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/kanywst/howbad",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/howbad/pull/37",
+    "title": "/pull/37",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/howbad/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/howbad/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/howbad/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/howbad/pull/36",
+    "title": "/pull/36",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/howbad/pull/38",
+    "title": "/pull/38",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/howbad/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/kanywst/howbad",
     "title": "Overview",
@@ -189,13 +247,24 @@
     "count": 297,
     "uniques": 108
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 10,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 297,
+    "uniques": 108
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.1.0",

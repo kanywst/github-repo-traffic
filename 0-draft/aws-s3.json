@@ -116,13 +116,77 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
-  "2026-12-14": []
+  "2026-12-14": [],
+  "2026-12-15": []
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/0-draft/s3-atlas/pulls",
+    "title": "/pulls",
+    "count": 7,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/s3-atlas/pull/47",
+    "title": "/pull/47",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-s3",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/s3-atlas/blob/main/docs/en/05-performance.md",
+    "title": "/blob/main/docs/en/05-performance.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/s3-atlas/blob/main/docs/en/09-competitors.md",
+    "title": "/blob/main/docs/en/09-competitors.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/s3-atlas/blob/main/docs/en/10-industry.md",
+    "title": "/blob/main/docs/en/10-industry.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/s3-atlas/blob/main/docs/en/16-ecosystem.md",
+    "title": "/blob/main/docs/en/16-ecosystem.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/s3-atlas/pull/45",
+    "title": "/pull/45",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/s3-atlas/pull/46",
+    "title": "/pull/46",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/s3-atlas/pull/48",
+    "title": "/pull/48",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/0-draft/s3-atlas/pulls",
     "title": "/pulls",
@@ -195,13 +259,24 @@
     "count": 431,
     "uniques": 102
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 24,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 431,
+    "uniques": 102
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "0-draft/aws-s3",

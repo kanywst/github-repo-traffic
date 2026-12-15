@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 1,
@@ -129,6 +137,20 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/kanywst/scoop-bucket",
+    "title": "Overview",
+    "count": 5,
+    "uniques": 5
+   },
+   {
+    "path": "/kanywst/scoop-bucket/pull/9",
+    "title": "/pull/9",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/kanywst/scoop-bucket",
     "title": "Overview",
@@ -153,13 +175,24 @@
     "count": 147,
     "uniques": 89
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 6,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 147,
+    "uniques": 89
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "kanywst/scoop-bucket",

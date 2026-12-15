@@ -116,10 +116,28 @@
   }
  },
  "stars": {
-  "2026-12-14": 11
+  "2026-12-14": 11,
+  "2026-12-15": 11
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 7,
+    "uniques": 3
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "dev.to",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 7,
@@ -181,6 +199,50 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-15": [
+   {
+    "path": "/kanywst/awesome-authorization",
+    "title": "Overview",
+    "count": 21,
+    "uniques": 17
+   },
+   {
+    "path": "/kanywst/awesome-authorization/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/awesome-authorization/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/71",
+    "title": "/pull/71",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/72",
+    "title": "/pull/72",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/72/changes",
+    "title": "/pull/72/changes",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -193,13 +255,24 @@
     "count": 153,
     "uniques": 49
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 30,
+    "uniques": 19
+   },
+   "clones": {
+    "count": 153,
+    "uniques": 49
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "kanywst/awesome-authorization",
@@ -210,5 +283,5 @@
   "html_url": "https://github.com/kanywst/awesome-authorization",
   "language": "JavaScript"
  },
- "forks": 9
+ "forks": 10
 }

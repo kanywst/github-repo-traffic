@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 1,
@@ -129,6 +137,50 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/kanywst/cncf-atlas",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/295",
+    "title": "/pull/295",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/297",
+    "title": "/pull/297",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/issues/141",
+    "title": "/issues/141",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/293",
+    "title": "/pull/293",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/294",
+    "title": "/pull/294",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/kanywst/cncf-atlas",
     "title": "Overview",
@@ -183,13 +235,24 @@
     "count": 154,
     "uniques": 59
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 12,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 154,
+    "uniques": 59
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "kanywst/cncf-atlas",

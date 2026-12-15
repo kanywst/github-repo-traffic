@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 1,
@@ -129,6 +137,20 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/kanywst/homebrew-tap",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/homebrew-tap/pull/12",
+    "title": "/pull/12",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/kanywst/homebrew-tap",
     "title": "Overview",
@@ -153,13 +175,24 @@
     "count": 298,
     "uniques": 133
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 5,
+    "uniques": 5
+   },
+   "clones": {
+    "count": 298,
+    "uniques": 133
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "kanywst/homebrew-tap",

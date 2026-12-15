@@ -116,10 +116,28 @@
   }
  },
  "stars": {
-  "2026-12-14": 2
+  "2026-12-14": 2,
+  "2026-12-15": 2
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "docs.rs",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 3,
@@ -199,6 +217,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-15": [
+   {
+    "path": "/dyokto/wimsey",
+    "title": "Overview",
+    "count": 8,
+    "uniques": 6
+   },
+   {
+    "path": "/dyokto/wimsey/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/112",
+    "title": "/pull/112",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/wimsey/issues/108",
+    "title": "/issues/108",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/issues/115",
+    "title": "/issues/115",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/106",
+    "title": "/pull/106",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/109",
+    "title": "/pull/109",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/110",
+    "title": "/pull/110",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/111",
+    "title": "/pull/111",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/112/changes",
+    "title": "/pull/112/changes",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -211,13 +291,24 @@
     "count": 591,
     "uniques": 162
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 33,
+    "uniques": 15
+   },
+   "clones": {
+    "count": 591,
+    "uniques": 162
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.1.0",

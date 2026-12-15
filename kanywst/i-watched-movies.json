@@ -116,10 +116,23 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 3
+   },
+   {
+    "referrer": "search.brave.com",
+    "count": 4,
+    "uniques": 2
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 4,
@@ -194,6 +207,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-15": [
+   {
+    "path": "/kanywst/i-watched-movies",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/i-watched-movies/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/pull/1906",
+    "title": "/pull/1906",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/i-watched-movies/issues/1897",
+    "title": "/issues/1897",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/i-watched-movies/issues/1901",
+    "title": "/issues/1901",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/i-watched-movies/pull/1913",
+    "title": "/pull/1913",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/i-watched-movies/blob/main/movies/street-fighter.md",
+    "title": "/blob/main/movies/street-fighter.md",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/pull/1928",
+    "title": "/pull/1928",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/issues/1022",
+    "title": "/issues/1022",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -206,13 +281,24 @@
     "count": 410,
     "uniques": 188
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 75,
+    "uniques": 45
+   },
+   "clones": {
+    "count": 410,
+    "uniques": 188
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v1.0.0",

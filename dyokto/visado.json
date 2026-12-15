@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 1
+  "2026-12-14": 1,
+  "2026-12-15": 1
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 12,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 12,
@@ -129,6 +137,68 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/dyokto/visado",
+    "title": "Overview",
+    "count": 15,
+    "uniques": 10
+   },
+   {
+    "path": "/dyokto/visado/blob/main/docs/interop.md",
+    "title": "/blob/main/docs/interop.md",
+    "count": 12,
+    "uniques": 12
+   },
+   {
+    "path": "/dyokto/visado/tree/main/conformance",
+    "title": "/tree/main/conformance",
+    "count": 12,
+    "uniques": 12
+   },
+   {
+    "path": "/dyokto/visado/blob/main/docs/interop.md&source=gmail&ust=1796566996944000&sa=E",
+    "title": "/blob/main/docs/interop.md&source=gmail&ust=1796566996944000&sa=E",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/visado/tree/main/conformance&source=gmail&ust=1796566996944000&sa=E",
+    "title": "/tree/main/conformance&source=gmail&ust=1796566996944000&sa=E",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/visado/pull/58",
+    "title": "/pull/58",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/visado/pull/66",
+    "title": "/pull/66",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/pull/60",
+    "title": "/pull/60",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/visado/blob/main/docs/audit.md",
+    "title": "/blob/main/docs/audit.md",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/dyokto/visado",
     "title": "Overview",
@@ -201,13 +271,24 @@
     "count": 2183,
     "uniques": 310
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 81,
+    "uniques": 44
+   },
+   "clones": {
+    "count": 2183,
+    "uniques": 310
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [
   {
    "tag": "v0.1.0",

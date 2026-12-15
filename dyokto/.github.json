@@ -116,10 +116,18 @@
   }
  },
  "stars": {
-  "2026-12-14": 0
+  "2026-12-14": 0,
+  "2026-12-15": 0
  },
  "referrers": {
   "2026-12-14": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "referrer": "github.com",
     "count": 4,
@@ -129,6 +137,68 @@
  },
  "paths": {
   "2026-12-14": [
+   {
+    "path": "/dyokto/.github/pull/8",
+    "title": "/pull/8",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/.github",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/.github/blob/main/profile/README.md",
+    "title": "/blob/main/profile/README.md",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/.github/blob/main/AI_POLICY.md",
+    "title": "/blob/main/AI_POLICY.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/.github/blob/main/CONTRIBUTING.md",
+    "title": "/blob/main/CONTRIBUTING.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/.github/blob/main/rfd/0002-where-repositories-live.md",
+    "title": "/blob/main/rfd/0002-where-repositories-live.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/.github/commit/ada85ca8c6deb42de4cd18d6294d1baacfa204b2",
+    "title": "/commit/ada85ca8c6deb42de4cd18d6294d1baacfa204b2",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/.github/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/.github/discussions",
+    "title": "/discussions",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/.github/pull/1",
+    "title": "/pull/1",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-15": [
    {
     "path": "/dyokto/.github/pull/8",
     "title": "/pull/8",
@@ -201,13 +271,24 @@
     "count": 375,
     "uniques": 168
    }
+  },
+  "2026-12-15": {
+   "views": {
+    "count": 16,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 375,
+    "uniques": 168
+   }
   }
  },
  "fetches": [
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "releases": [],
  "repo": {
   "full_name": "dyokto/.github",
