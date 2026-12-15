@@ -13,6 +13,7 @@ const fmtMDY = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric"
 const fmtFull = new Intl.DateTimeFormat("en-US", { year: "numeric", month: "short", day: "numeric", weekday: "short", timeZone: "UTC" });
 const DAY_MS = 864e5;
 
+const RANGES = [14, 30, 90, 365, 0];
 const DEFAULTS = { days: 30, offset: 0, owner: "", repo: "", gran: "day", compare: false, scale: "own" };
 const state = { ...DEFAULTS, sortKey: "views", sortDir: -1 };
 let DATA = null;
@@ -42,6 +43,9 @@ const dateRange = (a, b) => {
 };
 const weekStart = (d) => addDays(d, -((toDate(d).getUTCDay() + 6) % 7));
 const sum = (arr) => arr.reduce((a, v) => a + (v ?? 0), 0);
+const maxOf = (arr, floor = -Infinity) => arr.reduce((m, v) => (v != null && v > m ? v : m), floor);
+// like sum, but "nothing collected" stays null instead of reading as 0
+const sumOrNull = (arr) => (hasAny(arr) ? sum(arr) : null);
 const hasAny = (arr) => arr.some((v) => v != null);
 const median = (a) => {
   const s = [...a].sort((x, y) => x - y);
@@ -110,9 +114,13 @@ function selection() {
   const repos = DATA.repos.filter(
     (r) => (!state.owner || r.owner === state.owner) && (!state.repo || r.full_name === state.repo),
   );
-  const { start, end } = windowFor(state.days, state.offset);
+  let { start, end } = windowFor(state.days, state.offset);
+  // weekly: start on a Monday so the first bucket is a whole week
+  if (state.gran === "week" && start) start = weekStart(start);
   const dates = LAST ? dateRange(start, end) : [];
-  const prevDates = state.days ? dateRange(addDays(start, -state.days), addDays(start, -1)) : [];
+  // previous period: the same days shifted back; by whole weeks when weekly so buckets line up
+  const shift = state.gran === "week" ? Math.ceil(dates.length / 7) * 7 : dates.length;
+  const prevDates = state.days ? dates.map((d) => addDays(d, -shift)) : [];
   return { repos, dates, prevDates };
 }
 
@@ -142,11 +150,12 @@ function niceScale(max) {
 
 let chartSeq = 0;
 /**
- * opts: labels, series[{name,color,values,ghost?,dates?}], weekly,
- * partial (last bucket incomplete), uncovered[bool], marks[{i,kind,text}], csv
+ * opts: labels, series[{name,color,values,ghost?,context?,dates?}], weekly,
+ * dashed[bool] (bucket incomplete: partial day/week or not every repo collected),
+ * notes[string] (tooltip note per bucket), uncovered[bool], marks[{i,kind,text}], csv, name
  */
 function lineChart(host, opts) {
-  const { labels, series, weekly, partial, uncovered = [], marks = [], csv } = opts;
+  const { labels, series, weekly, dashed = [], notes = [], uncovered = [], marks = [], csv, name = "Chart" } = opts;
   host.replaceChildren();
   if (!labels.length || !series.some((s) => hasAny(s.values))) {
     const msg = uncovered.length && uncovered.every(Boolean) ? "Not collected yet for this range" : "No traffic in this range";
@@ -177,12 +186,12 @@ function lineChart(host, opts) {
   const direct = solid.length >= 2 && solid.length <= 4;
   const W = Math.max(host.clientWidth, 280);
   const H = 230;
-  const longest = direct ? Math.max(...solid.map((s) => s.name.length)) : 0;
+  const longest = direct ? maxOf(solid.map((s) => s.name.length), 0) : 0;
   const m = { l: 40, r: direct ? Math.min(14 + longest * 6.2, 130) : 14, t: 10, b: marks.some((k) => k.kind === "release") ? 34 : 24 };
   const pw = W - m.l - m.r;
   const ph = H - m.t - m.b;
   const n = labels.length;
-  const sc = niceScale(Math.max(0, ...series.flatMap((s) => s.values.filter((v) => v != null))));
+  const sc = niceScale(maxOf(series.map((s) => maxOf(s.values, 0)), 0));
   const x = (i) => m.l + (n === 1 ? pw / 2 : (i * pw) / (n - 1));
   const y = (v) => m.t + ph - (v / sc.max) * ph;
   const half = n > 1 ? pw / (n - 1) / 2 : pw / 2;
@@ -258,9 +267,29 @@ function lineChart(host, opts) {
       svg.append(sv("path", { ...base, d: pathFor(s.values, 0, n - 1), "stroke-width": 1.5, "stroke-dasharray": "1 3.5", class: "ghostline" }));
       continue;
     }
-    const cut = partial && n >= 2 ? n - 2 : n - 1;
-    svg.append(sv("path", { ...base, d: pathFor(s.values, 0, cut), "stroke-width": 2 }));
-    if (cut < n - 1) svg.append(sv("path", { ...base, d: pathFor(s.values, cut, n - 1), "stroke-width": 2, "stroke-dasharray": "4 4" }));
+    // a segment touching an incomplete bucket is dashed, so a partial value never reads as a drop
+    let solidD = "";
+    let dashD = "";
+    let pen = false;
+    for (let i = 1; i < n; i++) {
+      const a = s.values[i - 1];
+      const b = s.values[i];
+      if (a == null || b == null) {
+        pen = false;
+        continue;
+      }
+      const seg = `${x(i).toFixed(1)},${y(b).toFixed(1)}`;
+      const from = `M${x(i - 1).toFixed(1)},${y(a).toFixed(1)}`;
+      if (dashed[i] || dashed[i - 1]) {
+        dashD += `${from}L${seg}`;
+        pen = false;
+      } else {
+        solidD += `${pen ? "" : from}L${seg}`;
+        pen = true;
+      }
+    }
+    svg.append(sv("path", { ...base, d: solidD, "stroke-width": 2 }));
+    if (dashD) svg.append(sv("path", { ...base, d: dashD, "stroke-width": 2, "stroke-dasharray": "4 4" }));
     s.values.forEach((v, i) => {
       const lone = v != null && (i === 0 || s.values[i - 1] == null) && (i === n - 1 || s.values[i + 1] == null);
       if (lone) svg.append(sv("circle", { cx: x(i), cy: y(v), r: 3, fill: s.color }));
@@ -305,7 +334,10 @@ function lineChart(host, opts) {
   const pick = series.length > 3;
   const hl = sv("path", { fill: "none", stroke: cssVar("--text-primary"), "stroke-width": 2.5, "stroke-linejoin": "round", visibility: "hidden" });
   svg.append(hl, hair, ...dots);
-  const hit = sv("rect", { x: m.l - half, y: 0, width: pw + 2 * half, height: H, fill: "transparent", tabindex: 0 });
+  const hit = sv("rect", {
+    x: m.l - half, y: 0, width: pw + 2 * half, height: H, fill: "transparent", tabindex: 0,
+    role: "img", "aria-roledescription": "chart", "aria-label": `${name}: use left and right arrow keys to read values; full values are in the Table below`,
+  });
   svg.append(hit);
   const tip = $("#tooltip");
   let focusIdx = n - 1;
@@ -338,8 +370,9 @@ function lineChart(host, opts) {
     });
     tip.replaceChildren();
     const head = (weekly ? "Week of " : "") + fmtFull.format(toDate(labels[i]));
-    tip.append(el("div", { class: "t-date" }, head + (partial && i === n - 1 ? " · partial" : "")));
+    tip.append(el("div", { class: "t-date" }, head));
     if (uncovered[i]) tip.append(el("div", { class: "t-note" }, "Not collected"));
+    else if (notes[i]) tip.append(el("div", { class: "t-note" }, notes[i]));
     let rows = [...series].sort((a, b) => (b.values[i] ?? -1) - (a.values[i] ?? -1));
     let hidden = 0;
     if (rows.length > TOOLTIP_ROWS + 2) {
@@ -349,7 +382,7 @@ function lineChart(host, opts) {
       rows = shown;
     }
     if (near) {
-      if (hidden && !rows.includes(near)) hidden--;
+      if (hidden && near.values[i] && !rows.includes(near)) hidden--;
       rows = [near, ...rows.filter((s) => s !== near)];
     }
     for (const s of rows) {
@@ -386,6 +419,7 @@ function lineChart(host, opts) {
   const showFocus = () => {
     const box = svg.getBoundingClientRect();
     show(focusIdx, box.left + (x(focusIdx) / W) * box.width, box.top + box.height / 2, false);
+    $("#sr-live").textContent = tip.innerText.replace(/\n+/g, ", ");
   };
   hit.addEventListener("focus", showFocus);
   hit.addEventListener("keydown", (e) => {
@@ -425,7 +459,7 @@ function lineChart(host, opts) {
 }
 
 // One small chart per repo, all on the same x range; nothing folded away.
-function renderMultiples(per, B, labels, weekly) {
+function renderMultiples(per, B, labels, weekly, dashed = []) {
   const host = $("#multiples");
   host.replaceChildren();
   host.closest(".card").hidden = per.length < 2;
@@ -433,17 +467,17 @@ function renderMultiples(per, B, labels, weekly) {
   const rows = per
     .map((p) => ({ p, vals: B(p.views).values }))
     .sort((a, b) => b.p.tot.views - a.p.tot.views || a.p.r.full_name.localeCompare(b.p.r.full_name));
-  const sharedMax = Math.max(1, ...rows.flatMap((r) => r.vals.filter((v) => v != null)));
+  const sharedMax = maxOf(rows.map((r) => maxOf(r.vals, 1)), 1);
   $("#multiples-hint").textContent = `views · ${rows.length} repos · ${state.scale === "shared" ? "shared" : "own"} y-scale`;
   const W = 200;
   const H = 44;
   const n = labels.length;
   for (const { p, vals } of rows) {
-    const max = state.scale === "shared" ? sharedMax : Math.max(1, ...vals.filter((v) => v != null));
+    const max = state.scale === "shared" ? sharedMax : maxOf(vals, 1);
     const x = (i) => (n === 1 ? W / 2 : (i * W) / (n - 1));
     const y = (v) => H - 1 - (v / max) * (H - 3);
     const box = el("div", { class: "mini" + (p.tot.views ? "" : " zero") });
-    const head = el("button", { type: "button", title: `Show only ${p.r.full_name}` });
+    const head = el("button", { type: "button", title: `Show only ${p.r.full_name}`, "data-fk": `mini:${p.r.full_name}` });
     const name = el("span", { class: "n" });
     if (!state.owner) name.append(el("span", { class: "own" }, p.r.owner + "/"));
     name.append(document.createTextNode(p.r.name));
@@ -453,7 +487,10 @@ function renderMultiples(per, B, labels, weekly) {
     const setReadout = (i) => {
       readout.replaceChildren();
       if (i == null) {
-        readout.append(el("span", {}, `peak ${fmt.format(Math.max(0, ...vals.filter((v) => v != null)))}`), el("span", {}, `${fmt.format(p.tot.visitors)} visitor-days`));
+        readout.append(
+          el("span", {}, p.tot.collected ? `peak ${fmt.format(maxOf(vals, 0))}` : "not collected in range"),
+          el("span", {}, `${fmt.format(p.tot.visitors)} visitor-days`),
+        );
         return;
       }
       const v = vals[i];
@@ -462,6 +499,7 @@ function renderMultiples(per, B, labels, weekly) {
     setReadout(null);
     const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: "none", "aria-hidden": "true" });
     let line = "";
+    let dash = "";
     let area = "";
     let runStart = null;
     vals.forEach((v, i) => {
@@ -471,12 +509,19 @@ function renderMultiples(per, B, labels, weekly) {
         return;
       }
       const pt = `${x(i).toFixed(1)},${y(v).toFixed(1)}`;
-      line += (runStart == null ? "M" : "L") + pt;
+      if (runStart != null && (dashed[i] || dashed[i - 1])) {
+        dash += `M${x(i - 1).toFixed(1)},${y(vals[i - 1]).toFixed(1)}L${pt}`;
+        line += `M${pt}`;
+      } else line += (runStart == null ? "M" : "L") + pt;
       area += (runStart == null ? `M${x(i).toFixed(1)},${H}L` : "L") + pt;
       if (runStart == null) runStart = i;
     });
     if (runStart != null) area += `L${x(n - 1)},${H}L${x(runStart)},${H}Z`;
-    svg.append(sv("path", { d: area, class: "area" }), sv("path", { d: line, class: "ln", "vector-effect": "non-scaling-stroke" }));
+    svg.append(
+      sv("path", { d: area, class: "area" }),
+      sv("path", { d: line, class: "ln", "vector-effect": "non-scaling-stroke" }),
+      sv("path", { d: dash, class: "ln", "stroke-dasharray": "3 3", "vector-effect": "non-scaling-stroke" }),
+    );
     const cursor = sv("line", { y1: 0, y2: H, class: "crosshair", "vector-effect": "non-scaling-stroke", visibility: "hidden" });
     svg.append(cursor);
     svg.addEventListener("pointermove", (e) => {
@@ -491,6 +536,22 @@ function renderMultiples(per, B, labels, weekly) {
       cursor.setAttribute("visibility", "hidden");
       setReadout(null);
     });
+    // keyboard: arrows on the focused tile step through its values
+    let ki = n - 1;
+    head.addEventListener("keydown", (e) => {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      e.preventDefault();
+      e.stopPropagation();
+      ki = Math.max(0, Math.min(n - 1, ki + (e.key === "ArrowRight" ? 1 : -1)));
+      cursor.setAttribute("x1", x(ki));
+      cursor.setAttribute("x2", x(ki));
+      cursor.setAttribute("visibility", "visible");
+      setReadout(ki);
+    });
+    head.addEventListener("blur", () => {
+      cursor.setAttribute("visibility", "hidden");
+      setReadout(null);
+    });
     box.append(head, svg, readout);
     host.append(box);
   }
@@ -500,7 +561,7 @@ function sparkline(values) {
   const W = 110;
   const H = 24;
   const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, width: W, height: H, "aria-hidden": "true" });
-  const max = Math.max(1, ...values.filter((v) => v != null));
+  const max = maxOf(values, 1);
   const n = values.length;
   let d = "";
   let pen = false;
@@ -519,23 +580,35 @@ function deltaEl(cur, prev, complete) {
   const p = complete ? pctChange(cur, prev) : null;
   if (p == null) {
     span.textContent = "—";
-    span.title = complete ? "No previous traffic to compare" : "Previous period was not fully collected";
+    span.title = complete ? "No previous traffic to compare" : "No collected days to compare with the previous period";
+    span.setAttribute("aria-label", "no comparison");
     span.classList.add("flat");
     return span;
   }
-  span.textContent = (p > 0 ? "▲ " : p < 0 ? "▼ " : "") + fmtPct.format(Math.abs(p) < 0.005 ? 0 : p).replace(/^[+-]/, "");
-  span.classList.add(p > 0.005 ? "up" : p < -0.005 ? "down" : "flat");
+  const dir = p > 0.005 ? "up" : p < -0.005 ? "down" : "flat";
+  const pct = fmtPct.format(dir === "flat" ? 0 : p).replace(/^[+-]/, "");
+  span.textContent = (dir === "up" ? "▲ " : dir === "down" ? "▼ " : "") + pct;
+  span.classList.add(dir);
   span.title = `Previous period: ${fmt.format(prev)}`;
+  span.setAttribute("aria-label", dir === "flat" ? "unchanged from previous period" : `${dir} ${pct} from previous period`);
   return span;
 }
 
 // ---------- render ----------
+// Re-rendering replaces the DOM; put keyboard focus back on the same control.
 function render() {
+  const fk = document.activeElement?.dataset?.fk;
+  renderAll();
+  if (fk) document.querySelector(`[data-fk="${window.CSS?.escape ? CSS.escape(fk) : fk}"]`)?.focus({ preventScroll: true });
+}
+
+function renderAll() {
   const { repos, dates, prevDates } = selection();
   const N = dates.length;
   const weekly = state.gran === "week";
   const c = (v) => cssVar(v);
   const partial = dates.at(-1) === LAST;
+  $("#tooltip").hidden = true; // its chart is about to be replaced
 
   const per = repos.map((r) => {
     const s = {
@@ -548,12 +621,14 @@ function render() {
       pvisitors: dailySeries(r, "views", "uniques", prevDates),
       pclones: dailySeries(r, "clones", "count", prevDates),
     };
-    const firstStar = s.stars.find((v) => v != null);
-    const lastStar = s.stars.findLast((v) => v != null);
+    const firstIdx = s.stars.findIndex((v) => v != null);
+    const lastStar = s.stars.findLast((v) => v != null) ?? null;
     s.tot = {
       views: sum(s.views), visitors: sum(s.visitors), clones: sum(s.clones), cloners: sum(s.cloners),
       pviews: sum(s.pviews), pvisitors: sum(s.pvisitors), pclones: sum(s.pclones),
-      stars: lastStar ?? 0, dstars: lastStar != null && firstStar != null ? lastStar - firstStar : 0,
+      collected: hasAny(s.views),
+      stars: lastStar, dstars: firstIdx >= 0 ? lastStar - s.stars[firstIdx] : null,
+      starsFrom: firstIdx >= 0 ? dates[firstIdx] : null,
     };
     // deltas compare day j with day j - days, only where both were collected; the partial last day is left out
     const paired = (cur, prev) => {
@@ -572,7 +647,14 @@ function render() {
 
   const agg = (k, n = N) => sumSeries(per.map((p) => p[k]), n);
   const total = (k) => sum(per.map((p) => p.tot[k]));
-  const uncovered = agg("views").map((v) => v == null);
+  // how many of the selected repos were collected on each day
+  const covCount = (k) => (k === "p" ? prevDates : dates).map((_, i) => per.filter((p) => p[k === "p" ? "pviews" : "views"][i] != null).length);
+  const cov = covCount("c");
+  const pcov = covCount("p");
+  const M = per.length;
+  const uncovered = cov.map((n) => n === 0);
+  // a day is incomplete if it is still being counted or only some repos were collected
+  const dayIncomplete = cov.map((n, i) => (n > 0 && n < M) || (partial && i === N - 1));
   // previous period counts as complete only if every selected repo was collected through all of it
   const cmpTotal = (k) => {
     const xs = per.map((p) => p.cmp[k]).filter(Boolean);
@@ -587,13 +669,20 @@ function render() {
   const tiles = $("#tiles");
   tiles.replaceChildren();
   const roll = repos.map((r) => r.rollup).filter(Boolean);
-  const ds = total("dstars");
+  const withStars = per.filter((p) => p.tot.stars != null);
+  const ds = sum(withStars.map((p) => p.tot.dstars));
+  const starsFrom = withStars.map((p) => p.tot.starsFrom).sort()[withStars.length - 1];
+  const starSub = !withStars.length
+    ? "no snapshot in range"
+    : `${ds >= 0 ? "+" : ""}${fmt.format(ds)} ${starsFrom > dates[0] ? `since ${fmtMD.format(toDate(starsFrom))}` : "in range"}`;
   const tileDefs = [
     ["Views", total("views"), cmpDelta("views")],
     ["Visitor-days", total("visitors"), cmpDelta("visitors"), "daily unique visitors, summed"],
-    ["Unique visitors", roll.length ? sum(roll.map((r) => r.views.uniques)) : null, null, "GitHub's last 14 days" + (repos.length > 1 ? ", per repo summed" : "")],
+    state.offset
+      ? ["Unique visitors", null, null, "only known for the latest 14 days"]
+      : ["Unique visitors", roll.length ? sum(roll.map((r) => r.views.uniques)) : null, null, "GitHub's last 14 days" + (repos.length > 1 ? ", per repo summed" : "")],
     ["Clones", total("clones"), cmpDelta("clones"), `${fmt.format(total("cloners"))} cloner-days`],
-    ["Stars", total("stars"), null, `${ds >= 0 ? "+" : ""}${fmt.format(ds)} in range`],
+    ["Stars", withStars.length ? sum(withStars.map((p) => p.tot.stars)) : null, null, starSub],
   ];
   for (const [label, value, delta, sub] of tileDefs) {
     const t = el("div", { class: "tile" });
@@ -610,7 +699,8 @@ function render() {
   const B = (vals, how) => bucket(dates, vals, how);
   const vb = B(views);
   const toBucket = (dayIdx) => vb.groups.findIndex((g) => g.includes(dayIdx));
-  const spk = spikes(dates, views);
+  // spikes only on days every selected repo was collected: a repo joining is not a spike
+  const spk = spikes(dates, views.map((v, i) => (cov[i] === M && !(partial && i === N - 1) ? v : null)));
   const spikeMarks = spk.map((s) => ({
     i: toBucket(s.i), kind: "spike",
     text: `Spike: ${fmt.format(s.value)} views on ${fmtMD.format(toDate(s.date))}` + (s.ratio ? ` (${s.ratio.toFixed(1)}× typical)` : ""),
@@ -621,11 +711,21 @@ function render() {
       })))
     : [];
   const ub = vb.groups.map((g) => g.every((i) => uncovered[i]));
+  const dashed = vb.groups.map((g, b) => !ub[b] && ((weekly && g.length < 7) || g.some((i) => dayIncomplete[i] || uncovered[i])));
+  const notes = vb.groups.map((g) => {
+    const out = [];
+    if (weekly && g.length < 7) out.push(`${g.length} of 7 days`);
+    if (partial && g.includes(N - 1)) out.push("today is still being counted");
+    const least = Math.min(...g.map((i) => cov[i]));
+    if (least < M) out.push(`only ${least} of ${M} repos collected`);
+    return out.join(" · ");
+  });
 
   const prevB = (k) => {
     if (!state.compare || !prevDates.length) return null;
-    // prevDates[j] is dates[j] - days: group the previous days exactly like the current ones
-    const daily = agg(k, prevDates.length);
+    // prevDates[j] lines up with dates[j]: group the previous days exactly like the current ones,
+    // dropping days when not every selected repo was collected (so joins don't read as growth)
+    const daily = agg(k, prevDates.length).map((v, j) => (pcov[j] === M ? v : null));
     return {
       values: vb.groups.map((g) => (hasAny(g.map((i) => daily[i])) ? sum(g.map((i) => daily[i])) : null)),
       dates: vb.groups.map((g) => prevDates[g[0]]),
@@ -636,7 +736,7 @@ function render() {
 
   const pv = prevB("pviews");
   lineChart(plot("chart-views"), {
-    labels: vb.labels, weekly, partial, uncovered: ub, marks: [...spikeMarks, ...relMarks], csv: "views",
+    labels: vb.labels, weekly, dashed, notes, uncovered: ub, marks: [...spikeMarks, ...relMarks], csv: "views", name: "Views",
     series: pv
       ? [{ name: "Views", color: c(PALETTE[0]), values: vb.values }, { name: "Previous period", color: ghost, ghost: true, ...pv }]
       : [
@@ -648,7 +748,7 @@ function render() {
   const cb = B(agg("clones"));
   const pc = prevB("pclones");
   lineChart(plot("chart-clones"), {
-    labels: cb.labels, weekly, partial, uncovered: ub, marks: relMarks, csv: "clones",
+    labels: cb.labels, weekly, dashed, notes, uncovered: ub, marks: relMarks, csv: "clones", name: "Clones",
     series: pc
       ? [{ name: "Clones", color: c(PALETTE[0]), values: cb.values }, { name: "Previous period", color: ghost, ghost: true, ...pc }]
       : [
@@ -659,25 +759,28 @@ function render() {
 
   // views by repo: the top repos in color, every other repo as its own thin
   // gray line (never summed into an "Other" that hides who moved).
-  // A repo keeps its color for the session (all-time rank in scope).
-  const ranked = [...per].sort((a, b) => b.tot.views - a.tot.views || a.r.full_name.localeCompare(b.r.full_name));
-  const withViews = ranked.filter((p) => p.tot.views > 0);
-  const top = withViews.slice(0, TOP_REPOS);
+  // The colored set and each repo's color come from all-time views in scope, so
+  // changing the range or period never repaints a line.
   const label = (p) => (state.owner ? p.r.name : p.r.full_name);
+  const rank = (p) => COLOR_RANK.get(p.r.full_name) ?? Infinity;
+  const byRank = [...per].sort((a, b) => rank(a) - rank(b));
+  const top = byRank.filter((p) => rank(p) < TOP_REPOS);
   const byRepo = [
-    ...withViews.slice(TOP_REPOS).map((p) => ({ name: label(p), color: ghost, context: true, values: B(p.views).values })),
-    ...top.map((p, k) => ({ name: label(p), color: c(PALETTE[k]), values: B(p.views).values })),
+    ...byRank.filter((p) => rank(p) >= TOP_REPOS && p.tot.views > 0).map((p) => ({ name: label(p), color: ghost, context: true, values: B(p.views).values })),
+    ...top.map((p) => ({ name: label(p), color: c(colorOf(p.r)), values: B(p.views).values })),
   ];
   $("#chart-byrepo").hidden = !!state.repo;
-  if (!state.repo) lineChart(plot("chart-byrepo"), { labels: vb.labels, weekly, partial, uncovered: ub, series: byRepo, csv: "views-by-repo" });
+  if (!state.repo)
+    lineChart(plot("chart-byrepo"), { labels: vb.labels, weekly, dashed, notes, uncovered: ub, series: byRepo, csv: "views-by-repo", name: "Views by repo" });
 
   const st = B(agg("stars"), "last");
   lineChart(plot("chart-stars"), {
-    labels: st.labels, weekly, marks: relMarks, csv: "stars",
+    labels: st.labels, weekly, marks: relMarks, csv: "stars", name: "Stars",
+    uncovered: st.values.map((v) => v == null),
     series: [{ name: "Stars", color: c(PALETTE[0]), values: st.values }],
   });
 
-  renderMultiples(per, B, vb.labels, weekly);
+  renderMultiples(per, B, vb.labels, weekly, dashed);
   renderInsights(per, spk, repos, dates);
   renderTable(per, B);
   // "since" only means something for entries that appeared after collection began
@@ -705,11 +808,17 @@ function rankColors() {
 }
 
 function renderPeriod(dates) {
-  const label = dates.length ? `${fmtMD.format(toDate(dates[0]))} – ${fmtMDY.format(toDate(dates.at(-1)))}` : "–";
+  const sameYear = dates.length && dates[0].slice(0, 4) === dates.at(-1).slice(0, 4);
+  const label = dates.length ? `${(sameYear ? fmtMD : fmtMDY).format(toDate(dates[0]))} – ${fmtMDY.format(toDate(dates.at(-1)))}` : "–";
   $("#period-label").textContent = label;
   const { start } = windowFor(state.days, state.offset + 1);
-  $("#prev").disabled = !state.days || addDays(start, state.days - 1) < FIRST;
-  $("#next").disabled = !state.days || state.offset === 0;
+  const prevOff = !state.days || addDays(start, state.days - 1) < FIRST;
+  const nextOff = !state.days || state.offset === 0;
+  for (const [id, off, other] of [["#prev", prevOff, "#next"], ["#next", nextOff, "#prev"]]) {
+    const b = $(id);
+    if (off && document.activeElement === b) $(other).disabled ? $("#period-label").focus() : $(other).focus();
+    b.disabled = off;
+  }
 }
 
 function renderDetail(repos, per) {
@@ -752,7 +861,7 @@ function renderInsights(per, spk, repos, dates) {
   // a referrer that first showed up after a repo's first collection is genuinely new
   const fresh = repos
     .flatMap((r) => r.referrers.map((x) => ({ ...x, repo: r.full_name, firstFetch: r.first_fetch })))
-    .filter((x) => dates.length && x.first_seen >= dates[0] && x.first_seen > (x.firstFetch || ""))
+    .filter((x) => dates.length && x.first_seen >= dates[0] && x.first_seen <= dates.at(-1) && x.first_seen > (x.firstFetch || ""))
     .sort((a, b) => b.count - a.count)[0];
   if (fresh) items.push(`New referrer: ${fresh.referrer} → ${fresh.repo}, first seen ${fmtMD.format(toDate(fresh.first_seen))}`);
   for (const t of items) ul.append(el("li", {}, t));
@@ -775,11 +884,16 @@ function renderTable(per, B) {
   table.replaceChildren();
   const head = el("tr");
   for (const [key, label] of COLS) {
-    const th = el("th", key === "trend" ? {} : { "data-key": key, scope: "col", tabindex: 0 }, label);
-    if (key === "dviews") th.title = "Views vs the previous period of the same length";
-    if (key === state.sortKey) {
-      th.setAttribute("aria-sort", state.sortDir < 0 ? "descending" : "ascending");
-      th.textContent += state.sortDir < 0 ? " ↓" : " ↑";
+    const th = el("th", { scope: "col" });
+    if (key === "trend") th.textContent = label;
+    else {
+      const b = el("button", { type: "button", class: "sort", "data-key": key, "data-fk": `sort:${key}` }, label);
+      if (key === "dviews") b.title = "Views vs the previous period of the same length";
+      if (key === state.sortKey) {
+        th.setAttribute("aria-sort", state.sortDir < 0 ? "descending" : "ascending");
+        b.append(el("span", { "aria-hidden": "true" }, state.sortDir < 0 ? " ↓" : " ↑"));
+      }
+      th.append(b);
     }
     head.append(th);
   }
@@ -790,38 +904,37 @@ function renderTable(per, B) {
     render();
   };
   head.addEventListener("click", (e) => {
-    const key = e.target.closest("th")?.dataset.key;
+    const key = e.target.closest("button.sort")?.dataset.key;
     if (key) sortBy(key);
   });
-  head.addEventListener("keydown", (e) => {
-    const key = e.target.closest("th")?.dataset.key;
-    if (key && (e.key === "Enter" || e.key === " ")) {
-      e.preventDefault();
-      sortBy(key);
-    }
-  });
-  const val = (p, k) => (k === "dviews" ? p.tot.dviews ?? -Infinity : p.tot[k]);
+  // rows without a value (no comparison, no stars) always sink to the bottom
+  const val = (p, k) => (k === "dviews" ? p.tot.dviews : p.tot[k]);
   const rows = [...per].sort((a, b) => {
     if (state.sortKey === "name") return state.sortDir * a.r.full_name.localeCompare(b.r.full_name);
-    return state.sortDir * (val(a, state.sortKey) - val(b, state.sortKey)) || a.r.full_name.localeCompare(b.r.full_name);
+    const va = val(a, state.sortKey);
+    const vb = val(b, state.sortKey);
+    if (va == null || vb == null) return (va == null) - (vb == null) || a.r.full_name.localeCompare(b.r.full_name);
+    return state.sortDir * (va - vb) || a.r.full_name.localeCompare(b.r.full_name);
   });
   for (const p of rows) {
     const tr = el("tr");
     const name = el("td", { class: "name" });
-    const btn = el("button", { type: "button", title: "Show only this repo" });
+    const btn = el("button", { type: "button", title: "Show only this repo", "data-fk": `row:${p.r.full_name}` });
     btn.append(el("span", { class: "own" }, p.r.owner + "/"), document.createTextNode(p.r.name));
     btn.addEventListener("click", () => setFilter(p.r.owner, p.r.full_name));
     name.append(btn);
     if (p.r.private) name.append(el("span", { class: "badge" }, "private"));
     const spark = el("td", { class: "spark" });
     spark.append(sparkline(B(p.views).values));
-    tr.append(name, spark, el("td", {}, fmt.format(p.tot.views)));
+    const num = (v) => (v == null || !p.tot.collected ? "–" : fmt.format(v));
+    tr.append(name, spark, el("td", {}, num(p.tot.views)));
     const d = el("td");
     if (state.days) d.append(deltaEl(p.cmp.views?.[0], p.cmp.views?.[1], !!p.cmp.views));
     else d.textContent = "";
     tr.append(d);
-    for (const k of ["visitors", "clones", "stars"]) tr.append(el("td", {}, fmt.format(p.tot[k])));
-    tr.append(el("td", {}, (p.tot.dstars > 0 ? "+" : "") + fmt.format(p.tot.dstars)));
+    for (const k of ["visitors", "clones"]) tr.append(el("td", {}, num(p.tot[k])));
+    tr.append(el("td", {}, p.tot.stars == null ? "–" : fmt.format(p.tot.stars)));
+    tr.append(el("td", {}, p.tot.dstars == null ? "–" : (p.tot.dstars > 0 ? "+" : "") + fmt.format(p.tot.dstars)));
     table.append(tr);
   }
   $("#repos-csv").onclick = () =>
@@ -844,7 +957,9 @@ function renderBars(host, items) {
     cur.first_seen = cur.count === it.count ? it.first_seen : cur.first_seen && it.first_seen ? (it.first_seen < cur.first_seen ? it.first_seen : cur.first_seen) : null;
     merged.set(k, cur);
   }
-  const list = [...merged.values()].sort((a, b) => b.count - a.count);
+  const all = [...merged.values()].sort((a, b) => b.count - a.count);
+  const LIMIT = 25;
+  const list = host.dataset.all === "1" ? all : all.slice(0, LIMIT);
   if (!list.length) return void host.append(el("div", { class: "none" }, "Nothing in the last 14 days"));
   const max = list[0].count;
   for (const it of list) {
@@ -861,6 +976,15 @@ function renderBars(host, items) {
     if (it.repo) row.addEventListener("click", () => setFilter(it.repo.split("/")[0], it.repo));
     host.append(row);
   }
+  if (all.length > LIMIT) {
+    const more = el("button", { type: "button", class: "ghostbtn small more", "data-fk": `more:${host.id}` },
+      host.dataset.all === "1" ? "Show top 25" : `Show all ${fmt.format(all.length)}`);
+    more.addEventListener("click", () => {
+      host.dataset.all = host.dataset.all === "1" ? "" : "1";
+      render();
+    });
+    host.append(more);
+  }
 }
 
 // ---------- controls & URL state ----------
@@ -869,7 +993,7 @@ function setFilter(owner, repo) {
   state.repo = repo;
   syncControls();
   update();
-  scrollTo({ top: 0, behavior: "smooth" });
+  scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
 }
 
 function syncControls() {
@@ -890,7 +1014,8 @@ function update() {
   const p = new URLSearchParams();
   for (const k of ["days", "offset", "owner", "repo", "gran", "compare", "scale"])
     if (state[k] !== DEFAULTS[k]) p.set(k, state[k] === true ? "1" : state[k]);
-  history.replaceState(null, "", p.size ? "#" + p : location.pathname + location.search);
+  const qs = p.toString();
+  history.replaceState(null, "", qs ? "#" + qs : location.pathname + location.search);
   rankColors();
   render();
 }
@@ -898,8 +1023,9 @@ function update() {
 function readHash() {
   const p = new URLSearchParams(location.hash.slice(1));
   Object.assign(state, DEFAULTS);
-  if (p.has("days")) state.days = Math.max(0, Number(p.get("days")) || 0);
-  state.offset = Math.max(0, Number(p.get("offset")) || 0);
+  if (p.has("days")) state.days = RANGES.includes(Number(p.get("days"))) ? Number(p.get("days")) : DEFAULTS.days;
+  const maxOffset = state.days && FIRST ? Math.ceil((Date.parse(LAST) - Date.parse(FIRST)) / DAY_MS / state.days) : 0;
+  state.offset = Math.min(maxOffset, Math.max(0, Math.trunc(Number(p.get("offset")) || 0)));
   state.owner = p.get("owner") || "";
   state.repo = p.get("repo") || "";
   state.gran = p.get("gran") === "week" ? "week" : "day";
@@ -965,10 +1091,13 @@ function renderChrome() {
 
 function bindKeys() {
   addEventListener("keydown", (e) => {
-    if (e.metaKey || e.ctrlKey || e.altKey) return;
-    const tag = e.target.tagName;
-    if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA" || $("#help").open) return;
+    if (e.metaKey || e.ctrlKey || e.altKey || $("#help").open) return;
     const k = e.key.toLowerCase();
+    // Esc and ? always work; single-character shortcuts can be turned off (WCAG 2.1.4)
+    if (k !== "escape" && k !== "?" && localStorage.getItem("shortcuts") === "off") return;
+    if (e.target.closest?.("input:not([type=checkbox]),select,textarea,[contenteditable]")) return;
+    // arrows belong to whatever control has focus; they page periods only from the page itself
+    if ((k === "arrowleft" || k === "arrowright") && e.target !== document.body) return;
     const ranges = { 1: 14, 2: 30, 3: 90, 4: 365, a: 0 };
     if (k in ranges) setRange(ranges[k]);
     else if (k === "arrowleft") shift(1);
@@ -1053,6 +1182,9 @@ async function main() {
   $("#next").addEventListener("click", () => shift(-1));
   $("#clear").addEventListener("click", clearFilters);
   $("#help-open").addEventListener("click", () => $("#help").showModal());
+  const sc = $("#shortcuts-on");
+  sc.checked = localStorage.getItem("shortcuts") !== "off";
+  sc.addEventListener("change", () => localStorage.setItem("shortcuts", sc.checked ? "on" : "off"));
   addEventListener("hashchange", () => {
     readHash();
     syncControls();

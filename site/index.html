@@ -18,30 +18,30 @@
     </span>
   </a>
   <p class="meta" id="meta"></p>
-  <button type="button" class="ghostbtn" id="help-open" title="Keyboard shortcuts (?)">?</button>
+  <button type="button" class="ghostbtn" id="help-open" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts" aria-keyshortcuts="?">?</button>
 </header>
 <div class="top status" id="status" hidden></div>
 
 <nav class="filters" aria-label="Filters">
   <div class="seg" role="group" aria-label="Date range" id="range">
-    <button data-days="14" title="1">14d</button>
-    <button data-days="30" title="2">30d</button>
-    <button data-days="90" title="3">90d</button>
-    <button data-days="365" title="4">1y</button>
-    <button data-days="0" title="A">All</button>
+    <button data-days="14" title="Shortcut: 1" aria-keyshortcuts="1">14d</button>
+    <button data-days="30" title="Shortcut: 2" aria-keyshortcuts="2">30d</button>
+    <button data-days="90" title="Shortcut: 3" aria-keyshortcuts="3">90d</button>
+    <button data-days="365" title="Shortcut: 4" aria-keyshortcuts="4">1y</button>
+    <button data-days="0" title="Shortcut: A" aria-keyshortcuts="A">All</button>
   </div>
   <div class="period">
     <button type="button" class="ghostbtn" id="prev" title="Previous period (←)" aria-label="Previous period">‹</button>
-    <span id="period-label"></span>
+    <span id="period-label" tabindex="-1"></span>
     <button type="button" class="ghostbtn" id="next" title="Next period (→)" aria-label="Next period">›</button>
   </div>
   <label>Owner <select id="owner"><option value="">All</option></select></label>
   <label>Repo <select id="repo"><option value="">All</option></select></label>
   <div class="seg" role="group" aria-label="Granularity" id="gran">
     <button data-gran="day">Daily</button>
-    <button data-gran="week" title="W">Weekly</button>
+    <button data-gran="week" title="Shortcut: W" aria-keyshortcuts="W">Weekly</button>
   </div>
-  <label class="check" title="X"><input type="checkbox" id="compare"> Compare to previous period</label>
+  <label class="check" title="Shortcut: X"><input type="checkbox" id="compare"> Compare to previous period</label>
   <button type="button" class="ghostbtn" id="clear" hidden title="Esc">Clear filters</button>
 </nav>
 
@@ -87,8 +87,8 @@
 
 <footer class="top foot" id="foot"></footer>
 
-<dialog id="help">
-  <h2>Keyboard shortcuts</h2>
+<dialog id="help" aria-labelledby="help-title">
+  <h2 id="help-title">Keyboard shortcuts</h2>
   <dl>
     <dt>1 2 3 4 A</dt><dd>14 days, 30 days, 90 days, 1 year, all</dd>
     <dt>← →</dt><dd>Previous / next period</dd>
@@ -97,10 +97,12 @@
     <dt>/</dt><dd>Pick a repo</dd>
     <dt>Esc</dt><dd>Clear filters</dd>
   </dl>
+  <label class="check"><input type="checkbox" id="shortcuts-on" checked> Single-key shortcuts (1 2 3 4 A X W / ← →)</label>
   <form method="dialog"><button class="ghostbtn">Close</button></form>
 </dialog>
 
-<div class="tooltip" id="tooltip" role="status" hidden></div>
+<div class="tooltip" id="tooltip" aria-hidden="true" hidden></div>
+<div class="sr-only" id="sr-live" aria-live="polite"></div>
 <script type="module" src="app.js"></script>
 </body>
 </html>
