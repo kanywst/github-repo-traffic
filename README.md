@@ -1,67 +1,84 @@
 # github-repo-traffic
 
-A dashboard for GitHub traffic across every repo you can push to: your own and those of your orgs, all in one place, with history kept past GitHub's 14-day limit.
+A dashboard for GitHub traffic across your repos and your orgs' repos in one place, with history kept past GitHub's 14-day limit.
 
 GitHub only keeps the last 14 days of views and clones. A scheduled workflow fetches them every day, keeps the history on a `data` branch, and deploys a static dashboard to GitHub Pages.
 
 - Views, visitor-days, clones and stars over time, daily or weekly
 - Comparison with the previous period, as deltas and as an overlay
-- A line for each repo's views, plus a sortable table with sparklines
+- Every repo shown: the top repos in color, the rest as individual lines, plus a small chart per repo and a sortable table
 - Referrers and popular content, with when each referrer first appeared and its best 14-day window
-- Spike detection, release markers, and hatched spans for days that were never collected
+- Spike detection, release markers, dashed incomplete days, and hatched spans for days that were never collected
 - Filters for owner, repo and date range, kept in the URL so a view can be shared
-- Keyboard shortcuts (press `?`), CSV export, dark mode
+- Keyboard shortcuts (press `?`, can be turned off), CSV export, dark mode
 - [shields.io endpoint](https://shields.io/badges/endpoint-badge) badges for public repos
 
 No dependencies. The collector and the build are plain Node scripts, and the site is HTML, CSS and JS with hand-drawn SVG.
 
 ## Set up your own
 
-1. Click **Use this template** to make your own copy. A copy made with **Use this template** starts with an empty history and has scheduled workflows enabled. A fork disables them until you turn them on in the Actions tab.
+1. Click **Use this template** to make your own copy, and leave **Include all branches** unchecked. That option would copy this repo's `data` branch, and someone else's repos would show up on your dashboard. A fork has the same problem and also starts with scheduled workflows disabled.
 2. Create a token. It needs push access to the repos, because GitHub only shows traffic to people who can push.
-   - **Classic PAT**: give it `public_repo` for public repos only, or `repo` to include private repos. Add `read:org` as well. If an org uses SSO or restricts classic tokens, authorize the token for that org too.
-   - **Fine-grained PAT**: it covers only one owner, so use it only if you track a single user or org. Grant it *Administration: read* and *Metadata: read*.
+   - **Classic PAT** (works across your account and several orgs): give it `public_repo` and `read:org`. Use `repo` instead of `public_repo` only if you set `INCLUDE_PRIVATE`. If an org uses SSO or restricts classic tokens, authorize the token for that org. Set an expiration you will remember. When the token expires, collection stops, and a gap of more than 14 days cannot be filled later.
+   - **Fine-grained PAT**: it covers only one owner, so use it only if you track a single user or org. Set *Repository access* to **All repositories**, and grant *Administration: read* and *Metadata: read*. Release markers on private repos also need *Contents: read*. If the org requires approval, the token reads nothing private until it is approved.
 3. In the repo's **Settings → Secrets and variables → Actions**, set the following:
 
    | Name | Kind | Value |
    | --- | --- | --- |
    | `TRAFFIC_TOKEN` | secret | the token |
-   | `OWNERS` | variable | comma-separated users and orgs, e.g. `octocat,my-org`. Empty means every owner you can push to. |
-   | `EXCLUDE` | variable | optional. `owner/repo` entries to skip. |
-   | `INCLUDE_PRIVATE` | variable | `true` to collect and publish private repos. Default is off. |
+   | `OWNERS` | variable | comma-separated users and orgs, e.g. `octocat,my-org`. Empty means only the token owner's own repos. `*` means every owner you can push to. |
+   | `EXCLUDE` | variable | optional. Comma-separated `owner/repo` entries to skip. |
+   | `INCLUDE_PRIVATE` | variable | `true` to collect and publish private repos. Default is off. It is refused when this repo is public. |
    | `INCLUDE_FORKS` | variable | `true` to include forks. |
 
 4. In **Settings → Pages**, set **Source** to **GitHub Actions**.
-5. In **Actions → Collect traffic**, click **Run workflow**. It then runs every day at 23:40 UTC.
+5. In **Actions → Collect traffic**, click **Run workflow**. After that it runs every day at 23:40 UTC. GitHub can delay scheduled runs, and in a public repo it disables them after 60 days without activity. If that happens, re-enable the workflow in the Actions tab.
+
+Collected repos are those you own or belong to through an org (`owner,organization_member`) and can push to. Archived repos are skipped, and so are forks and private repos unless you turn them on.
 
 > [!WARNING]
-> The Pages site of a public repo is public, and so is the `data` branch. With `INCLUDE_PRIVATE=true`, the names, paths and traffic of your private repos are published as well. Turn it on only when the repo is private, and Pages is restricted to your account or org where your plan allows that.
+> The dashboard, and the `data` branch of a public repo, are public. That includes traffic figures that GitHub otherwise shows only to people with push access. This matters most for org repos, so set `OWNERS` deliberately.
+>
+> A Pages site can be made private only by an organization on GitHub Enterprise Cloud. Everywhere else, Pages stays public even when the repo is private. Turn on `INCLUDE_PRIVATE` only in that setup.
 
 ## How the data works
 
-- **Coverage.** Each daily run fetches the 14 days ending that day. A missed run is no problem as long as the next one comes within 14 days. A longer outage leaves a gap, and the dashboard draws it hatched instead of as zero.
-- **Today is partial.** Traffic is bucketed by UTC day, and the last day is still filling up, so it is drawn dashed. Later runs overwrite it with the higher count.
+- **Coverage.** Each daily run records the days the API actually returned, which are the last 14 days, with or without today. A missed run does no harm as long as the next one comes within 14 days. A longer outage leaves a gap, and the dashboard draws it hatched instead of as zero.
+- **Incomplete days are dashed.** This covers today (still being counted), a partial first or last week, and any day only some of the selected repos were collected. Deltas compare only days that were collected in both periods, and they leave out the day still being counted.
 - **Uniques can't be summed.** GitHub's daily `uniques` counts each day on its own. Their sum is shown as *visitor-days*. The real deduplicated number exists only for GitHub's 14-day window, and is shown as *Unique visitors*.
 - **Referrers and paths** are rolling 14-day windows, kept as one snapshot per run. They are never added together across runs. The dashboard shows the latest window, when each entry first appeared, and its best window.
 - **Stars** are a daily snapshot of the star count, starting the day collection began.
+- **Repos that leave the selection** stop being published. This covers repos excluded, dropped from `OWNERS`, archived, or no longer pushable. A renamed or transferred repo keeps its history under the new name. A repo that is deleted or made private has its file removed from the `data` branch. Earlier commits on that branch still contain it.
 
 Files on the `data` branch:
 
 ```text
-<owner>/<repo>.json   views, clones, stars, referrer/path snapshots, 14-day rollups, releases
-_status.json          last run: repo count and per-repo errors (403 = no push access)
+<owner>/<repo>.json   views, clones, coverage, stars, referrer/path snapshots, 14-day rollups, releases
+_status.json          last run: token owner (for the header avatar), selected repos, per-repo errors
 ```
+
+A per-repo error with status 403 usually means the token lacks access: missing scope, SSO not authorized, or a fine-grained token awaiting approval. Rate limits are retried and reported as 429.
+
+## Badges
+
+For a public repo:
+
+```text
+https://img.shields.io/endpoint?url=https://<user>.github.io/<this-repo>/badges/<owner>/<repo>/views.json
+```
+
+`clones.json` works the same way.
 
 ## Local
 
 ```sh
-npm run preview                       # synthetic sample data, http://127.0.0.1:8765
-GITHUB_TOKEN=... OWNERS=me npm run collect   # writes ./data
-npm run build                         # ./data -> ./dist
+npm run preview                                 # synthetic sample data at http://127.0.0.1:8765 (needs python3)
+GITHUB_TOKEN=... OWNERS=me npm run collect      # writes ./data
+npm run build                                   # ./data -> ./dist
 ```
 
-Requires Node 20 or newer.
+Requires Node 22 or newer. The workflow uses Node 24.
 
 ## Icon
 
-Replace `site/icon.svg` with your own image. It is used both as the header mark and as the favicon.
+The header and favicon show the token owner's GitHub avatar, which is bundled at build time. Visitors' browsers never fetch it from GitHub. Without collected data, the site falls back to `site/icon.svg`.
