@@ -79,6 +79,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          # a run that queued behind a newer push must still deploy the latest site code
+          ref: ${{ github.event.repository.default_branch }}
       - name: Mount data branch
         run: |
           set +e
