@@ -2,36 +2,42 @@ name: Collect traffic
 
 on:
   schedule:
-    - cron: "40 23 * * *" # daily, near the end of the UTC day GitHub buckets traffic by
+    - cron: "40 23 * * *" # daily; GitHub buckets traffic by UTC day
   workflow_dispatch:
   push:
     branches: [main]
     paths: ["site/**", "scripts/build.mjs", ".github/workflows/collect.yml"]
 
-concurrency:
-  group: traffic
-  cancel-in-progress: false
+permissions: {}
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
-
-# History lives on the `data` branch, mounted at ./data, so main stays code-only
-# and a copy made with "Use this template" starts with an empty history.
+# History lives on the `data` branch, mounted at ./data, so main stays code-only.
 jobs:
   collect:
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+    # one writer to the data branch at a time; a queued collection is never replaced by a deploy
+    concurrency:
+      group: traffic-collect
+      cancel-in-progress: false
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v7
       - name: Mount data branch
         run: |
-          if git ls-remote --exit-code --heads origin data >/dev/null; then
-            git fetch --depth=1 origin data
+          set +e
+          git ls-remote --exit-code origin refs/heads/data >/dev/null
+          rc=$?
+          set -e
+          if [ "$rc" = 0 ]; then
+            git fetch --depth=1 origin refs/heads/data
             git worktree add -B data data FETCH_HEAD
-          else
+          elif [ "$rc" = 2 ]; then
             git worktree add --orphan -b data data
+          else
+            echo "::error::could not query the data branch (git ls-remote exit $rc)"
+            exit 1
           fi
       - uses: actions/setup-node@v7
         with:
@@ -58,8 +64,16 @@ jobs:
 
   deploy:
     needs: collect
-    if: always() && (needs.collect.result == 'success' || needs.collect.result == 'skipped')
+    if: ${{ !cancelled() && (needs.collect.result == 'success' || needs.collect.result == 'skipped') }}
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: traffic-deploy
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -67,11 +81,18 @@ jobs:
       - uses: actions/checkout@v7
       - name: Mount data branch
         run: |
-          if git ls-remote --exit-code --heads origin data >/dev/null; then
-            git fetch --depth=1 origin data
+          set +e
+          git ls-remote --exit-code origin refs/heads/data >/dev/null
+          rc=$?
+          set -e
+          if [ "$rc" = 0 ]; then
+            git fetch --depth=1 origin refs/heads/data
             git worktree add --detach data FETCH_HEAD
+          elif [ "$rc" = 2 ]; then
+            mkdir data # no data yet: publish an empty dashboard
           else
-            mkdir data
+            echo "::error::could not query the data branch (git ls-remote exit $rc); not deploying an empty site"
+            exit 1
           fi
       - uses: actions/setup-node@v7
         with:
