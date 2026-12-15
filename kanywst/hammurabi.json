@@ -409,6 +409,12 @@
    "date": "2026-12-15",
    "prerelease": false,
    "url": "https://github.com/kanywst/hammurabi/releases/tag/v2.11.2"
+  },
+  {
+   "tag": "v2.11.3",
+   "date": "2026-12-15",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/hammurabi/releases/tag/v2.11.3"
   }
  ],
  "repo": {
