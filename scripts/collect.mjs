@@ -17,7 +17,7 @@
 //   EXCLUDE           optional, comma list of owner/repo to skip
 //   DATA_DIR          default: data
 
-import { mkdir, readdir, readFile, rename, rm, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, rename, rm, stat, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
@@ -193,6 +193,8 @@ function mergeRec(into, from) {
 async function collect(repo) {
   const file = fileFor(repo.full_name);
   const rec = await readRec(file);
+  // reconcile could not move another repo's history out of this file: never adopt it
+  if (rec.repo?.id && rec.repo.id !== repo.id) throw new Error(`${file} still holds ${rec.repo.full_name} (id ${rec.repo.id}); retrying next run`);
   for (const k of ["views", "clones", "stars", "referrers", "paths", "rollup"]) rec[k] ||= {};
   rec.fetches ||= [];
   const base = `/repos/${repo.full_name}/traffic`;
@@ -301,7 +303,11 @@ async function reconcileFile(file, selectedRepos) {
     console.log(`removed ${name} (now private)`);
   } else if (live.full_name !== name && byName.has(live.full_name)) {
     const target = fileFor(live.full_name);
-    await writeRec(target, mergeRec(await readRec(target), rec));
+    const [a, b] = await Promise.all([stat(file), stat(target).catch(() => null)]);
+    if (b && a.ino === b.ino && a.dev === b.dev) return; // case-only rename on a case-insensitive FS: one file
+    const t = await readRec(target);
+    // a file another repo left at the new name is not this repo's history
+    await writeRec(target, mergeRec(t.repo?.id && t.repo.id !== live.id ? {} : t, rec));
     await rm(file);
     console.log(`merged ${name} -> ${live.full_name}`);
   }
