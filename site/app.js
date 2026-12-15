@@ -555,7 +555,17 @@ function render() {
       pviews: sum(s.pviews), pvisitors: sum(s.pvisitors), pclones: sum(s.pclones),
       stars: lastStar ?? 0, dstars: lastStar != null && firstStar != null ? lastStar - firstStar : 0,
     };
-    s.tot.dviews = hasAny(s.pviews) && !s.pviews.includes(null) ? pctChange(s.tot.views, s.tot.pviews) : null;
+    // deltas compare day j with day j - days, only where both were collected; the partial last day is left out
+    const paired = (cur, prev) => {
+      let c = 0, q = 0, k = 0;
+      cur.forEach((v, j) => {
+        if (v == null || prev[j] == null || (partial && j === N - 1)) return;
+        c += v; q += prev[j]; k++;
+      });
+      return k ? [c, q] : null;
+    };
+    s.cmp = { views: paired(s.views, s.pviews), visitors: paired(s.visitors, s.pvisitors), clones: paired(s.clones, s.pclones) };
+    s.tot.dviews = s.cmp.views ? pctChange(...s.cmp.views) : null;
     s.r = r;
     return s;
   });
@@ -564,7 +574,11 @@ function render() {
   const total = (k) => sum(per.map((p) => p.tot[k]));
   const uncovered = agg("views").map((v) => v == null);
   // previous period counts as complete only if every selected repo was collected through all of it
-  const prevComplete = state.days > 0 && per.length > 0 && per.every((p) => p.r.covered.length && !p.pviews.includes(null));
+  const cmpTotal = (k) => {
+    const xs = per.map((p) => p.cmp[k]).filter(Boolean);
+    return xs.length ? [sum(xs.map((x) => x[0])), sum(xs.map((x) => x[1]))] : null;
+  };
+  const cmpDelta = (k) => { const v = cmpTotal(k); return deltaEl(v?.[0], v?.[1], !!v); };
 
   renderPeriod(dates);
   renderDetail(repos, per);
@@ -575,10 +589,10 @@ function render() {
   const roll = repos.map((r) => r.rollup).filter(Boolean);
   const ds = total("dstars");
   const tileDefs = [
-    ["Views", total("views"), deltaEl(total("views"), total("pviews"), prevComplete)],
-    ["Visitor-days", total("visitors"), deltaEl(total("visitors"), total("pvisitors"), prevComplete), "daily unique visitors, summed"],
+    ["Views", total("views"), cmpDelta("views")],
+    ["Visitor-days", total("visitors"), cmpDelta("visitors"), "daily unique visitors, summed"],
     ["Unique visitors", roll.length ? sum(roll.map((r) => r.views.uniques)) : null, null, "GitHub's last 14 days" + (repos.length > 1 ? ", per repo summed" : "")],
-    ["Clones", total("clones"), deltaEl(total("clones"), total("pclones"), prevComplete), `${fmt.format(total("cloners"))} cloner-days`],
+    ["Clones", total("clones"), cmpDelta("clones"), `${fmt.format(total("cloners"))} cloner-days`],
     ["Stars", total("stars"), null, `${ds >= 0 ? "+" : ""}${fmt.format(ds)} in range`],
   ];
   for (const [label, value, delta, sub] of tileDefs) {
@@ -610,8 +624,12 @@ function render() {
 
   const prevB = (k) => {
     if (!state.compare || !prevDates.length) return null;
-    const pb = bucket(prevDates, agg(k, prevDates.length));
-    return { values: vb.labels.map((_, i) => pb.values[i] ?? null), dates: pb.labels };
+    // prevDates[j] is dates[j] - days: group the previous days exactly like the current ones
+    const daily = agg(k, prevDates.length);
+    return {
+      values: vb.groups.map((g) => (hasAny(g.map((i) => daily[i])) ? sum(g.map((i) => daily[i])) : null)),
+      dates: vb.groups.map((g) => prevDates[g[0]]),
+    };
   };
   const plot = (id) => document.querySelector(`#${id} .plot`);
   const ghost = c("--series-other");
@@ -799,7 +817,7 @@ function renderTable(per, B) {
     spark.append(sparkline(B(p.views).values));
     tr.append(name, spark, el("td", {}, fmt.format(p.tot.views)));
     const d = el("td");
-    if (state.days) d.append(deltaEl(p.tot.views, p.tot.pviews, p.tot.dviews != null || (p.tot.pviews === 0 && !p.pviews.includes(null))));
+    if (state.days) d.append(deltaEl(p.cmp.views?.[0], p.cmp.views?.[1], !!p.cmp.views));
     else d.textContent = "";
     tr.append(d);
     for (const k of ["visitors", "clones", "stars"]) tr.append(el("td", {}, fmt.format(p.tot[k])));
