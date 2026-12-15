@@ -13,18 +13,13 @@ const DATA_DIR = process.env.DATA_DIR || "data";
 const OUT_DIR = process.env.OUT_DIR || "dist";
 const INCLUDE_PRIVATE = process.env.INCLUDE_PRIVATE === "true";
 
+// data/<owner>/<repo>.json only. Repo names may start with "." or "_" (.github);
+// owner logins never do, so skipping dot-dirs only drops .git.
 async function* walk(dir) {
-  let entries;
-  try {
-    entries = await readdir(dir, { withFileTypes: true });
-  } catch {
-    return;
-  }
-  for (const e of entries) {
-    if (e.name.startsWith(".")) continue;
-    const p = path.join(dir, e.name);
-    if (e.isDirectory()) yield* walk(p);
-    else if (e.name.endsWith(".json") && !e.name.startsWith("_")) yield p;
+  for (const o of await readdir(dir, { withFileTypes: true }).catch(() => [])) {
+    if (!o.isDirectory() || o.name.startsWith(".")) continue;
+    for (const f of await readdir(path.join(dir, o.name), { withFileTypes: true }))
+      if (f.isFile() && f.name.endsWith(".json")) yield path.join(dir, o.name, f.name);
   }
 }
 
@@ -59,23 +54,41 @@ function foldSnapshots(snaps = {}, key) {
   return latest.map((it) => ({ ...it, ...hist.get(it[key]) }));
 }
 
+let raw = null;
+try {
+  raw = JSON.parse(await readFile(path.join(DATA_DIR, "_status.json"), "utf8"));
+} catch {}
+// Publish only what the last collection selected: files left behind by repos that
+// were excluded, dropped from OWNERS, archived or lost stay out of the site.
+// (No list = old data or sample data: publish everything.)
+const active = Array.isArray(raw?.active) ? new Set(raw.active) : null;
+
 const repos = [];
 for await (const file of walk(DATA_DIR)) {
-  const rec = JSON.parse(await readFile(file, "utf8"));
+  let rec;
+  try {
+    rec = JSON.parse(await readFile(file, "utf8"));
+  } catch (e) {
+    console.warn(`skip ${file}: ${e.message}`); // one bad file must not take the site down
+    continue;
+  }
   if (!rec.repo) continue;
   if (rec.repo.private && !INCLUDE_PRIVATE) continue;
-  const rollDates = Object.keys(rec.rollup || {}).sort();
+  if (active && !active.has(rec.repo.full_name)) continue;
+  // a 14-day rollup is only current if it came from the latest fetch
+  const lastFetch = rec.collected || rec.fetches?.at(-1) || rec.updated;
+  const rollup = rec.rollup?.[lastFetch] ?? null;
   repos.push({
     ...rec.repo,
     since: rec.since,
     updated: rec.updated,
-    covered: coverage(rec.fetches, rec.since, rec.updated),
+    covered: rec.covered || coverage(rec.fetches, rec.since, rec.updated),
     first_fetch: rec.fetches?.[0] || rec.updated,
     forks: rec.forks,
     views: rec.views,
     clones: rec.clones,
     stars: rec.stars,
-    rollup: rollDates.length ? rec.rollup[rollDates.at(-1)] : null,
+    rollup,
     releases: rec.releases || [],
     referrers: foldSnapshots(rec.referrers, "referrer"),
     paths: foldSnapshots(rec.paths, "path"),
@@ -83,12 +96,17 @@ for await (const file of walk(DATA_DIR)) {
 }
 repos.sort((a, b) => a.full_name.localeCompare(b.full_name));
 
-let status = null;
-try {
-  status = JSON.parse(await readFile(path.join(DATA_DIR, "_status.json"), "utf8"));
-  // never leak names of private repos this build does not publish
-  status.errors = status.errors.filter((e) => INCLUDE_PRIVATE || !e.private);
-} catch {}
+// Only fields that describe what is published; never the active list or the
+// errors of repos this build does not publish (they may name private repos).
+const shown = new Set(repos.map((r) => r.full_name));
+const status = raw
+  ? {
+      collected: raw.collected,
+      viewer: raw.viewer ?? null,
+      repos: repos.length,
+      errors: (Array.isArray(raw.errors) ? raw.errors : []).filter((e) => !e.private && (!active || shown.has(e.repo) || active.has(e.repo))),
+    }
+  : null;
 
 await rm(OUT_DIR, { recursive: true, force: true });
 await mkdir(OUT_DIR, { recursive: true });
