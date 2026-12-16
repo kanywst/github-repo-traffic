@@ -212,7 +212,10 @@ function lineChart(host, opts) {
   const n = labels.length;
   const sc = niceScale(maxOf(series.map((s) => maxOf(s.values, 0)), 0));
   const x = (i) => m.l + (n === 1 ? pw / 2 : (i * pw) / (n - 1));
-  const y = (v) => m.t + ph - (v / sc.max) * ph;
+  // values below 0 (stars lost) extend the axis down by whole steps; 0 stays the baseline
+  const minV = Math.min(0, ...series.flatMap((s) => s.values.filter((v) => v != null)));
+  const lo = minV < 0 ? -Math.ceil(-minV / sc.step) * sc.step : 0;
+  const y = (v) => m.t + ph - ((v - lo) / (sc.max - lo)) * ph;
   const half = n > 1 ? pw / (n - 1) / 2 : pw / 2;
 
   const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "img" });
@@ -240,7 +243,7 @@ function lineChart(host, opts) {
   }
 
   const axis = sv("g", { class: "axis" });
-  for (let v = 0; v <= sc.max + 1e-9; v += sc.step) {
+  for (let v = lo; v <= sc.max + 1e-9; v += sc.step) {
     const yy = y(v);
     axis.append(sv("line", { x1: m.l, x2: W - m.r, y1: yy, y2: yy, class: v === 0 ? "baseline" : "gridline" }));
     const t = sv("text", { x: m.l - 8, y: yy + 4, "text-anchor": "end" });
@@ -798,11 +801,22 @@ function renderAll() {
   if (!state.repo)
     lineChart(plot("chart-byrepo"), { labels: vb.labels, weekly, dashed, notes, uncovered: ub, series: byRepo, csv: "views-by-repo", name: "Views by repo" });
 
-  const st = B(agg("stars"), "last");
+  // One repo: its star count. Several: stars gained since each repo's first snapshot
+  // in range, so a repo whose snapshots start mid-range adds 0, not a jump.
+  const gained = M > 1;
+  const starVals = gained
+    ? sumSeries(per.map((p) => {
+        const base = p.stars.find((v) => v != null);
+        return p.stars.map((v) => (v == null ? null : v - base));
+      }), N)
+    : agg("stars");
+  const st = B(starVals, "last");
+  const starName = gained ? "Stars gained" : "Stars";
+  $("#chart-stars figcaption").textContent = gained ? "Stars gained in range" : "Stars";
   lineChart(plot("chart-stars"), {
-    labels: st.labels, weekly, marks: relMarks, csv: "stars", name: "Stars",
+    labels: st.labels, weekly, marks: relMarks, csv: gained ? "stars-gained" : "stars", name: starName,
     uncovered: st.values.map((v) => v == null),
-    series: [{ name: "Stars", color: c(PALETTE[0]), values: st.values }],
+    series: [{ name: starName, color: c(PALETTE[0]), values: st.values }],
   });
 
   renderMultiples(per, B, vb.labels, weekly, dashedFor);
