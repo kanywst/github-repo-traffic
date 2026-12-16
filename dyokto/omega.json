@@ -581,6 +581,18 @@
    "date": "2026-12-05",
    "prerelease": false,
    "url": "https://github.com/dyokto/omega/releases/tag/omega-0.16.0"
+  },
+  {
+   "tag": "v0.17.1",
+   "date": "2026-12-16",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/v0.17.1"
+  },
+  {
+   "tag": "omega-0.17.1",
+   "date": "2026-12-16",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/omega/releases/tag/omega-0.17.1"
   }
  ],
  "repo": {
