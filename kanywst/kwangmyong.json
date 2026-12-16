@@ -55,6 +55,14 @@
   "2026-12-13": {
    "count": 3,
    "uniques": 3
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -113,11 +121,20 @@
   "2026-12-13": {
    "count": 24,
    "uniques": 6
+  },
+  "2026-12-14": {
+   "count": 8,
+   "uniques": 8
+  },
+  "2026-12-15": {
+   "count": 15,
+   "uniques": 8
   }
  },
  "stars": {
   "2026-12-14": 0,
-  "2026-12-15": 0
+  "2026-12-15": 0,
+  "2026-12-16": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -128,6 +145,13 @@
    }
   ],
   "2026-12-15": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 2
+   }
+  ],
+  "2026-12-16": [
    {
     "referrer": "github.com",
     "count": 3,
@@ -247,6 +271,62 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-16": [
+   {
+    "path": "/kanywst/kwangmyong",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kwangmyong/pull/17",
+    "title": "/pull/17",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kwangmyong/pull/19",
+    "title": "/pull/19",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kwangmyong/releases",
+    "title": "/releases",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kwangmyong/pull/18",
+    "title": "/pull/18",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kwangmyong/pull/20",
+    "title": "/pull/20",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kwangmyong/pull/21",
+    "title": "/pull/21",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kwangmyong/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kwangmyong/releases/tag/v0.6.0",
+    "title": "/releases/tag/v0.6.0",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -269,11 +349,22 @@
     "count": 231,
     "uniques": 93
    }
+  },
+  "2026-12-16": {
+   "views": {
+    "count": 14,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 249,
+    "uniques": 105
+   }
   }
  },
  "fetches": [
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -363,5 +454,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-15"
+ "collected": "2026-12-16"
 }

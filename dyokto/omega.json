@@ -55,6 +55,14 @@
   "2026-12-13": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-14": {
+   "count": 5,
+   "uniques": 1
+  },
+  "2026-12-15": {
+   "count": 11,
+   "uniques": 3
   }
  },
  "clones": {
@@ -113,11 +121,20 @@
   "2026-12-13": {
    "count": 49,
    "uniques": 7
+  },
+  "2026-12-14": {
+   "count": 1498,
+   "uniques": 73
+  },
+  "2026-12-15": {
+   "count": 1004,
+   "uniques": 112
   }
  },
  "stars": {
   "2026-12-14": 3,
-  "2026-12-15": 3
+  "2026-12-15": 3,
+  "2026-12-16": 3
  },
  "referrers": {
   "2026-12-14": [
@@ -137,6 +154,18 @@
     "referrer": "github.com",
     "count": 35,
     "uniques": 7
+   },
+   {
+    "referrer": "Bing",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 41,
+    "uniques": 8
    },
    {
     "referrer": "Bing",
@@ -269,6 +298,68 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-16": [
+   {
+    "path": "/dyokto/omega",
+    "title": "Overview",
+    "count": 38,
+    "uniques": 8
+   },
+   {
+    "path": "/dyokto/omega/pulls",
+    "title": "/pulls",
+    "count": 10,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/omega/pull/251",
+    "title": "/pull/251",
+    "count": 6,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/omega/issues",
+    "title": "/issues",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/omega/pull/280",
+    "title": "/pull/280",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/omega/blob/main/docs/policies.md",
+    "title": "/blob/main/docs/policies.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/omega/issues/263",
+    "title": "/issues/263",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/omega/pull/266",
+    "title": "/pull/266",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/omega/commits/main",
+    "title": "/commits/main",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/omega/pull/264",
+    "title": "/pull/264",
+    "count": 2,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -291,11 +382,22 @@
     "count": 2618,
     "uniques": 365
    }
+  },
+  "2026-12-16": {
+   "views": {
+    "count": 103,
+    "uniques": 22
+   },
+   "clones": {
+    "count": 4789,
+    "uniques": 493
+   }
   }
  },
  "fetches": [
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -499,5 +601,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-15"
+ "collected": "2026-12-16"
 }

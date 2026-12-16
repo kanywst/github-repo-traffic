@@ -55,6 +55,14 @@
   "2026-12-13": {
    "count": 15,
    "uniques": 5
+  },
+  "2026-12-14": {
+   "count": 26,
+   "uniques": 7
+  },
+  "2026-12-15": {
+   "count": 21,
+   "uniques": 6
   }
  },
  "clones": {
@@ -113,11 +121,20 @@
   "2026-12-13": {
    "count": 53,
    "uniques": 33
+  },
+  "2026-12-14": {
+   "count": 108,
+   "uniques": 37
+  },
+  "2026-12-15": {
+   "count": 149,
+   "uniques": 57
   }
  },
  "stars": {
   "2026-12-14": 43,
-  "2026-12-15": 43
+  "2026-12-15": 43,
+  "2026-12-16": 43
  },
  "referrers": {
   "2026-12-14": [
@@ -157,6 +174,33 @@
     "referrer": "Google",
     "count": 4,
     "uniques": 3
+   },
+   {
+    "referrer": "accessibleweb.com",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "dyokto.github.io",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "kaiyuanbang.cn",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 71,
+    "uniques": 11
+   },
+   {
+    "referrer": "Google",
+    "count": 3,
+    "uniques": 2
    },
    {
     "referrer": "accessibleweb.com",
@@ -299,6 +343,68 @@
     "count": 3,
     "uniques": 3
    }
+  ],
+  "2026-12-16": [
+   {
+    "path": "/dyokto/y509",
+    "title": "Overview",
+    "count": 115,
+    "uniques": 37
+   },
+   {
+    "path": "/dyokto/y509/pulls",
+    "title": "/pulls",
+    "count": 17,
+    "uniques": 6
+   },
+   {
+    "path": "/dyokto/y509/pull/192",
+    "title": "/pull/192",
+    "count": 12,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/y509/issues",
+    "title": "/issues",
+    "count": 10,
+    "uniques": 9
+   },
+   {
+    "path": "/dyokto/y509/discussions",
+    "title": "/discussions",
+    "count": 6,
+    "uniques": 5
+   },
+   {
+    "path": "/dyokto/y509/issues/190",
+    "title": "/issues/190",
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/y509/releases/tag/v1.19.0",
+    "title": "/releases/tag/v1.19.0",
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/y509/blob/main/Makefile",
+    "title": "/blob/main/Makefile",
+    "count": 5,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/y509/commits/main",
+    "title": "/commits/main",
+    "count": 5,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/y509/pull/187",
+    "title": "/pull/187",
+    "count": 4,
+    "uniques": 4
+   }
   ]
  },
  "rollup": {
@@ -321,11 +427,22 @@
     "count": 2097,
     "uniques": 417
    }
+  },
+  "2026-12-16": {
+   "views": {
+    "count": 298,
+    "uniques": 57
+   },
+   "clones": {
+    "count": 1971,
+    "uniques": 453
+   }
   }
  },
  "fetches": [
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -529,5 +646,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-15"
+ "collected": "2026-12-16"
 }

@@ -53,12 +53,12 @@
    "uniques": 0
   },
   "2026-12-14": {
-   "count": 0,
-   "uniques": 0
+   "count": 14,
+   "uniques": 1
   },
   "2026-12-15": {
-   "count": 0,
-   "uniques": 0
+   "count": 3,
+   "uniques": 1
   }
  },
  "clones": {
@@ -115,25 +115,89 @@
    "uniques": 0
   },
   "2026-12-14": {
-   "count": 0,
-   "uniques": 0
+   "count": 94,
+   "uniques": 23
   },
   "2026-12-15": {
-   "count": 0,
-   "uniques": 0
+   "count": 119,
+   "uniques": 42
   }
  },
  "stars": {
   "2026-12-14": 0,
-  "2026-12-15": 0
+  "2026-12-15": 0,
+  "2026-12-16": 0
  },
  "referrers": {
   "2026-12-14": [],
-  "2026-12-15": []
+  "2026-12-15": [],
+  "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 1
+   }
+  ]
  },
  "paths": {
   "2026-12-14": [],
-  "2026-12-15": []
+  "2026-12-15": [],
+  "2026-12-16": [
+   {
+    "path": "/dyokto/backstage-plugin-omega",
+    "title": "Overview",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/backstage-plugin-omega/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/backstage-plugin-omega/pull/9",
+    "title": "/pull/9",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/backstage-plugin-omega/pull/1",
+    "title": "/pull/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/backstage-plugin-omega/pull/2",
+    "title": "/pull/2",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/backstage-plugin-omega/pull/2/changes/6c5b929796b3882bb3f79b9dfdc95b7b895fc20e..be0e8c0e9002527fade342a860943ae164266ef5",
+    "title": "/pull/2/changes/6c5b929796b3882bb3f79b9dfdc95b7b895fc20e..be0e8c0e9002527fade342a860943ae164266ef5",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/backstage-plugin-omega/pull/4",
+    "title": "/pull/4",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/backstage-plugin-omega/pull/5",
+    "title": "/pull/5",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/backstage-plugin-omega/pull/8",
+    "title": "/pull/8",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
  },
  "rollup": {
   "2026-12-14": {
@@ -155,11 +219,22 @@
     "count": 0,
     "uniques": 0
    }
+  },
+  "2026-12-16": {
+   "views": {
+    "count": 17,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 213,
+    "uniques": 63
+   }
   }
  },
  "fetches": [
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "since": "2026-12-01",
  "updated": "2026-12-15",
@@ -182,5 +257,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-15"
+ "collected": "2026-12-16"
 }

@@ -55,6 +55,14 @@
   "2026-12-13": {
    "count": 6,
    "uniques": 4
+  },
+  "2026-12-14": {
+   "count": 7,
+   "uniques": 5
+  },
+  "2026-12-15": {
+   "count": 8,
+   "uniques": 4
   }
  },
  "clones": {
@@ -113,11 +121,20 @@
   "2026-12-13": {
    "count": 31,
    "uniques": 19
+  },
+  "2026-12-14": {
+   "count": 25,
+   "uniques": 10
+  },
+  "2026-12-15": {
+   "count": 24,
+   "uniques": 20
   }
  },
  "stars": {
   "2026-12-14": 15,
-  "2026-12-15": 15
+  "2026-12-15": 15,
+  "2026-12-16": 15
  },
  "referrers": {
   "2026-12-14": [
@@ -147,6 +164,28 @@
     "referrer": "github.com",
     "count": 5,
     "uniques": 2
+   },
+   {
+    "referrer": "chatgpt.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-16": [
+   {
+    "referrer": "Google",
+    "count": 18,
+    "uniques": 14
+   },
+   {
+    "referrer": "github.com",
+    "count": 8,
+    "uniques": 4
+   },
+   {
+    "referrer": "DuckDuckGo",
+    "count": 3,
+    "uniques": 1
    },
    {
     "referrer": "chatgpt.com",
@@ -279,6 +318,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-16": [
+   {
+    "path": "/kanywst/a2acode",
+    "title": "Overview",
+    "count": 58,
+    "uniques": 43
+   },
+   {
+    "path": "/kanywst/a2acode/pulls",
+    "title": "/pulls",
+    "count": 9,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/pull/104",
+    "title": "/pull/104",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/pull/105",
+    "title": "/pull/105",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/tree/main/src/a2acode",
+    "title": "/tree/main/src/a2acode",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/.dockerignore",
+    "title": "/blob/main/.dockerignore",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/assets/demo.gif",
+    "title": "/blob/main/assets/demo.gif",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/pyproject.toml",
+    "title": "/blob/main/pyproject.toml",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/src/a2acode/backends/claude.py",
+    "title": "/blob/main/src/a2acode/backends/claude.py",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -301,11 +402,22 @@
     "count": 398,
     "uniques": 176
    }
+  },
+  "2026-12-16": {
+   "views": {
+    "count": 90,
+    "uniques": 45
+   },
+   "clones": {
+    "count": 417,
+    "uniques": 191
+   }
   }
  },
  "fetches": [
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -425,5 +537,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-15"
+ "collected": "2026-12-16"
 }

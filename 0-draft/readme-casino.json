@@ -55,6 +55,14 @@
   "2026-12-13": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -113,11 +121,20 @@
   "2026-12-13": {
    "count": 19,
    "uniques": 9
+  },
+  "2026-12-14": {
+   "count": 5,
+   "uniques": 5
+  },
+  "2026-12-15": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "stars": {
   "2026-12-14": 0,
-  "2026-12-15": 0
+  "2026-12-15": 0,
+  "2026-12-16": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -140,6 +157,18 @@
    },
    {
     "referrer": "0-draft.github.io",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-16": [
+   {
+    "referrer": "0-draft.github.io",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "github.com",
     "count": 1,
     "uniques": 1
    }
@@ -269,6 +298,56 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-16": [
+   {
+    "path": "/0-draft/readme-casino",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/0-draft/casino",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/casino/pull/15",
+    "title": "/pull/15",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/casino/issues/new",
+    "title": "/issues/new",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/casino/pull/15/checks",
+    "title": "/pull/15/checks",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/casino/pull/15/commits/997fee3ec833c11bf0ab673d0b5d195e9ed4e708",
+    "title": "/pull/15/commits/997fee3ec833c11bf0ab673d0b5d195e9ed4e708",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/casino/pull/16",
+    "title": "/pull/16",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/casino/pull/17",
+    "title": "/pull/17",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -291,11 +370,22 @@
     "count": 145,
     "uniques": 75
    }
+  },
+  "2026-12-16": {
+   "views": {
+    "count": 12,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 144,
+    "uniques": 75
+   }
   }
  },
  "fetches": [
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -318,5 +408,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-15"
+ "collected": "2026-12-16"
 }
