@@ -293,7 +293,7 @@ async function reconcileFile(file, selectedRepos) {
       return; // 5xx / rate limit: leave it for the next run
     }
   }
-  if (same && live.id === same.id) {
+  if ((same && live.id === same.id) || (rec.repo.id && live.id !== rec.repo.id && byName.has(live.full_name))) {
     // The old repo is out of scope and its name now belongs to another repo:
     // its history must not be merged into the newcomer's.
     await rm(file);
@@ -307,9 +307,17 @@ async function reconcileFile(file, selectedRepos) {
     if (b && a.ino === b.ino && a.dev === b.dev) return; // case-only rename on a case-insensitive FS: one file
     const t = await readRec(target);
     // a file another repo left at the new name is not this repo's history
-    await writeRec(target, mergeRec(t.repo?.id && t.repo.id !== live.id ? {} : t, rec));
+    const other = t.repo?.id && t.repo.id !== live.id ? t : null;
+    await writeRec(target, mergeRec(other ? {} : t, rec));
     await rm(file);
     console.log(`merged ${name} -> ${live.full_name}`);
+    // that repo was renamed too (still selected): carry its history to its new name now
+    const moved = other && byId.get(other.repo.id);
+    if (moved) {
+      const dest = fileFor(moved.full_name);
+      await writeRec(dest, mergeRec(await readRec(dest), other));
+      console.log(`merged ${other.repo.full_name} -> ${moved.full_name}`);
+    }
   }
 }
 
