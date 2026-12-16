@@ -22,7 +22,6 @@ jobs:
       cancel-in-progress: false
     permissions:
       contents: write
-      actions: write # keepalive: re-enable this workflow so the schedule survives 60 quiet days
     steps:
       - uses: actions/checkout@v7
       - name: Mount data branch
@@ -62,13 +61,21 @@ jobs:
           git add -A .
           git diff --cached --quiet || git commit -m "chore(data): collect traffic $(date -u +%F)"
           git push origin data
-      # GitHub disables scheduled workflows in public repos after 60 days without
-      # repository activity, and bot commits to the data branch do not seem to count.
-      # Calling enable on an enabled workflow is reported to reset that clock
-      # (undocumented; it is what keepalive-workflow's API mode does). Runs even if
-      # collection failed, so one bad day never ends the schedule.
+
+  # GitHub disables scheduled workflows in public repos after 60 days without
+  # repository activity, and bot commits to the data branch do not seem to count.
+  # Calling enable on an enabled workflow is reported to reset that clock
+  # (undocumented; it is what keepalive-workflow's API mode does). Its own job, so
+  # actions:write never reaches the collector, and it runs even if collection failed.
+  keepalive:
+    needs: collect
+    if: ${{ !cancelled() && github.event_name == 'schedule' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
       - name: Keep the schedule alive
-        if: ${{ !cancelled() && github.event_name == 'schedule' }}
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
