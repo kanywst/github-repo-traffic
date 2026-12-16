@@ -32,7 +32,7 @@ No dependencies. The collector and the build are plain Node scripts, and the sit
    | `INCLUDE_FORKS` | variable | `true` to include forks. |
 
 4. In **Settings → Pages**, set **Source** to **GitHub Actions**.
-5. In **Actions → Collect traffic**, click **Run workflow**. After that it runs every day at 23:40 UTC. GitHub can delay scheduled runs, and in a public repo it disables them after 60 days without activity. If that happens, re-enable the workflow in the Actions tab.
+5. In **Actions → Collect traffic**, click **Run workflow**. After that it runs every day at 23:40 UTC. GitHub can delay scheduled runs, and in a public repo it disables them after 60 days without activity. Each scheduled run calls the workflow's enable endpoint to keep the schedule alive; GitHub does not document that this resets the clock, so if the workflow ever shows as disabled, re-enable it in the Actions tab.
 
 Collected repos are those you own or belong to through an org (`owner,organization_member`) and can push to. Archived repos are skipped, and so are forks and private repos unless you turn them on.
 
