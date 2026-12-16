@@ -210,12 +210,14 @@ function lineChart(host, opts) {
   const pw = W - m.l - m.r;
   const ph = H - m.t - m.b;
   const n = labels.length;
-  const sc = niceScale(maxOf(series.map((s) => maxOf(s.values, 0)), 0));
-  const x = (i) => m.l + (n === 1 ? pw / 2 : (i * pw) / (n - 1));
-  // values below 0 (stars lost) extend the axis down by whole steps; 0 stays the baseline
-  const minV = Math.min(0, ...series.flatMap((s) => s.values.filter((v) => v != null)));
+  const maxV = maxOf(series.map((s) => maxOf(s.values, 0)), 0);
+  // values below 0 (stars lost) extend the axis down; the step comes from the whole span, 0 stays the baseline
+  const minV = series.reduce((a, s) => s.values.reduce((b, v) => (v != null && v < b ? v : b), a), 0);
+  const sc = niceScale(maxV - minV);
   const lo = minV < 0 ? -Math.ceil(-minV / sc.step) * sc.step : 0;
-  const y = (v) => m.t + ph - ((v - lo) / (sc.max - lo)) * ph;
+  const hi = minV < 0 ? Math.ceil(maxV / sc.step) * sc.step : sc.max;
+  const x = (i) => m.l + (n === 1 ? pw / 2 : (i * pw) / (n - 1));
+  const y = (v) => m.t + ph - ((v - lo) / (hi - lo)) * ph;
   const half = n > 1 ? pw / (n - 1) / 2 : pw / 2;
 
   const svg = sv("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "img" });
@@ -243,7 +245,7 @@ function lineChart(host, opts) {
   }
 
   const axis = sv("g", { class: "axis" });
-  for (let v = lo; v <= sc.max + 1e-9; v += sc.step) {
+  for (let v = lo; v <= hi + 1e-9; v += sc.step) {
     const yy = y(v);
     axis.append(sv("line", { x1: m.l, x2: W - m.r, y1: yy, y2: yy, class: v === 0 ? "baseline" : "gridline" }));
     const t = sv("text", { x: m.l - 8, y: yy + 4, "text-anchor": "end" });
@@ -814,7 +816,7 @@ function renderAll() {
   const starName = gained ? "Stars gained" : "Stars";
   $("#chart-stars figcaption").textContent = gained ? "Stars gained in range" : "Stars";
   lineChart(plot("chart-stars"), {
-    labels: st.labels, weekly, marks: relMarks, csv: gained ? "stars-gained" : "stars", name: starName,
+    labels: st.labels, weekly, marks: relMarks, csv: "stars", name: starName,
     uncovered: st.values.map((v) => v == null),
     series: [{ name: starName, color: c(PALETTE[0]), values: st.values }],
   });
