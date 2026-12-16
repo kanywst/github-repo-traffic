@@ -62,6 +62,8 @@ try {
 // were excluded, dropped from OWNERS, archived or lost stay out of the site.
 // (No list = old data or sample data: publish everything.)
 const active = Array.isArray(raw?.active) ? new Set(raw.active) : null;
+// repos in scope whose errors may be shown even though their file is not published
+const inScope = active && new Set([...active, ...(Array.isArray(raw.held) ? raw.held : [])]);
 
 const repos = [];
 for await (const file of walk(DATA_DIR)) {
@@ -103,7 +105,7 @@ const status = raw
       collected: raw.collected,
       viewer: raw.viewer ?? null,
       repos: repos.length,
-      errors: (Array.isArray(raw.errors) ? raw.errors : []).filter((e) => (INCLUDE_PRIVATE || !e.private) && (!active || active.has(e.repo))),
+      errors: (Array.isArray(raw.errors) ? raw.errors : []).filter((e) => (INCLUDE_PRIVATE || !e.private) && (!inScope || inScope.has(e.repo))),
     }
   : null;
 

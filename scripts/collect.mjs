@@ -135,7 +135,7 @@ async function readRec(file) {
   } catch (e) {
     if (e.code === "ENOENT") return {};
     // never overwrite history we could not read
-    throw new Error(`${file}: ${e.message}`);
+    throw new Error(`${path.relative(DATA_DIR, file)}: ${e.message}`); // published in status: no runner paths
   }
 }
 
@@ -194,7 +194,8 @@ async function collect(repo) {
   const file = fileFor(repo.full_name);
   const rec = await readRec(file);
   // reconcile could not move another repo's history out of this file: never adopt it
-  if (rec.repo?.id && rec.repo.id !== repo.id) throw new Error(`${file} still holds ${rec.repo.full_name} (id ${rec.repo.id}); retrying next run`);
+  if (rec.repo?.id && rec.repo.id !== repo.id)
+    throw Object.assign(new Error(`${repo.full_name}.json still holds another repo (id ${rec.repo.id}); retrying next run`), { held: true });
   for (const k of ["views", "clones", "stars", "referrers", "paths", "rollup"]) rec[k] ||= {};
   rec.fetches ||= [];
   const base = `/repos/${repo.full_name}/traffic`;
@@ -345,6 +346,7 @@ console.log(`collecting ${repos.length} repos`);
 await reconcile(repos);
 let failed = 0;
 const errors = [];
+const held = new Set();
 // Small worker pool: traffic endpoints are cheap but secondary rate limits bite on bursts.
 const queue = [...repos];
 await Promise.all(
@@ -355,6 +357,7 @@ await Promise.all(
         console.log(`ok   ${r.full_name}`);
       } catch (e) {
         failed++;
+        if (e.held) held.add(r.full_name); // the file is another repo's history: do not publish it
         errors.push({ repo: r.full_name, private: r.private, status: e.status ?? null, message: e.message.slice(0, 200) });
         console.warn(`fail ${r.full_name}: ${e.message}`);
       }
@@ -367,7 +370,8 @@ await writeRec(path.join(DATA_DIR, "_status.json"), {
   collected: utcDay(),
   viewer,
   repos: repos.length,
-  active: repos.map((r) => r.full_name).sort(),
+  active: repos.map((r) => r.full_name).filter((n) => !held.has(n)).sort(),
+  held: [...held].sort(), // selected, but not published this run (its errors still are)
   errors,
 });
 console.log(`done: ${repos.length - failed} ok, ${failed} failed`);
