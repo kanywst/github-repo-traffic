@@ -82,3 +82,7 @@ Requires Node 22 or newer. The workflow uses Node 24.
 ## Icon
 
 The header and favicon show the token owner's GitHub avatar, which is bundled at build time. Visitors' browsers never fetch it from GitHub. Without collected data, the site falls back to `site/icon.svg`.
+
+## License
+
+[MIT](LICENSE)
