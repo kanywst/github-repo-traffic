@@ -134,7 +134,8 @@
  "stars": {
   "2026-12-14": 11,
   "2026-12-15": 11,
-  "2026-12-16": 11
+  "2026-12-16": 11,
+  "2026-12-17": 11
  },
  "referrers": {
   "2026-12-14": [
@@ -172,6 +173,18 @@
    }
   ],
   "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 10,
+    "uniques": 4
+   },
+   {
+    "referrer": "dev.to",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-17": [
    {
     "referrer": "github.com",
     "count": 10,
@@ -328,6 +341,62 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-17": [
+   {
+    "path": "/kanywst/awesome-authorization",
+    "title": "Overview",
+    "count": 24,
+    "uniques": 19
+   },
+   {
+    "path": "/kanywst/awesome-authorization/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/73",
+    "title": "/pull/73",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/awesome-authorization/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/fork",
+    "title": "/fork",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/71",
+    "title": "/pull/71",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/72",
+    "title": "/pull/72",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/72/changes",
+    "title": "/pull/72/changes",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -360,12 +429,23 @@
     "count": 178,
     "uniques": 55
    }
+  },
+  "2026-12-17": {
+   "views": {
+    "count": 35,
+    "uniques": 21
+   },
+   "clones": {
+    "count": 178,
+    "uniques": 55
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -388,5 +468,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-16"
+ "collected": "2026-12-17"
 }

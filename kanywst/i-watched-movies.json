@@ -134,7 +134,8 @@
  "stars": {
   "2026-12-14": 0,
   "2026-12-15": 0,
-  "2026-12-16": 0
+  "2026-12-16": 0,
+  "2026-12-17": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -162,6 +163,18 @@
    }
   ],
   "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 3
+   },
+   {
+    "referrer": "search.brave.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-17": [
    {
     "referrer": "github.com",
     "count": 4,
@@ -360,6 +373,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-17": [
+   {
+    "path": "/kanywst/i-watched-movies",
+    "title": "Overview",
+    "count": 6,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/i-watched-movies/pull/1906",
+    "title": "/pull/1906",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/i-watched-movies/issues/1897",
+    "title": "/issues/1897",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/i-watched-movies/issues/1901",
+    "title": "/issues/1901",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/i-watched-movies/pull/1913",
+    "title": "/pull/1913",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/i-watched-movies/pull/1928",
+    "title": "/pull/1928",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/issues/1022",
+    "title": "/issues/1022",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/issues/1202",
+    "title": "/issues/1202",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -392,12 +467,23 @@
     "count": 386,
     "uniques": 180
    }
+  },
+  "2026-12-17": {
+   "views": {
+    "count": 61,
+    "uniques": 43
+   },
+   "clones": {
+    "count": 386,
+    "uniques": 180
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -439,5 +525,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-16"
+ "collected": "2026-12-17"
 }

@@ -134,7 +134,8 @@
  "stars": {
   "2026-12-14": 0,
   "2026-12-15": 0,
-  "2026-12-16": 0
+  "2026-12-16": 0,
+  "2026-12-17": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -152,6 +153,13 @@
    }
   ],
   "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 13,
+    "uniques": 3
+   }
+  ],
+  "2026-12-17": [
    {
     "referrer": "github.com",
     "count": 13,
@@ -345,6 +353,68 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-17": [
+   {
+    "path": "/dyokto/spiffe-compliance-checker",
+    "title": "Overview",
+    "count": 6,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pulls",
+    "title": "/pulls",
+    "count": 6,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/61",
+    "title": "/pull/61",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/64",
+    "title": "/pull/64",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/issues/57",
+    "title": "/issues/57",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/issues/58",
+    "title": "/issues/58",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/59",
+    "title": "/pull/59",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/spiffe-compliance-checker/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/compare/main...astephen-git:contrib/fuzz-workloadendpoint-check",
+    "title": "/compare/main...astephen-git:contrib/fuzz-workloadendpoint-check",
+    "count": 2,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -377,12 +447,23 @@
     "count": 449,
     "uniques": 179
    }
+  },
+  "2026-12-17": {
+   "views": {
+    "count": 57,
+    "uniques": 13
+   },
+   "clones": {
+    "count": 449,
+    "uniques": 179
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -467,7 +548,7 @@
   "name": "spiffe-compliance-checker",
   "private": false,
   "fork": false,
-  "description": "Static MUST-clause compliance checker for SPIFFE artifacts (SPIFFE-ID, X.509-SVID, JWT-SVID, WIT-SVID, trust bundle, bundle map). Text, JSON, or SARIF output — every failure cites the spec section.",
+  "description": "Check a SPIFFE ID, SVID or trust bundle against the spec's MUST clauses, and see which section each failure breaks.",
   "html_url": "https://github.com/dyokto/spiffe-compliance-checker",
   "language": "Go"
  },
@@ -478,5 +559,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-16"
+ "collected": "2026-12-17"
 }

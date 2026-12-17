@@ -134,7 +134,8 @@
  "stars": {
   "2026-12-14": 1,
   "2026-12-15": 1,
-  "2026-12-16": 1
+  "2026-12-16": 1,
+  "2026-12-17": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -152,6 +153,18 @@
    }
   ],
   "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 10,
+    "uniques": 2
+   },
+   {
+    "referrer": "0-draft.github.io",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-17": [
    {
     "referrer": "github.com",
     "count": 10,
@@ -350,6 +363,68 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-17": [
+   {
+    "path": "/0-draft/authz-side-by-side",
+    "title": "Overview",
+    "count": 12,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pulls",
+    "title": "/pulls",
+    "count": 10,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/58",
+    "title": "/pull/58",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-playground",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/authz-playground/pull/55",
+    "title": "/pull/55",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/62",
+    "title": "/pull/62",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-playground/pull/54",
+    "title": "/pull/54",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/authz-playground/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/58/changes",
+    "title": "/pull/58/changes",
+    "count": 2,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -382,12 +457,23 @@
     "count": 367,
     "uniques": 136
    }
+  },
+  "2026-12-17": {
+   "views": {
+    "count": 58,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 367,
+    "uniques": 136
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -410,5 +496,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-16"
+ "collected": "2026-12-17"
 }

@@ -134,7 +134,8 @@
  "stars": {
   "2026-12-14": 0,
   "2026-12-15": 0,
-  "2026-12-16": 0
+  "2026-12-16": 0,
+  "2026-12-17": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -162,6 +163,18 @@
    }
   ],
   "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-17": [
    {
     "referrer": "github.com",
     "count": 3,
@@ -360,6 +373,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-17": [
+   {
+    "path": "/dyokto/zopa",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 5
+   },
+   {
+    "path": "/dyokto/zopa/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/zopa/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/zopa/issues/96",
+    "title": "/issues/96",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/zopa/pull/102",
+    "title": "/pull/102",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/zopa/pull/105",
+    "title": "/pull/105",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/zopa/pull/91",
+    "title": "/pull/91",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/zopa/pull/95",
+    "title": "/pull/95",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/zopa/pull/97",
+    "title": "/pull/97",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/zopa/pull/99",
+    "title": "/pull/99",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -392,12 +467,23 @@
     "count": 808,
     "uniques": 130
    }
+  },
+  "2026-12-17": {
+   "views": {
+    "count": 18,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 808,
+    "uniques": 130
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -476,7 +562,7 @@
   "name": "zopa",
   "private": false,
   "fork": false,
-  "description": "Rego-shaped authorization engine for proxy-wasm and the edge. ~75 KB wasm, written in Zig.",
+  "description": "Enforce Rego-style policy inside an Envoy wasm filter instead of running a 40 MB OPA next to every proxy. About 75 KB, written in Zig.",
   "html_url": "https://github.com/dyokto/zopa",
   "language": "Zig"
  },
@@ -487,5 +573,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-16"
+ "collected": "2026-12-17"
 }

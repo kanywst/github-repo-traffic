@@ -134,7 +134,8 @@
  "stars": {
   "2026-12-14": 0,
   "2026-12-15": 0,
-  "2026-12-16": 0
+  "2026-12-16": 0,
+  "2026-12-17": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -152,6 +153,13 @@
    }
   ],
   "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 6,
+    "uniques": 2
+   }
+  ],
+  "2026-12-17": [
    {
     "referrer": "github.com",
     "count": 6,
@@ -345,6 +353,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-17": [
+   {
+    "path": "/kanywst/thebirthofwebsites",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/143",
+    "title": "/pull/143",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/150",
+    "title": "/pull/150",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/151",
+    "title": "/pull/151",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/commits/master",
+    "title": "/commits/master",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/136",
+    "title": "/pull/136",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/14",
+    "title": "/pull/14",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/142",
+    "title": "/pull/142",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/thebirthofwebsites/pull/148",
+    "title": "/pull/148",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -377,12 +447,23 @@
     "count": 439,
     "uniques": 136
    }
+  },
+  "2026-12-17": {
+   "views": {
+    "count": 31,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 439,
+    "uniques": 136
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -405,5 +486,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-16"
+ "collected": "2026-12-17"
 }

@@ -134,7 +134,8 @@
  "stars": {
   "2026-12-14": 0,
   "2026-12-15": 0,
-  "2026-12-16": 0
+  "2026-12-16": 0,
+  "2026-12-17": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -152,6 +153,13 @@
    }
   ],
   "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 3
+   }
+  ],
+  "2026-12-17": [
    {
     "referrer": "github.com",
     "count": 3,
@@ -309,6 +317,56 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-17": [
+   {
+    "path": "/kanywst/prpr/pull/40",
+    "title": "/pull/40",
+    "count": 7,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/prpr/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/actions/runs/47855883172/job/146769333732",
+    "title": "/actions/runs/47855883172/job/146769333732",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/pull/42",
+    "title": "/pull/42",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/pull/45",
+    "title": "/pull/45",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/releases/tag/v0.8.0",
+    "title": "/releases/tag/v0.8.0",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -341,12 +399,23 @@
     "count": 320,
     "uniques": 107
    }
+  },
+  "2026-12-17": {
+   "views": {
+    "count": 17,
+    "uniques": 5
+   },
+   "clones": {
+    "count": 320,
+    "uniques": 107
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -454,5 +523,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-16"
+ "collected": "2026-12-17"
 }

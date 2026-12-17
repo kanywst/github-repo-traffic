@@ -134,7 +134,8 @@
  "stars": {
   "2026-12-14": 0,
   "2026-12-15": 0,
-  "2026-12-16": 0
+  "2026-12-16": 0,
+  "2026-12-17": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -152,6 +153,13 @@
    }
   ],
   "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-17": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -303,6 +311,50 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-17": [
+   {
+    "path": "/kanywst/kanywst/branches",
+    "title": "/branches",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kanywst/pull/75",
+    "title": "/pull/75",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kanywst",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst/edit/main/README.md",
+    "title": "/edit/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst/forks",
+    "title": "/forks",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -335,12 +387,23 @@
     "count": 258,
     "uniques": 108
    }
+  },
+  "2026-12-17": {
+   "views": {
+    "count": 9,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 258,
+    "uniques": 108
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -363,5 +426,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-16"
+ "collected": "2026-12-17"
 }

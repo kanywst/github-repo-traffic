@@ -134,7 +134,8 @@
  "stars": {
   "2026-12-14": 109,
   "2026-12-15": 109,
-  "2026-12-16": 111
+  "2026-12-16": 111,
+  "2026-12-17": 111
  },
  "referrers": {
   "2026-12-14": [
@@ -182,6 +183,33 @@
    }
   ],
   "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 9,
+    "uniques": 4
+   },
+   {
+    "referrer": "jupiterbroadcasting.com",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "referrer": "DuckDuckGo",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "crates.io",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "linuxunplugged.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-17": [
    {
     "referrer": "github.com",
     "count": 9,
@@ -395,6 +423,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-17": [
+   {
+    "path": "/kanywst/wtfi2",
+    "title": "Overview",
+    "count": 27,
+    "uniques": 20
+   },
+   {
+    "path": "/kanywst/wtfi2/pulls",
+    "title": "/pulls",
+    "count": 7,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/wtfi2/releases/tag/v0.11.0",
+    "title": "/releases/tag/v0.11.0",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/wtfi2/releases",
+    "title": "/releases",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/94",
+    "title": "/pull/94",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/commit/bfac8eaa7a8f20a89f0b995e80e8be5b1caadd6f",
+    "title": "/commit/bfac8eaa7a8f20a89f0b995e80e8be5b1caadd6f",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/94/changes",
+    "title": "/pull/94/changes",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/96",
+    "title": "/pull/96",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -427,12 +517,23 @@
     "count": 265,
     "uniques": 137
    }
+  },
+  "2026-12-17": {
+   "views": {
+    "count": 52,
+    "uniques": 25
+   },
+   "clones": {
+    "count": 265,
+    "uniques": 137
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -540,5 +641,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-16"
+ "collected": "2026-12-17"
 }

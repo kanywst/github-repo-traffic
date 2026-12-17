@@ -134,7 +134,8 @@
  "stars": {
   "2026-12-14": 2,
   "2026-12-15": 2,
-  "2026-12-16": 2
+  "2026-12-16": 2,
+  "2026-12-17": 2
  },
  "referrers": {
   "2026-12-14": [
@@ -172,6 +173,23 @@
    }
   ],
   "2026-12-16": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "docs.rs",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-17": [
    {
     "referrer": "github.com",
     "count": 4,
@@ -375,6 +393,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-17": [
+   {
+    "path": "/dyokto/wimsey",
+    "title": "Overview",
+    "count": 10,
+    "uniques": 8
+   },
+   {
+    "path": "/dyokto/wimsey/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/112",
+    "title": "/pull/112",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/wimsey/issues/108",
+    "title": "/issues/108",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/issues/115",
+    "title": "/issues/115",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/106",
+    "title": "/pull/106",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/109",
+    "title": "/pull/109",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/110",
+    "title": "/pull/110",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/111",
+    "title": "/pull/111",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/wimsey/pull/112/changes",
+    "title": "/pull/112/changes",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -407,12 +487,23 @@
     "count": 683,
     "uniques": 179
    }
+  },
+  "2026-12-17": {
+   "views": {
+    "count": 35,
+    "uniques": 17
+   },
+   "clones": {
+    "count": 683,
+    "uniques": 179
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
-  "2026-12-16"
+  "2026-12-16",
+  "2026-12-17"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-15",
@@ -515,7 +606,7 @@
   "name": "wimsey",
   "private": false,
   "fork": false,
-  "description": "A vendor-neutral WIMSE (Workload Identity in Multi System Environments) reference implementation in Rust — WIT, WPT, RFC 9421 HTTP signatures, and mTLS/WIC.",
+  "description": "The IETF WIMSE drafts ship no reference code to test against. wimsey implements them in Rust, with conformance vectors any implementation can check.",
   "html_url": "https://github.com/dyokto/wimsey",
   "language": "Rust"
  },
@@ -526,5 +617,5 @@
    "2026-12-15"
   ]
  ],
- "collected": "2026-12-16"
+ "collected": "2026-12-17"
 }
