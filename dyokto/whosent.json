@@ -63,6 +63,10 @@
   "2026-12-15": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-16": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -129,13 +133,18 @@
   "2026-12-15": {
    "count": 119,
    "uniques": 36
+  },
+  "2026-12-16": {
+   "count": 43,
+   "uniques": 19
   }
  },
  "stars": {
   "2026-12-14": 0,
   "2026-12-15": 0,
   "2026-12-16": 0,
-  "2026-12-17": 0
+  "2026-12-17": 0,
+  "2026-12-18": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -160,6 +169,13 @@
    }
   ],
   "2026-12-17": [
+   {
+    "referrer": "github.com",
+    "count": 6,
+    "uniques": 1
+   }
+  ],
+  "2026-12-18": [
    {
     "referrer": "github.com",
     "count": 6,
@@ -415,6 +431,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-18": [
+   {
+    "path": "/dyokto/whosent",
+    "title": "Overview",
+    "count": 11,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/whosent/pulls",
+    "title": "/pulls",
+    "count": 9,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/pull/38",
+    "title": "/pull/38",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/pull/47",
+    "title": "/pull/47",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/whosent/pull/41",
+    "title": "/pull/41",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/whosent/pull/51",
+    "title": "/pull/51",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/blob/main/docs/adapters.md",
+    "title": "/blob/main/docs/adapters.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/blob/main/docs/inputs.md",
+    "title": "/blob/main/docs/inputs.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/whosent/forks",
+    "title": "/forks",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -457,16 +535,27 @@
     "count": 902,
     "uniques": 270
    }
+  },
+  "2026-12-18": {
+   "views": {
+    "count": 49,
+    "uniques": 13
+   },
+   "clones": {
+    "count": 821,
+    "uniques": 248
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -527,6 +616,18 @@
    "date": "2026-12-01",
    "prerelease": false,
    "url": "https://github.com/dyokto/whosent/releases/tag/v0.6.1"
+  },
+  {
+   "tag": "v0.7.0",
+   "date": "2026-12-17",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.7.0"
+  },
+  {
+   "tag": "v0.6.2",
+   "date": "2026-12-17",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/whosent/releases/tag/v0.6.2"
   }
  ],
  "repo": {
@@ -544,8 +645,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-15"
+   "2026-12-16"
   ]
  ],
- "collected": "2026-12-17"
+ "collected": "2026-12-18"
 }

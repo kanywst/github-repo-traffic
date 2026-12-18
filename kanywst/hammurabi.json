@@ -63,6 +63,10 @@
   "2026-12-15": {
    "count": 7,
    "uniques": 6
+  },
+  "2026-12-16": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "clones": {
@@ -129,13 +133,18 @@
   "2026-12-15": {
    "count": 133,
    "uniques": 48
+  },
+  "2026-12-16": {
+   "count": 12,
+   "uniques": 8
   }
  },
  "stars": {
   "2026-12-14": 3,
   "2026-12-15": 3,
   "2026-12-16": 3,
-  "2026-12-17": 3
+  "2026-12-17": 3,
+  "2026-12-18": 3
  },
  "referrers": {
   "2026-12-14": [
@@ -163,6 +172,13 @@
    {
     "referrer": "github.com",
     "count": 7,
+    "uniques": 3
+   }
+  ],
+  "2026-12-18": [
+   {
+    "referrer": "github.com",
+    "count": 8,
     "uniques": 3
    }
   ]
@@ -415,6 +431,68 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-18": [
+   {
+    "path": "/kanywst/hammurabi",
+    "title": "Overview",
+    "count": 24,
+    "uniques": 9
+   },
+   {
+    "path": "/kanywst/hammurabi/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/hammurabi/branches",
+    "title": "/branches",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/256",
+    "title": "/pull/256",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/issues/246",
+    "title": "/issues/246",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/230",
+    "title": "/pull/230",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/hammurabi/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/249",
+    "title": "/pull/249",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/250",
+    "title": "/pull/250",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/blob/docs/split-readme/README.md",
+    "title": "/blob/docs/split-readme/README.md",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -457,16 +535,27 @@
     "count": 707,
     "uniques": 230
    }
+  },
+  "2026-12-18": {
+   "views": {
+    "count": 70,
+    "uniques": 29
+   },
+   "clones": {
+    "count": 608,
+    "uniques": 203
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "releases": [
   {
    "tag": "v1.0.1",
@@ -610,8 +699,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-15"
+   "2026-12-16"
   ]
  ],
- "collected": "2026-12-17"
+ "collected": "2026-12-18"
 }

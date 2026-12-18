@@ -63,6 +63,10 @@
   "2026-12-15": {
    "count": 8,
    "uniques": 4
+  },
+  "2026-12-16": {
+   "count": 28,
+   "uniques": 6
   }
  },
  "clones": {
@@ -129,13 +133,18 @@
   "2026-12-15": {
    "count": 24,
    "uniques": 20
+  },
+  "2026-12-16": {
+   "count": 11,
+   "uniques": 7
   }
  },
  "stars": {
   "2026-12-14": 15,
   "2026-12-15": 15,
   "2026-12-16": 15,
-  "2026-12-17": 15
+  "2026-12-17": 15,
+  "2026-12-18": 15
  },
  "referrers": {
   "2026-12-14": [
@@ -203,6 +212,28 @@
    {
     "referrer": "github.com",
     "count": 8,
+    "uniques": 4
+   },
+   {
+    "referrer": "DuckDuckGo",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "referrer": "chatgpt.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-18": [
+   {
+    "referrer": "Google",
+    "count": 17,
+    "uniques": 14
+   },
+   {
+    "referrer": "github.com",
+    "count": 9,
     "uniques": 4
    },
    {
@@ -465,6 +496,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-18": [
+   {
+    "path": "/kanywst/a2acode",
+    "title": "Overview",
+    "count": 57,
+    "uniques": 43
+   },
+   {
+    "path": "/kanywst/a2acode/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/tree/main/src/a2acode",
+    "title": "/tree/main/src/a2acode",
+    "count": 4,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/assets/demo.gif",
+    "title": "/blob/main/assets/demo.gif",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/pyproject.toml",
+    "title": "/blob/main/pyproject.toml",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/src/a2acode/backends/claude.py",
+    "title": "/blob/main/src/a2acode/backends/claude.py",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/pull/104",
+    "title": "/pull/104",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/pull/105",
+    "title": "/pull/105",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/src/a2acode/backends/acp.py",
+    "title": "/blob/main/src/a2acode/backends/acp.py",
+    "count": 2,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -507,16 +600,27 @@
     "count": 417,
     "uniques": 191
    }
+  },
+  "2026-12-18": {
+   "views": {
+    "count": 106,
+    "uniques": 45
+   },
+   "clones": {
+    "count": 352,
+    "uniques": 176
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -613,6 +717,12 @@
    "date": "2026-11-23",
    "prerelease": false,
    "url": "https://github.com/kanywst/a2acode/releases/tag/v0.9.2"
+  },
+  {
+   "tag": "v0.10.0",
+   "date": "2026-12-17",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/a2acode/releases/tag/v0.10.0"
   }
  ],
  "repo": {
@@ -622,7 +732,7 @@
   "name": "a2acode",
   "private": false,
   "fork": false,
-  "description": "Serve any ACP coding agent — Claude Code, Codex, opencode — over the A2A protocol, with tool progress, file diffs, and permission prompts preserved.",
+  "description": "Serves any ACP coding agent (Claude Code, Codex, opencode) over the A2A protocol, with tool progress, file diffs and permission prompts kept intact.",
   "html_url": "https://github.com/kanywst/a2acode",
   "language": "Python"
  },
@@ -630,8 +740,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-15"
+   "2026-12-16"
   ]
  ],
- "collected": "2026-12-17"
+ "collected": "2026-12-18"
 }

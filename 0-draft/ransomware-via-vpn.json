@@ -63,6 +63,10 @@
   "2026-12-15": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -129,13 +133,18 @@
   "2026-12-15": {
    "count": 74,
    "uniques": 25
+  },
+  "2026-12-16": {
+   "count": 5,
+   "uniques": 4
   }
  },
  "stars": {
   "2026-12-14": 0,
   "2026-12-15": 0,
   "2026-12-16": 0,
-  "2026-12-17": 0
+  "2026-12-17": 0,
+  "2026-12-18": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -163,6 +172,13 @@
    {
     "referrer": "github.com",
     "count": 4,
+    "uniques": 2
+   }
+  ],
+  "2026-12-18": [
+   {
+    "referrer": "github.com",
+    "count": 3,
     "uniques": 2
    }
   ]
@@ -415,6 +431,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-18": [
+   {
+    "path": "/0-draft/ransomware-via-vpn",
+    "title": "Overview",
+    "count": 9,
+    "uniques": 4
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/26",
+    "title": "/pull/26",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/vpn-is-the-door",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/24",
+    "title": "/pull/24",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/issues/3",
+    "title": "/issues/3",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/23",
+    "title": "/pull/23",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/25",
+    "title": "/pull/25",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/27",
+    "title": "/pull/27",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -457,16 +535,27 @@
     "count": 843,
     "uniques": 161
    }
+  },
+  "2026-12-18": {
+   "views": {
+    "count": 35,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 727,
+    "uniques": 152
+   }
   }
  },
  "fetches": [
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "releases": [],
  "repo": {
   "id": 1433238154,
@@ -483,8 +572,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-15"
+   "2026-12-16"
   ]
  ],
- "collected": "2026-12-17"
+ "collected": "2026-12-18"
 }

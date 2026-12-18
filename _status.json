@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-17",
+ "collected": "2026-12-18",
  "viewer": {
   "login": "kanywst",
   "name": "kt",
@@ -21,7 +21,6 @@
   "0-draft/dev.to",
   "0-draft/engineering-comics",
   "0-draft/how-chat-apps-work",
-  "0-draft/hypebreak",
   "0-draft/identity-deep-dive",
   "0-draft/php2shell-anatomy",
   "0-draft/ransomware-via-vpn",
@@ -51,6 +50,7 @@
   "kanywst/awesome-authorization",
   "kanywst/aws-bill-explained",
   "kanywst/brtc",
+  "kanywst/business-laws",
   "kanywst/chonk",
   "kanywst/cncf-atlas",
   "kanywst/codename",
