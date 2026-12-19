@@ -67,6 +67,10 @@
   "2026-12-16": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -137,6 +141,10 @@
   "2026-12-16": {
    "count": 5,
    "uniques": 4
+  },
+  "2026-12-17": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "stars": {
@@ -144,7 +152,8 @@
   "2026-12-15": 0,
   "2026-12-16": 0,
   "2026-12-17": 0,
-  "2026-12-18": 0
+  "2026-12-18": 0,
+  "2026-12-19": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -181,7 +190,8 @@
     "count": 1,
     "uniques": 1
    }
-  ]
+  ],
+  "2026-12-19": []
  },
  "paths": {
   "2026-12-14": [
@@ -481,6 +491,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-19": [
+   {
+    "path": "/kanywst/chonk",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/chonk/releases",
+    "title": "/releases",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/chonk/pull/17",
+    "title": "/pull/17",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/pull/18",
+    "title": "/pull/18",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/pull/19",
+    "title": "/pull/19",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/pull/20",
+    "title": "/pull/20",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/pull/21",
+    "title": "/pull/21",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/pull/22",
+    "title": "/pull/22",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/chonk/releases/tag/v0.4.1",
+    "title": "/releases/tag/v0.4.1",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -533,6 +605,16 @@
     "count": 264,
     "uniques": 83
    }
+  },
+  "2026-12-19": {
+   "views": {
+    "count": 13,
+    "uniques": 9
+   },
+   "clones": {
+    "count": 252,
+    "uniques": 77
+   }
   }
  },
  "fetches": [
@@ -540,10 +622,11 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -591,8 +674,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-16"
+   "2026-12-17"
   ]
  ],
- "collected": "2026-12-18"
+ "collected": "2026-12-19"
 }

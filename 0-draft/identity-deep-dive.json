@@ -67,6 +67,10 @@
   "2026-12-16": {
    "count": 11,
    "uniques": 2
+  },
+  "2026-12-17": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "clones": {
@@ -137,6 +141,10 @@
   "2026-12-16": {
    "count": 102,
    "uniques": 29
+  },
+  "2026-12-17": {
+   "count": 303,
+   "uniques": 20
   }
  },
  "stars": {
@@ -144,7 +152,8 @@
   "2026-12-15": 0,
   "2026-12-16": 0,
   "2026-12-17": 0,
-  "2026-12-18": 0
+  "2026-12-18": 0,
+  "2026-12-19": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -176,6 +185,13 @@
    }
   ],
   "2026-12-18": [
+   {
+    "referrer": "github.com",
+    "count": 6,
+    "uniques": 1
+   }
+  ],
+  "2026-12-19": [
    {
     "referrer": "github.com",
     "count": 6,
@@ -493,6 +509,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-19": [
+   {
+    "path": "/0-draft/identity-deep-dive/pulls",
+    "title": "/pulls",
+    "count": 7,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/identity-deep-dive",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/154",
+    "title": "/pull/154",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/branches",
+    "title": "/branches",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/148",
+    "title": "/pull/148",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/157",
+    "title": "/pull/157",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/branches/yours",
+    "title": "/branches/yours",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/139",
+    "title": "/pull/139",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/142",
+    "title": "/pull/142",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/146",
+    "title": "/pull/146",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -545,6 +623,16 @@
     "count": 1165,
     "uniques": 290
    }
+  },
+  "2026-12-19": {
+   "views": {
+    "count": 36,
+    "uniques": 5
+   },
+   "clones": {
+    "count": 1319,
+    "uniques": 243
+   }
   }
  },
  "fetches": [
@@ -552,10 +640,11 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "releases": [],
  "repo": {
   "id": 1220589868,
@@ -572,8 +661,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-16"
+   "2026-12-17"
   ]
  ],
- "collected": "2026-12-18"
+ "collected": "2026-12-19"
 }

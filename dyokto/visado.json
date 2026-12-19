@@ -67,6 +67,10 @@
   "2026-12-16": {
    "count": 26,
    "uniques": 4
+  },
+  "2026-12-17": {
+   "count": 3,
+   "uniques": 3
   }
  },
  "clones": {
@@ -137,6 +141,10 @@
   "2026-12-16": {
    "count": 365,
    "uniques": 31
+  },
+  "2026-12-17": {
+   "count": 175,
+   "uniques": 35
   }
  },
  "stars": {
@@ -144,7 +152,8 @@
   "2026-12-15": 1,
   "2026-12-16": 1,
   "2026-12-17": 1,
-  "2026-12-18": 1
+  "2026-12-18": 1,
+  "2026-12-19": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -179,6 +188,13 @@
    {
     "referrer": "github.com",
     "count": 15,
+    "uniques": 2
+   }
+  ],
+  "2026-12-19": [
+   {
+    "referrer": "github.com",
+    "count": 12,
     "uniques": 2
    }
   ]
@@ -493,6 +509,68 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-19": [
+   {
+    "path": "/dyokto/visado",
+    "title": "Overview",
+    "count": 16,
+    "uniques": 11
+   },
+   {
+    "path": "/dyokto/visado/blob/main/docs/interop.md",
+    "title": "/blob/main/docs/interop.md",
+    "count": 12,
+    "uniques": 12
+   },
+   {
+    "path": "/dyokto/visado/tree/main/conformance",
+    "title": "/tree/main/conformance",
+    "count": 12,
+    "uniques": 12
+   },
+   {
+    "path": "/dyokto/visado/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/blob/main/docs/interop.md&source=gmail&ust=1796566996944000&sa=E",
+    "title": "/blob/main/docs/interop.md&source=gmail&ust=1796566996944000&sa=E",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/visado/tree/main/conformance&source=gmail&ust=1796566996944000&sa=E",
+    "title": "/tree/main/conformance&source=gmail&ust=1796566996944000&sa=E",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/visado/pull/93",
+    "title": "/pull/93",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/pull/98",
+    "title": "/pull/98",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/pull/95",
+    "title": "/pull/95",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/pull/96",
+    "title": "/pull/96",
+    "count": 2,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -545,6 +623,16 @@
     "count": 2231,
     "uniques": 287
    }
+  },
+  "2026-12-19": {
+   "views": {
+    "count": 95,
+    "uniques": 44
+   },
+   "clones": {
+    "count": 2191,
+    "uniques": 298
+   }
   }
  },
  "fetches": [
@@ -552,10 +640,11 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -598,6 +687,12 @@
    "date": "2026-12-10",
    "prerelease": false,
    "url": "https://github.com/dyokto/visado/releases/tag/v0.6.0"
+  },
+  {
+   "tag": "v0.6.1",
+   "date": "2026-12-18",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/visado/releases/tag/v0.6.1"
   }
  ],
  "repo": {
@@ -615,8 +710,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-16"
+   "2026-12-17"
   ]
  ],
- "collected": "2026-12-18"
+ "collected": "2026-12-19"
 }

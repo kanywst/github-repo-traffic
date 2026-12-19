@@ -1,0 +1,164 @@
+{
+ "views": {
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "stars": {
+  "2026-12-19": 0
+ },
+ "referrers": {
+  "2026-12-19": []
+ },
+ "paths": {
+  "2026-12-19": []
+ },
+ "rollup": {
+  "2026-12-19": {
+   "views": {
+    "count": 0,
+    "uniques": 0
+   },
+   "clones": {
+    "count": 0,
+    "uniques": 0
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-19"
+ ],
+ "covered": [
+  [
+   "2026-12-06",
+   "2026-12-19"
+  ]
+ ],
+ "since": "2026-12-06",
+ "updated": "2026-12-19",
+ "collected": "2026-12-19",
+ "releases": [],
+ "repo": {
+  "id": 1502336604,
+  "full_name": "kanywst/mafia-jp",
+  "owner": "kanywst",
+  "name": "mafia-jp",
+  "private": false,
+  "fork": false,
+  "description": "Japan's PayPal Mafia: which Japanese internet companies produced which founders. Ledger, lineage chart and timeline, every name sourced. EN/JA.",
+  "html_url": "https://github.com/kanywst/mafia-jp",
+  "language": "Astro"
+ },
+ "forks": 0
+}

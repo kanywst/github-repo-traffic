@@ -67,6 +67,10 @@
   "2026-12-16": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -137,6 +141,10 @@
   "2026-12-16": {
    "count": 4,
    "uniques": 3
+  },
+  "2026-12-17": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "stars": {
@@ -144,7 +152,8 @@
   "2026-12-15": 0,
   "2026-12-16": 0,
   "2026-12-17": 0,
-  "2026-12-18": 0
+  "2026-12-18": 0,
+  "2026-12-19": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -181,7 +190,8 @@
     "count": 1,
     "uniques": 1
    }
-  ]
+  ],
+  "2026-12-19": []
  },
  "paths": {
   "2026-12-14": [
@@ -349,6 +359,32 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-19": [
+   {
+    "path": "/kanywst/cncf-atlas/pull/295",
+    "title": "/pull/295",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/297",
+    "title": "/pull/297",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/issues/141",
+    "title": "/issues/141",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -401,6 +437,16 @@
     "count": 119,
     "uniques": 48
    }
+  },
+  "2026-12-19": {
+   "views": {
+    "count": 7,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 119,
+    "uniques": 48
+   }
   }
  },
  "fetches": [
@@ -408,10 +454,11 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "releases": [],
  "repo": {
   "id": 1276065063,
@@ -428,8 +475,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-16"
+   "2026-12-17"
   ]
  ],
- "collected": "2026-12-18"
+ "collected": "2026-12-19"
 }

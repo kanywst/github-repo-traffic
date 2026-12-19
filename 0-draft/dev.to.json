@@ -67,6 +67,10 @@
   "2026-12-16": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -137,6 +141,10 @@
   "2026-12-16": {
    "count": 20,
    "uniques": 9
+  },
+  "2026-12-17": {
+   "count": 19,
+   "uniques": 9
   }
  },
  "stars": {
@@ -144,7 +152,8 @@
   "2026-12-15": 1,
   "2026-12-16": 1,
   "2026-12-17": 1,
-  "2026-12-18": 1
+  "2026-12-18": 1,
+  "2026-12-19": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -181,7 +190,8 @@
     "count": 1,
     "uniques": 1
    }
-  ]
+  ],
+  "2026-12-19": []
  },
  "paths": {
   "2026-12-14": [
@@ -493,6 +503,62 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-19": [
+   {
+    "path": "/0-draft/dev.to/pull/38",
+    "title": "/pull/38",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/dev.to",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/45",
+    "title": "/pull/45",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/blob/HEAD/articles/rbac-abac-rebac-access-control-deep-dive.md",
+    "title": "/blob/HEAD/articles/rbac-abac-rebac-access-control-deep-dive.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/blob/main/articles/rfc8693-token-exchange-deep-dive.md",
+    "title": "/blob/main/articles/rfc8693-token-exchange-deep-dive.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/39",
+    "title": "/pull/39",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/40",
+    "title": "/pull/40",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/41",
+    "title": "/pull/41",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -545,6 +611,16 @@
     "count": 357,
     "uniques": 130
    }
+  },
+  "2026-12-19": {
+   "views": {
+    "count": 13,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 346,
+    "uniques": 129
+   }
   }
  },
  "fetches": [
@@ -552,10 +628,11 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "releases": [],
  "repo": {
   "id": 1130319996,
@@ -572,8 +649,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-16"
+   "2026-12-17"
   ]
  ],
- "collected": "2026-12-18"
+ "collected": "2026-12-19"
 }

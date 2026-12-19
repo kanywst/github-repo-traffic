@@ -67,6 +67,10 @@
   "2026-12-16": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -137,6 +141,10 @@
   "2026-12-16": {
    "count": 41,
    "uniques": 13
+  },
+  "2026-12-17": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "stars": {
@@ -144,7 +152,8 @@
   "2026-12-15": 0,
   "2026-12-16": 0,
   "2026-12-17": 0,
-  "2026-12-18": 0
+  "2026-12-18": 0,
+  "2026-12-19": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -176,6 +185,13 @@
    }
   ],
   "2026-12-18": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-19": [
    {
     "referrer": "github.com",
     "count": 1,
@@ -493,6 +509,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-19": [
+   {
+    "path": "/0-draft/aws-connectivity",
+    "title": "Overview",
+    "count": 6,
+    "uniques": 4
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pulls",
+    "title": "/pulls",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/46",
+    "title": "/pull/46",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/40",
+    "title": "/pull/40",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/47",
+    "title": "/pull/47",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/docs/direct-connect/10-pricing.md",
+    "title": "/blob/main/docs/direct-connect/10-pricing.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/playwright.config.ts",
+    "title": "/blob/main/playwright.config.ts",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/issues/38",
+    "title": "/issues/38",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/41",
+    "title": "/pull/41",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -545,6 +623,16 @@
     "count": 394,
     "uniques": 95
    }
+  },
+  "2026-12-19": {
+   "views": {
+    "count": 31,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 355,
+    "uniques": 82
+   }
   }
  },
  "fetches": [
@@ -552,10 +640,11 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "releases": [],
  "repo": {
   "id": 1412304228,
@@ -572,8 +661,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-16"
+   "2026-12-17"
   ]
  ],
- "collected": "2026-12-18"
+ "collected": "2026-12-19"
 }

@@ -67,6 +67,10 @@
   "2026-12-16": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 2,
+   "uniques": 1
   }
  },
  "clones": {
@@ -137,6 +141,10 @@
   "2026-12-16": {
    "count": 7,
    "uniques": 5
+  },
+  "2026-12-17": {
+   "count": 16,
+   "uniques": 9
   }
  },
  "stars": {
@@ -144,7 +152,8 @@
   "2026-12-15": 0,
   "2026-12-16": 0,
   "2026-12-17": 0,
-  "2026-12-18": 0
+  "2026-12-18": 0,
+  "2026-12-19": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -179,6 +188,13 @@
    {
     "referrer": "github.com",
     "count": 12,
+    "uniques": 3
+   }
+  ],
+  "2026-12-19": [
+   {
+    "referrer": "github.com",
+    "count": 9,
     "uniques": 3
    }
   ]
@@ -493,6 +509,68 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-19": [
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/64",
+    "title": "/pull/64",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/67",
+    "title": "/pull/67",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/38",
+    "title": "/pull/38",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/74",
+    "title": "/pull/74",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/commit/d26a2b23c352b8c67a479c4c1b37488e35c720f4",
+    "title": "/commit/d26a2b23c352b8c67a479c4c1b37488e35c720f4",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/54",
+    "title": "/pull/54",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/56",
+    "title": "/pull/56",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -545,6 +623,16 @@
     "count": 372,
     "uniques": 145
    }
+  },
+  "2026-12-19": {
+   "views": {
+    "count": 27,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 328,
+    "uniques": 125
+   }
   }
  },
  "fetches": [
@@ -552,10 +640,11 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "releases": [
   {
    "tag": "v0.0.1",
@@ -645,8 +734,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-16"
+   "2026-12-17"
   ]
  ],
- "collected": "2026-12-18"
+ "collected": "2026-12-19"
 }

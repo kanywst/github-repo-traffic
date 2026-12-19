@@ -67,6 +67,10 @@
   "2026-12-16": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -137,6 +141,10 @@
   "2026-12-16": {
    "count": 18,
    "uniques": 7
+  },
+  "2026-12-17": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "stars": {
@@ -144,7 +152,8 @@
   "2026-12-15": 0,
   "2026-12-16": 0,
   "2026-12-17": 0,
-  "2026-12-18": 0
+  "2026-12-18": 0,
+  "2026-12-19": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -176,6 +185,13 @@
    }
   ],
   "2026-12-18": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-19": [
    {
     "referrer": "github.com",
     "count": 1,
@@ -469,6 +485,56 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-19": [
+   {
+    "path": "/0-draft/zanzibar-paper/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/zanzibar-paper",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/zanzibar-paper/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/zanzibar-paper/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/zanzibar-paper/pull/30",
+    "title": "/pull/30",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/zanzibar-paper/pull/31",
+    "title": "/pull/31",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/zanzibar-paper/pull/32",
+    "title": "/pull/32",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/zanzibar-paper/pull/35",
+    "title": "/pull/35",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -521,6 +587,16 @@
     "count": 604,
     "uniques": 123
    }
+  },
+  "2026-12-19": {
+   "views": {
+    "count": 10,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 582,
+    "uniques": 116
+   }
   }
  },
  "fetches": [
@@ -528,10 +604,11 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "releases": [],
  "repo": {
   "id": 1455427829,
@@ -548,8 +625,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-16"
+   "2026-12-17"
   ]
  ],
- "collected": "2026-12-18"
+ "collected": "2026-12-19"
 }

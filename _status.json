@@ -1,12 +1,12 @@
 {
- "collected": "2026-12-18",
+ "collected": "2026-12-19",
  "viewer": {
   "login": "kanywst",
   "name": "kt",
   "avatar_url": "https://avatars.githubusercontent.com/u/45947799?v=4",
   "html_url": "https://github.com/kanywst"
  },
- "repos": 68,
+ "repos": 69,
  "active": [
   "0-draft/.github",
   "0-draft/0-draft.github.io",
@@ -67,6 +67,7 @@
   "kanywst/kanywst",
   "kanywst/kanywst.github.io",
   "kanywst/kwangmyong",
+  "kanywst/mafia-jp",
   "kanywst/matinee",
   "kanywst/nojuniorpanic",
   "kanywst/prpr",
