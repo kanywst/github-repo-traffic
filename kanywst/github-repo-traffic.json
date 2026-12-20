@@ -67,6 +67,10 @@
   "2026-12-17": {
    "count": 3,
    "uniques": 1
+  },
+  "2026-12-18": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -137,6 +141,10 @@
   "2026-12-17": {
    "count": 61,
    "uniques": 30
+  },
+  "2026-12-18": {
+   "count": 20,
+   "uniques": 14
   }
  },
  "stars": {
@@ -145,7 +153,8 @@
   "2026-12-16": 1,
   "2026-12-17": 1,
   "2026-12-18": 1,
-  "2026-12-19": 1
+  "2026-12-19": 1,
+  "2026-12-20": 1
  },
  "referrers": {
   "2026-12-14": [],
@@ -172,6 +181,13 @@
    }
   ],
   "2026-12-19": [
+   {
+    "referrer": "github.com",
+    "count": 9,
+    "uniques": 5
+   }
+  ],
+  "2026-12-20": [
    {
     "referrer": "github.com",
     "count": 9,
@@ -267,6 +283,32 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-20": [
+   {
+    "path": "/kanywst/github-repo-traffic",
+    "title": "Overview",
+    "count": 15,
+    "uniques": 6
+   },
+   {
+    "path": "/kanywst/github-repo-traffic/branches",
+    "title": "/branches",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/github-repo-traffic/commits/main",
+    "title": "/commits/main",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/github-repo-traffic/stargazers",
+    "title": "/stargazers",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -329,6 +371,16 @@
     "count": 234,
     "uniques": 95
    }
+  },
+  "2026-12-20": {
+   "views": {
+    "count": 20,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 254,
+    "uniques": 105
+   }
   }
  },
  "fetches": [
@@ -337,10 +389,11 @@
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "releases": [],
  "repo": {
   "id": 1496480373,
@@ -357,8 +410,8 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-17"
+   "2026-12-18"
   ]
  ],
- "collected": "2026-12-19"
+ "collected": "2026-12-20"
 }

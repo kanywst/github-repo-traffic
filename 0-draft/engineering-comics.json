@@ -71,6 +71,10 @@
   "2026-12-17": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -145,6 +149,10 @@
   "2026-12-17": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-18": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "stars": {
@@ -153,7 +161,8 @@
   "2026-12-16": 0,
   "2026-12-17": 0,
   "2026-12-18": 0,
-  "2026-12-19": 0
+  "2026-12-19": 0,
+  "2026-12-20": 0
  },
  "referrers": {
   "2026-12-14": [],
@@ -168,6 +177,13 @@
    }
   ],
   "2026-12-19": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-20": [
    {
     "referrer": "github.com",
     "count": 1,
@@ -511,6 +527,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-20": [
+   {
+    "path": "/0-draft/wtfe2/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/engineering-comics/pull/13",
+    "title": "/pull/13",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/engineering-comics/pull/14",
+    "title": "/pull/14",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/engineering-comics/pull/17",
+    "title": "/pull/17",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/engineering-comics/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/engineering-comics",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/engineering-comics/pull/15",
+    "title": "/pull/15",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/engineering-comics/pull/16",
+    "title": "/pull/16",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/engineering-comics/pull/18",
+    "title": "/pull/18",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/engineering-comics/pull/19",
+    "title": "/pull/19",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -573,6 +651,16 @@
     "count": 563,
     "uniques": 118
    }
+  },
+  "2026-12-20": {
+   "views": {
+    "count": 18,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 556,
+    "uniques": 113
+   }
   }
  },
  "fetches": [
@@ -581,10 +669,11 @@
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "releases": [],
  "repo": {
   "id": 1458093943,
@@ -601,8 +690,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-17"
+   "2026-12-18"
   ]
  ],
- "collected": "2026-12-19"
+ "collected": "2026-12-20"
 }

@@ -71,6 +71,10 @@
   "2026-12-17": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -145,6 +149,10 @@
   "2026-12-17": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "stars": {
@@ -153,7 +161,8 @@
   "2026-12-16": 0,
   "2026-12-17": 0,
   "2026-12-18": 0,
-  "2026-12-19": 0
+  "2026-12-19": 0,
+  "2026-12-20": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -196,6 +205,13 @@
     "referrer": "github.com",
     "count": 4,
     "uniques": 4
+   }
+  ],
+  "2026-12-20": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 3
    }
   ]
  },
@@ -523,6 +539,56 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-20": [
+   {
+    "path": "/kanywst/dotfiles",
+    "title": "Overview",
+    "count": 5,
+    "uniques": 5
+   },
+   {
+    "path": "/kanywst/dotfiles/commits/main",
+    "title": "/commits/main",
+    "count": 4,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/dotfiles/pull/37",
+    "title": "/pull/37",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/dotfiles/blob/main/homebrew/.config/homebrew/trust.json",
+    "title": "/blob/main/homebrew/.config/homebrew/trust.json",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/dotfiles/pull/11",
+    "title": "/pull/11",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/dotfiles/pull/38",
+    "title": "/pull/38",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/dotfiles/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/dotfiles/tree/main/homebrew/.config/homebrew",
+    "title": "/tree/main/homebrew/.config/homebrew",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -585,6 +651,16 @@
     "count": 104,
     "uniques": 33
    }
+  },
+  "2026-12-20": {
+   "views": {
+    "count": 17,
+    "uniques": 8
+   },
+   "clones": {
+    "count": 100,
+    "uniques": 29
+   }
   }
  },
  "fetches": [
@@ -593,10 +669,11 @@
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "releases": [],
  "repo": {
   "id": 769205469,
@@ -613,8 +690,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-17"
+   "2026-12-18"
   ]
  ],
- "collected": "2026-12-19"
+ "collected": "2026-12-20"
 }

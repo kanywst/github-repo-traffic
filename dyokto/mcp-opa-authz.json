@@ -71,6 +71,10 @@
   "2026-12-17": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-18": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -145,6 +149,10 @@
   "2026-12-17": {
    "count": 18,
    "uniques": 11
+  },
+  "2026-12-18": {
+   "count": 16,
+   "uniques": 10
   }
  },
  "stars": {
@@ -153,7 +161,8 @@
   "2026-12-16": 1,
   "2026-12-17": 1,
   "2026-12-18": 1,
-  "2026-12-19": 1
+  "2026-12-19": 1,
+  "2026-12-20": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -195,6 +204,13 @@
    {
     "referrer": "github.com",
     "count": 4,
+    "uniques": 1
+   }
+  ],
+  "2026-12-20": [
+   {
+    "referrer": "github.com",
+    "count": 3,
     "uniques": 1
    }
   ]
@@ -571,6 +587,68 @@
     "count": 3,
     "uniques": 3
    }
+  ],
+  "2026-12-20": [
+   {
+    "path": "/dyokto/mcp-opa-authz",
+    "title": "Overview",
+    "count": 19,
+    "uniques": 14
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/actions/workflows/ci.yml",
+    "title": "/actions/workflows/ci.yml",
+    "count": 5,
+    "uniques": 5
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.6.0...v0.6.1",
+    "title": "/compare/v0.6.0...v0.6.1",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.1.0...v0.2.0",
+    "title": "/compare/v0.1.0...v0.2.0",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.2.0...v0.2.1",
+    "title": "/compare/v0.2.0...v0.2.1",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.2.1...v0.3.0",
+    "title": "/compare/v0.2.1...v0.3.0",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.3.1...v0.4.0",
+    "title": "/compare/v0.3.1...v0.4.0",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.4.0...v0.5.0",
+    "title": "/compare/v0.4.0...v0.5.0",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.5.0...v0.6.0",
+    "title": "/compare/v0.5.0...v0.6.0",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/compare/v0.6.1...v0.6.2",
+    "title": "/compare/v0.6.1...v0.6.2",
+    "count": 3,
+    "uniques": 3
+   }
   ]
  },
  "rollup": {
@@ -633,6 +711,16 @@
     "count": 1243,
     "uniques": 307
    }
+  },
+  "2026-12-20": {
+   "views": {
+    "count": 92,
+    "uniques": 61
+   },
+   "clones": {
+    "count": 1072,
+    "uniques": 267
+   }
   }
  },
  "fetches": [
@@ -641,10 +729,11 @@
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "releases": [
   {
    "tag": "v0.2.1",
@@ -746,8 +835,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-17"
+   "2026-12-18"
   ]
  ],
- "collected": "2026-12-19"
+ "collected": "2026-12-20"
 }

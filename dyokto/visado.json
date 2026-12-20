@@ -71,6 +71,10 @@
   "2026-12-17": {
    "count": 3,
    "uniques": 3
+  },
+  "2026-12-18": {
+   "count": 11,
+   "uniques": 11
   }
  },
  "clones": {
@@ -145,6 +149,10 @@
   "2026-12-17": {
    "count": 175,
    "uniques": 35
+  },
+  "2026-12-18": {
+   "count": 153,
+   "uniques": 35
   }
  },
  "stars": {
@@ -153,7 +161,8 @@
   "2026-12-16": 1,
   "2026-12-17": 1,
   "2026-12-18": 1,
-  "2026-12-19": 1
+  "2026-12-19": 1,
+  "2026-12-20": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -195,6 +204,13 @@
    {
     "referrer": "github.com",
     "count": 12,
+    "uniques": 2
+   }
+  ],
+  "2026-12-20": [
+   {
+    "referrer": "github.com",
+    "count": 11,
     "uniques": 2
    }
   ]
@@ -571,6 +587,68 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-20": [
+   {
+    "path": "/dyokto/visado",
+    "title": "Overview",
+    "count": 16,
+    "uniques": 12
+   },
+   {
+    "path": "/dyokto/visado/blob/main/docs/interop.md",
+    "title": "/blob/main/docs/interop.md",
+    "count": 12,
+    "uniques": 12
+   },
+   {
+    "path": "/dyokto/visado/tree/main/conformance",
+    "title": "/tree/main/conformance",
+    "count": 12,
+    "uniques": 12
+   },
+   {
+    "path": "/dyokto/visado/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/blob/main/docs/interop.md&source=gmail&ust=1796566996944000&sa=E",
+    "title": "/blob/main/docs/interop.md&source=gmail&ust=1796566996944000&sa=E",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/visado/tree/main/conformance&source=gmail&ust=1796566996944000&sa=E",
+    "title": "/tree/main/conformance&source=gmail&ust=1796566996944000&sa=E",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/visado/pull/93",
+    "title": "/pull/93",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/pull/98",
+    "title": "/pull/98",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/tree/0503cf311b1acc9dfc5d5c87fc5b7052e7ff7596/crates/authzen",
+    "title": "/tree/0503cf311b1acc9dfc5d5c87fc5b7052e7ff7596/crates/authzen",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/visado/tree/0503cf311b1acc9dfc5d5c87fc5b7052e7ff7596/crates/credentials",
+    "title": "/tree/0503cf311b1acc9dfc5d5c87fc5b7052e7ff7596/crates/credentials",
+    "count": 2,
+    "uniques": 2
+   }
   ]
  },
  "rollup": {
@@ -633,6 +711,16 @@
     "count": 2191,
     "uniques": 298
    }
+  },
+  "2026-12-20": {
+   "views": {
+    "count": 105,
+    "uniques": 55
+   },
+   "clones": {
+    "count": 2098,
+    "uniques": 284
+   }
   }
  },
  "fetches": [
@@ -641,10 +729,11 @@
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
-  "2026-12-19"
+  "2026-12-19",
+  "2026-12-20"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -710,8 +799,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-17"
+   "2026-12-18"
   ]
  ],
- "collected": "2026-12-19"
+ "collected": "2026-12-20"
 }
