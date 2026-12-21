@@ -75,6 +75,10 @@
   "2026-12-18": {
    "count": 5,
    "uniques": 4
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -153,6 +157,10 @@
   "2026-12-18": {
    "count": 46,
    "uniques": 25
+  },
+  "2026-12-19": {
+   "count": 19,
+   "uniques": 11
   }
  },
  "stars": {
@@ -162,7 +170,8 @@
   "2026-12-17": 111,
   "2026-12-18": 111,
   "2026-12-19": 111,
-  "2026-12-20": 111
+  "2026-12-20": 111,
+  "2026-12-21": 111
  },
  "referrers": {
   "2026-12-14": [
@@ -355,6 +364,38 @@
    },
    {
     "referrer": "crates.io",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-21": [
+   {
+    "referrer": "github.com",
+    "count": 6,
+    "uniques": 3
+   },
+   {
+    "referrer": "jupiterbroadcasting.com",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "referrer": "Bing",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "com.linkedin.android",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "crates.io",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "linuxunplugged.com",
     "count": 1,
     "uniques": 1
    }
@@ -782,6 +823,62 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-21": [
+   {
+    "path": "/kanywst/wtfi2",
+    "title": "Overview",
+    "count": 22,
+    "uniques": 18
+   },
+   {
+    "path": "/kanywst/wtfi2/releases/tag/v0.11.0",
+    "title": "/releases/tag/v0.11.0",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/wtfi2/releases",
+    "title": "/releases",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/104",
+    "title": "/pull/104",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/105",
+    "title": "/pull/105",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/99",
+    "title": "/pull/99",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/fa7c675d3f7b4fbda000672ba2fbf98d~tplv-a9rns2rl98-image.image",
+    "title": "vvg4ik/rc/supertask/fa7c675d3f7b4fbda000672ba2fbf98d~tplv-a9rns2rl98-image.image",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -854,6 +951,16 @@
     "count": 315,
     "uniques": 141
    }
+  },
+  "2026-12-21": {
+   "views": {
+    "count": 32,
+    "uniques": 21
+   },
+   "clones": {
+    "count": 309,
+    "uniques": 137
+   }
   }
  },
  "fetches": [
@@ -863,10 +970,11 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -974,8 +1082,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-18"
+   "2026-12-19"
   ]
  ],
- "collected": "2026-12-20"
+ "collected": "2026-12-21"
 }

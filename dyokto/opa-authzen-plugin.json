@@ -75,6 +75,10 @@
   "2026-12-18": {
    "count": 5,
    "uniques": 3
+  },
+  "2026-12-19": {
+   "count": 3,
+   "uniques": 1
   }
  },
  "clones": {
@@ -153,6 +157,10 @@
   "2026-12-18": {
    "count": 226,
    "uniques": 38
+  },
+  "2026-12-19": {
+   "count": 41,
+   "uniques": 23
   }
  },
  "stars": {
@@ -162,7 +170,8 @@
   "2026-12-17": 6,
   "2026-12-18": 6,
   "2026-12-19": 6,
-  "2026-12-20": 6
+  "2026-12-20": 6,
+  "2026-12-21": 6
  },
  "referrers": {
   "2026-12-14": [
@@ -233,6 +242,13 @@
    }
   ],
   "2026-12-20": [
+   {
+    "referrer": "github.com",
+    "count": 12,
+    "uniques": 4
+   }
+  ],
+  "2026-12-21": [
    {
     "referrer": "github.com",
     "count": 12,
@@ -674,6 +690,68 @@
     "count": 4,
     "uniques": 1
    }
+  ],
+  "2026-12-21": [
+   {
+    "path": "/dyokto/opa-authzen-plugin",
+    "title": "Overview",
+    "count": 16,
+    "uniques": 12
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/pull/156",
+    "title": "/pull/156",
+    "count": 8,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/pulls",
+    "title": "/pulls",
+    "count": 7,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/pull/155",
+    "title": "/pull/155",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/actions/workflows/ci.yaml",
+    "title": "/actions/workflows/ci.yaml",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/issues",
+    "title": "/issues",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/pull/162",
+    "title": "/pull/162",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/compare/v0.6.0...v0.6.1",
+    "title": "/compare/v0.6.0...v0.6.1",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/pull/161",
+    "title": "/pull/161",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/pull/157",
+    "title": "/pull/157",
+    "count": 3,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -746,6 +824,16 @@
     "count": 1466,
     "uniques": 258
    }
+  },
+  "2026-12-21": {
+   "views": {
+    "count": 155,
+    "uniques": 73
+   },
+   "clones": {
+    "count": 1413,
+    "uniques": 251
+   }
   }
  },
  "fetches": [
@@ -755,10 +843,11 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "releases": [
   {
    "tag": "v0.0.1",
@@ -926,8 +1015,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-18"
+   "2026-12-19"
   ]
  ],
- "collected": "2026-12-20"
+ "collected": "2026-12-21"
 }

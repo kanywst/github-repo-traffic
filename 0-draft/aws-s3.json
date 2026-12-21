@@ -75,6 +75,10 @@
   "2026-12-18": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-19": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -153,6 +157,10 @@
   "2026-12-18": {
    "count": 34,
    "uniques": 16
+  },
+  "2026-12-19": {
+   "count": 8,
+   "uniques": 5
   }
  },
  "stars": {
@@ -162,7 +170,8 @@
   "2026-12-17": 0,
   "2026-12-18": 0,
   "2026-12-19": 0,
-  "2026-12-20": 0
+  "2026-12-20": 0,
+  "2026-12-21": 0
  },
  "referrers": {
   "2026-12-14": [],
@@ -171,7 +180,8 @@
   "2026-12-17": [],
   "2026-12-18": [],
   "2026-12-19": [],
-  "2026-12-20": []
+  "2026-12-20": [],
+  "2026-12-21": []
  },
  "paths": {
   "2026-12-14": [
@@ -607,6 +617,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-21": [
+   {
+    "path": "/0-draft/aws-s3/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/05-performance.md",
+    "title": "/blob/main/docs/en/05-performance.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/58",
+    "title": "/pull/58",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/s3-atlas/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/07-cli-cookbook.md",
+    "title": "/blob/main/docs/en/07-cli-cookbook.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/09-competitors.md",
+    "title": "/blob/main/docs/en/09-competitors.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/57",
+    "title": "/pull/57",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/59",
+    "title": "/pull/59",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/60",
+    "title": "/pull/60",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -679,6 +751,16 @@
     "count": 445,
     "uniques": 118
    }
+  },
+  "2026-12-21": {
+   "views": {
+    "count": 24,
+    "uniques": 8
+   },
+   "clones": {
+    "count": 449,
+    "uniques": 119
+   }
   }
  },
  "fetches": [
@@ -688,10 +770,11 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "releases": [],
  "repo": {
   "id": 1402065461,
@@ -708,8 +791,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-18"
+   "2026-12-19"
   ]
  ],
- "collected": "2026-12-20"
+ "collected": "2026-12-21"
 }

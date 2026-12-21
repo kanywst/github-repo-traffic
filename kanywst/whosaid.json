@@ -75,6 +75,10 @@
   "2026-12-18": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -153,6 +157,10 @@
   "2026-12-18": {
    "count": 5,
    "uniques": 5
+  },
+  "2026-12-19": {
+   "count": 4,
+   "uniques": 3
   }
  },
  "stars": {
@@ -162,7 +170,8 @@
   "2026-12-17": 0,
   "2026-12-18": 0,
   "2026-12-19": 0,
-  "2026-12-20": 0
+  "2026-12-20": 0,
+  "2026-12-21": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -208,6 +217,13 @@
    }
   ],
   "2026-12-20": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 1
+   }
+  ],
+  "2026-12-21": [
    {
     "referrer": "github.com",
     "count": 4,
@@ -529,6 +545,56 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-21": [
+   {
+    "path": "/0-draft/attested",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/attested",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/whosaid",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/whosaid/pull/1",
+    "title": "/pull/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/whosaid/pull/2",
+    "title": "/pull/2",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/whosaid/pull/3",
+    "title": "/pull/3",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/whosaid/pull/4",
+    "title": "/pull/4",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/whosaid/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -601,6 +667,16 @@
     "count": 292,
     "uniques": 95
    }
+  },
+  "2026-12-21": {
+   "views": {
+    "count": 11,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 296,
+    "uniques": 98
+   }
   }
  },
  "fetches": [
@@ -610,10 +686,11 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "releases": [],
  "repo": {
   "id": 1490190286,
@@ -630,8 +707,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-18"
+   "2026-12-19"
   ]
  ],
- "collected": "2026-12-20"
+ "collected": "2026-12-21"
 }

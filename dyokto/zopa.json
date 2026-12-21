@@ -75,6 +75,10 @@
   "2026-12-18": {
    "count": 2,
    "uniques": 1
+  },
+  "2026-12-19": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -153,6 +157,10 @@
   "2026-12-18": {
    "count": 47,
    "uniques": 10
+  },
+  "2026-12-19": {
+   "count": 33,
+   "uniques": 17
   }
  },
  "stars": {
@@ -162,7 +170,8 @@
   "2026-12-17": 0,
   "2026-12-18": 0,
   "2026-12-19": 0,
-  "2026-12-20": 0
+  "2026-12-20": 0,
+  "2026-12-21": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -228,6 +237,13 @@
    }
   ],
   "2026-12-20": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-21": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -639,6 +655,38 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-21": [
+   {
+    "path": "/dyokto/zopa",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/zopa/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/zopa/pull/108",
+    "title": "/pull/108",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/zopa/pull/105",
+    "title": "/pull/105",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/zopa/pull/98",
+    "title": "/pull/98",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -711,6 +759,16 @@
     "count": 618,
     "uniques": 114
    }
+  },
+  "2026-12-21": {
+   "views": {
+    "count": 10,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 445,
+    "uniques": 108
+   }
   }
  },
  "fetches": [
@@ -720,10 +778,11 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -807,8 +866,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-18"
+   "2026-12-19"
   ]
  ],
- "collected": "2026-12-20"
+ "collected": "2026-12-21"
 }

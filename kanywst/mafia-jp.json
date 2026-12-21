@@ -57,8 +57,8 @@
    "uniques": 1
   },
   "2026-12-19": {
-   "count": 0,
-   "uniques": 0
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -119,17 +119,25 @@
    "uniques": 14
   },
   "2026-12-19": {
-   "count": 0,
-   "uniques": 0
+   "count": 47,
+   "uniques": 30
   }
  },
  "stars": {
   "2026-12-19": 0,
-  "2026-12-20": 0
+  "2026-12-20": 0,
+  "2026-12-21": 0
  },
  "referrers": {
   "2026-12-19": [],
   "2026-12-20": [
+   {
+    "referrer": "github.com",
+    "count": 5,
+    "uniques": 1
+   }
+  ],
+  "2026-12-21": [
    {
     "referrer": "github.com",
     "count": 5,
@@ -144,6 +152,14 @@
     "path": "/kanywst/mafia-jp",
     "title": "Overview",
     "count": 10,
+    "uniques": 1
+   }
+  ],
+  "2026-12-21": [
+   {
+    "path": "/kanywst/mafia-jp",
+    "title": "Overview",
+    "count": 11,
     "uniques": 1
    }
   ]
@@ -168,11 +184,22 @@
     "count": 32,
     "uniques": 14
    }
+  },
+  "2026-12-21": {
+   "views": {
+    "count": 11,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 79,
+    "uniques": 42
+   }
   }
  },
  "fetches": [
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "covered": [
   [
@@ -182,7 +209,7 @@
  ],
  "since": "2026-12-05",
  "updated": "2026-12-19",
- "collected": "2026-12-20",
+ "collected": "2026-12-21",
  "releases": [],
  "repo": {
   "id": 1502336604,

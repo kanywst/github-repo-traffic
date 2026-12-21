@@ -1,0 +1,201 @@
+{
+ "views": {
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 16,
+   "uniques": 1
+  }
+ },
+ "clones": {
+  "2026-12-06": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-07": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-08": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-09": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "stars": {
+  "2026-12-21": 0
+ },
+ "referrers": {
+  "2026-12-21": [
+   {
+    "referrer": "github.com",
+    "count": 8,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-21": [
+   {
+    "path": "/0-draft/aws-notes",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/tree/main",
+    "title": "/tree/main",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/tree/main/docs",
+    "title": "/tree/main/docs",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/aws-vpc-networking.md",
+    "title": "/blob/main/docs/aws-vpc-networking.md",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/aws-cost-model.md",
+    "title": "/blob/main/docs/aws-cost-model.md",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-21": {
+   "views": {
+    "count": 16,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 0,
+    "uniques": 0
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-21"
+ ],
+ "covered": [
+  [
+   "2026-12-06",
+   "2026-12-19"
+  ]
+ ],
+ "since": "2026-12-06",
+ "updated": "2026-12-19",
+ "collected": "2026-12-21",
+ "releases": [],
+ "repo": {
+  "id": 1502962496,
+  "full_name": "0-draft/aws-notes",
+  "owner": "0-draft",
+  "name": "aws-notes",
+  "private": false,
+  "fork": false,
+  "description": "Private field notes for AWS networking, compute, and cost decisions",
+  "html_url": "https://github.com/0-draft/aws-notes",
+  "language": "HTML"
+ },
+ "forks": 0
+}

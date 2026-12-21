@@ -75,6 +75,10 @@
   "2026-12-18": {
    "count": 20,
    "uniques": 6
+  },
+  "2026-12-19": {
+   "count": 13,
+   "uniques": 4
   }
  },
  "clones": {
@@ -153,6 +157,10 @@
   "2026-12-18": {
    "count": 122,
    "uniques": 43
+  },
+  "2026-12-19": {
+   "count": 130,
+   "uniques": 29
   }
  },
  "stars": {
@@ -162,7 +170,8 @@
   "2026-12-17": 43,
   "2026-12-18": 44,
   "2026-12-19": 44,
-  "2026-12-20": 44
+  "2026-12-20": 44,
+  "2026-12-21": 44
  },
  "referrers": {
   "2026-12-14": [
@@ -350,6 +359,33 @@
    },
    {
     "referrer": "terminaltrove.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-21": [
+   {
+    "referrer": "github.com",
+    "count": 35,
+    "uniques": 10
+   },
+   {
+    "referrer": "terminaltrove.com",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "accessibleweb.com",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "search.nixos.org",
     "count": 1,
     "uniques": 1
    }
@@ -789,6 +825,68 @@
     "count": 5,
     "uniques": 3
    }
+  ],
+  "2026-12-21": [
+   {
+    "path": "/dyokto/y509",
+    "title": "Overview",
+    "count": 63,
+    "uniques": 26
+   },
+   {
+    "path": "/dyokto/y509/blob/main/Makefile",
+    "title": "/blob/main/Makefile",
+    "count": 7,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/y509/pulls",
+    "title": "/pulls",
+    "count": 7,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/y509/discussions",
+    "title": "/discussions",
+    "count": 6,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/y509/pull/194",
+    "title": "/pull/194",
+    "count": 6,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/y509/issues/207",
+    "title": "/issues/207",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/y509/issues",
+    "title": "/issues",
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/y509/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "count": 5,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/y509/commit/f966e6dc1f4a9eea94182177fdb2ab04f12c34fa",
+    "title": "/commit/f966e6dc1f4a9eea94182177fdb2ab04f12c34fa",
+    "count": 5,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/y509/pull/187",
+    "title": "/pull/187",
+    "count": 5,
+    "uniques": 3
+   }
   ]
  },
  "rollup": {
@@ -861,6 +959,16 @@
     "count": 1693,
     "uniques": 408
    }
+  },
+  "2026-12-21": {
+   "views": {
+    "count": 230,
+    "uniques": 32
+   },
+   "clones": {
+    "count": 1497,
+    "uniques": 389
+   }
   }
  },
  "fetches": [
@@ -870,10 +978,11 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "releases": [
   {
    "tag": "v0.11.0",
@@ -1077,8 +1186,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-18"
+   "2026-12-19"
   ]
  ],
- "collected": "2026-12-20"
+ "collected": "2026-12-21"
 }

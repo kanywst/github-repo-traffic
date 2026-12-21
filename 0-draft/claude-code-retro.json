@@ -75,6 +75,10 @@
   "2026-12-18": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -153,6 +157,10 @@
   "2026-12-18": {
    "count": 5,
    "uniques": 4
+  },
+  "2026-12-19": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "stars": {
@@ -162,7 +170,8 @@
   "2026-12-17": 0,
   "2026-12-18": 0,
   "2026-12-19": 0,
-  "2026-12-20": 0
+  "2026-12-20": 0,
+  "2026-12-21": 0
  },
  "referrers": {
   "2026-12-14": [],
@@ -184,6 +193,13 @@
    }
   ],
   "2026-12-20": [
+   {
+    "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-21": [
    {
     "referrer": "github.com",
     "count": 1,
@@ -613,6 +629,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-21": [
+   {
+    "path": "/0-draft/claude-code-retro",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/17",
+    "title": "/pull/17",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/ccretro",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ccretro/pull/15",
+    "title": "/pull/15",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ccretro/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/blob/main/skills/ccretro/SKILL.md",
+    "title": "/blob/main/skills/ccretro/SKILL.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/19",
+    "title": "/pull/19",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/20",
+    "title": "/pull/20",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/21",
+    "title": "/pull/21",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -685,6 +763,16 @@
     "count": 443,
     "uniques": 84
    }
+  },
+  "2026-12-21": {
+   "views": {
+    "count": 13,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 438,
+    "uniques": 83
+   }
   }
  },
  "fetches": [
@@ -694,10 +782,11 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "releases": [
   {
    "tag": "v0.3.0",
@@ -751,8 +840,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-18"
+   "2026-12-19"
   ]
  ],
- "collected": "2026-12-20"
+ "collected": "2026-12-21"
 }

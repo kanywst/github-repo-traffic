@@ -75,6 +75,10 @@
   "2026-12-18": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -153,6 +157,10 @@
   "2026-12-18": {
    "count": 83,
    "uniques": 28
+  },
+  "2026-12-19": {
+   "count": 9,
+   "uniques": 7
   }
  },
  "stars": {
@@ -162,7 +170,8 @@
   "2026-12-17": 0,
   "2026-12-18": 0,
   "2026-12-19": 0,
-  "2026-12-20": 0
+  "2026-12-20": 0,
+  "2026-12-21": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -228,6 +237,13 @@
    }
   ],
   "2026-12-20": [
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-21": [
    {
     "referrer": "Google",
     "count": 1,
@@ -657,6 +673,56 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-21": [
+   {
+    "path": "/dyokto/laissez",
+    "title": "Overview",
+    "count": 10,
+    "uniques": 10
+   },
+   {
+    "path": "/dyokto/laissez/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/laissez/blob/main/SPEC-MAP.md",
+    "title": "/blob/main/SPEC-MAP.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/laissez/blob/main/docs/quickstart.md",
+    "title": "/blob/main/docs/quickstart.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/laissez/pull/13",
+    "title": "/pull/13",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/laissez/pull/14",
+    "title": "/pull/14",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/laissez/pull/16",
+    "title": "/pull/16",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/laissez/pull/7",
+    "title": "/pull/7",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -729,6 +795,16 @@
     "count": 940,
     "uniques": 181
    }
+  },
+  "2026-12-21": {
+   "views": {
+    "count": 19,
+    "uniques": 14
+   },
+   "clones": {
+    "count": 737,
+    "uniques": 157
+   }
   }
  },
  "fetches": [
@@ -738,10 +814,11 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -777,8 +854,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-18"
+   "2026-12-19"
   ]
  ],
- "collected": "2026-12-20"
+ "collected": "2026-12-21"
 }
