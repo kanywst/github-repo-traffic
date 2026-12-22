@@ -79,6 +79,10 @@
   "2026-12-19": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-20": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "clones": {
@@ -161,6 +165,10 @@
   "2026-12-19": {
    "count": 8,
    "uniques": 5
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "stars": {
@@ -171,7 +179,8 @@
   "2026-12-18": 0,
   "2026-12-19": 0,
   "2026-12-20": 0,
-  "2026-12-21": 0
+  "2026-12-21": 0,
+  "2026-12-22": 0
  },
  "referrers": {
   "2026-12-14": [],
@@ -181,7 +190,8 @@
   "2026-12-18": [],
   "2026-12-19": [],
   "2026-12-20": [],
-  "2026-12-21": []
+  "2026-12-21": [],
+  "2026-12-22": []
  },
  "paths": {
   "2026-12-14": [
@@ -679,6 +689,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-22": [
+   {
+    "path": "/0-draft/aws-s3/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/05-performance.md",
+    "title": "/blob/main/docs/en/05-performance.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/09-competitors.md",
+    "title": "/blob/main/docs/en/09-competitors.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/58",
+    "title": "/pull/58",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/s3-atlas/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/07-cli-cookbook.md",
+    "title": "/blob/main/docs/en/07-cli-cookbook.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/10-industry.md",
+    "title": "/blob/main/docs/en/10-industry.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/57",
+    "title": "/pull/57",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/59",
+    "title": "/pull/59",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -761,6 +833,16 @@
     "count": 449,
     "uniques": 119
    }
+  },
+  "2026-12-22": {
+   "views": {
+    "count": 26,
+    "uniques": 9
+   },
+   "clones": {
+    "count": 448,
+    "uniques": 118
+   }
   }
  },
  "fetches": [
@@ -771,10 +853,11 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "releases": [],
  "repo": {
   "id": 1402065461,
@@ -791,8 +874,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-19"
+   "2026-12-20"
   ]
  ],
- "collected": "2026-12-21"
+ "collected": "2026-12-22"
 }

@@ -79,6 +79,10 @@
   "2026-12-19": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 10,
+   "uniques": 1
   }
  },
  "clones": {
@@ -161,6 +165,10 @@
   "2026-12-19": {
    "count": 7,
    "uniques": 3
+  },
+  "2026-12-20": {
+   "count": 55,
+   "uniques": 10
   }
  },
  "stars": {
@@ -171,7 +179,8 @@
   "2026-12-18": 0,
   "2026-12-19": 0,
   "2026-12-20": 0,
-  "2026-12-21": 0
+  "2026-12-21": 0,
+  "2026-12-22": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -211,7 +220,14 @@
   ],
   "2026-12-19": [],
   "2026-12-20": [],
-  "2026-12-21": []
+  "2026-12-21": [],
+  "2026-12-22": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 1
+   }
+  ]
  },
  "paths": {
   "2026-12-14": [
@@ -445,6 +461,44 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-22": [
+   {
+    "path": "/kanywst/cncf-atlas/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/297",
+    "title": "/pull/297",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/299",
+    "title": "/pull/299",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/issues/141",
+    "title": "/issues/141",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/298",
+    "title": "/pull/298",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -527,6 +581,16 @@
     "count": 120,
     "uniques": 46
    }
+  },
+  "2026-12-22": {
+   "views": {
+    "count": 13,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 123,
+    "uniques": 49
+   }
   }
  },
  "fetches": [
@@ -537,10 +601,11 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "releases": [],
  "repo": {
   "id": 1276065063,
@@ -557,8 +622,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-19"
+   "2026-12-20"
   ]
  ],
- "collected": "2026-12-21"
+ "collected": "2026-12-22"
 }

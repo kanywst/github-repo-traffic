@@ -79,6 +79,10 @@
   "2026-12-19": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-20": {
+   "count": 2,
+   "uniques": 1
   }
  },
  "clones": {
@@ -161,6 +165,10 @@
   "2026-12-19": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-20": {
+   "count": 31,
+   "uniques": 11
   }
  },
  "stars": {
@@ -171,7 +179,8 @@
   "2026-12-18": 0,
   "2026-12-19": 0,
   "2026-12-20": 0,
-  "2026-12-21": 0
+  "2026-12-21": 0,
+  "2026-12-22": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -228,6 +237,13 @@
     "referrer": "github.com",
     "count": 1,
     "uniques": 1
+   }
+  ],
+  "2026-12-22": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 2
    }
   ]
  },
@@ -595,6 +611,32 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-22": [
+   {
+    "path": "/kanywst/kwangmyong",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kwangmyong/releases",
+    "title": "/releases",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kwangmyong/pull/21",
+    "title": "/pull/21",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kwangmyong/pull/22",
+    "title": "/pull/22",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -677,6 +719,16 @@
     "count": 145,
     "uniques": 76
    }
+  },
+  "2026-12-22": {
+   "views": {
+    "count": 6,
+    "uniques": 4
+   },
+   "clones": {
+    "count": 148,
+    "uniques": 79
+   }
   }
  },
  "fetches": [
@@ -687,10 +739,11 @@
   "2026-12-18",
   "2026-12-19",
   "2026-12-20",
-  "2026-12-21"
+  "2026-12-21",
+  "2026-12-22"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "releases": [
   {
    "tag": "v0.1.2",
@@ -774,8 +827,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-19"
+   "2026-12-20"
   ]
  ],
- "collected": "2026-12-21"
+ "collected": "2026-12-22"
 }
