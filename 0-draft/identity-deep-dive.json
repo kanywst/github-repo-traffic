@@ -87,6 +87,10 @@
   "2026-12-21": {
    "count": 11,
    "uniques": 2
+  },
+  "2026-12-22": {
+   "count": 14,
+   "uniques": 1
   }
  },
  "clones": {
@@ -177,6 +181,10 @@
   "2026-12-21": {
    "count": 116,
    "uniques": 29
+  },
+  "2026-12-22": {
+   "count": 155,
+   "uniques": 36
   }
  },
  "stars": {
@@ -258,7 +266,7 @@
   "2026-12-23": [
    {
     "referrer": "github.com",
-    "count": 5,
+    "count": 12,
     "uniques": 1
    }
   ]
@@ -824,15 +832,21 @@
   ],
   "2026-12-23": [
    {
+    "path": "/0-draft/identity-deep-dive/pulls",
+    "title": "/pulls",
+    "count": 9,
+    "uniques": 1
+   },
+   {
     "path": "/0-draft/identity-deep-dive",
     "title": "Overview",
     "count": 6,
     "uniques": 1
    },
    {
-    "path": "/0-draft/identity-deep-dive/pulls",
-    "title": "/pulls",
-    "count": 4,
+    "path": "/0-draft/identity-deep-dive/branches",
+    "title": "/branches",
+    "count": 5,
     "uniques": 1
    },
    {
@@ -840,12 +854,6 @@
     "title": "/pull/154",
     "count": 2,
     "uniques": 2
-   },
-   {
-    "path": "/0-draft/identity-deep-dive/branches",
-    "title": "/branches",
-    "count": 2,
-    "uniques": 1
    },
    {
     "path": "/0-draft/identity-deep-dive/pull/157",
@@ -856,6 +864,12 @@
    {
     "path": "/0-draft/identity-deep-dive/pull/169",
     "title": "/pull/169",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/177",
+    "title": "/pull/177",
     "count": 2,
     "uniques": 1
    },
@@ -874,12 +888,6 @@
    {
     "path": "/0-draft/identity-deep-dive/pull/142",
     "title": "/pull/142",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/0-draft/identity-deep-dive/pull/143",
-    "title": "/pull/143",
     "count": 1,
     "uniques": 1
    }
@@ -978,12 +986,12 @@
   },
   "2026-12-23": {
    "views": {
-    "count": 37,
+    "count": 51,
     "uniques": 5
    },
    "clones": {
-    "count": 1303,
-    "uniques": 245
+    "count": 1358,
+    "uniques": 244
    }
   }
  },
@@ -1000,7 +1008,7 @@
   "2026-12-23"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "releases": [],
  "repo": {
   "id": 1220589868,
@@ -1017,7 +1025,7 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-21"
+   "2026-12-22"
   ]
  ],
  "collected": "2026-12-23"

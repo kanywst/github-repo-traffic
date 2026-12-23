@@ -87,6 +87,10 @@
   "2026-12-21": {
    "count": 8,
    "uniques": 3
+  },
+  "2026-12-22": {
+   "count": 5,
+   "uniques": 3
   }
  },
  "clones": {
@@ -177,6 +181,10 @@
   "2026-12-21": {
    "count": 75,
    "uniques": 18
+  },
+  "2026-12-22": {
+   "count": 11,
+   "uniques": 5
   }
  },
  "stars": {
@@ -867,8 +875,20 @@
     "uniques": 1
    },
    {
+    "path": "/dyokto/opa-authzen-plugin/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 2
+   },
+   {
     "path": "/dyokto/opa-authzen-plugin/pull/161",
     "title": "/pull/161",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/opa-authzen-plugin/pull/164",
+    "title": "/pull/164",
     "count": 3,
     "uniques": 2
    },
@@ -885,12 +905,6 @@
     "uniques": 2
    },
    {
-    "path": "/dyokto/opa-authzen-plugin/issues",
-    "title": "/issues",
-    "count": 2,
-    "uniques": 2
-   },
-   {
     "path": "/dyokto/opa-authzen-plugin/issues/145",
     "title": "/issues/145",
     "count": 2,
@@ -899,12 +913,6 @@
    {
     "path": "/dyokto/opa-authzen-plugin/pull/169",
     "title": "/pull/169",
-    "count": 2,
-    "uniques": 2
-   },
-   {
-    "path": "/dyokto/opa-authzen-plugin/tree/main",
-    "title": "/tree/main",
     "count": 2,
     "uniques": 2
    }
@@ -1004,11 +1012,11 @@
   "2026-12-23": {
    "views": {
     "count": 70,
-    "uniques": 20
+    "uniques": 21
    },
    "clones": {
-    "count": 1251,
-    "uniques": 249
+    "count": 1156,
+    "uniques": 215
    }
   }
  },
@@ -1025,7 +1033,7 @@
   "2026-12-23"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "releases": [
   {
    "tag": "v0.0.1",
@@ -1199,7 +1207,7 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-21"
+   "2026-12-22"
   ]
  ],
  "collected": "2026-12-23"

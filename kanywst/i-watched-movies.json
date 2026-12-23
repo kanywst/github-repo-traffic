@@ -87,6 +87,10 @@
   "2026-12-21": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-22": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -177,6 +181,10 @@
   "2026-12-21": {
    "count": 7,
    "uniques": 5
+  },
+  "2026-12-22": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "stars": {
@@ -917,14 +925,14 @@
     "uniques": 1
    },
    {
-    "path": "/kanywst/i-watched-movies/issues/1202",
-    "title": "/issues/1202",
+    "path": "/kanywst/i-watched-movies/issues/1210",
+    "title": "/issues/1210",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kanywst/i-watched-movies/issues/1210",
-    "title": "/issues/1210",
+    "path": "/kanywst/i-watched-movies/issues/1372",
+    "title": "/issues/1372",
     "count": 1,
     "uniques": 1
    }
@@ -1023,12 +1031,12 @@
   },
   "2026-12-23": {
    "views": {
-    "count": 92,
-    "uniques": 29
+    "count": 91,
+    "uniques": 28
    },
    "clones": {
-    "count": 1083,
-    "uniques": 406
+    "count": 1081,
+    "uniques": 404
    }
   }
  },
@@ -1045,7 +1053,7 @@
   "2026-12-23"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "releases": [
   {
    "tag": "v1.0.0",
@@ -1081,7 +1089,7 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-21"
+   "2026-12-22"
   ]
  ],
  "collected": "2026-12-23"

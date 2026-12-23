@@ -87,6 +87,10 @@
   "2026-12-21": {
    "count": 3,
    "uniques": 3
+  },
+  "2026-12-22": {
+   "count": 3,
+   "uniques": 1
   }
  },
  "clones": {
@@ -177,6 +181,10 @@
   "2026-12-21": {
    "count": 54,
    "uniques": 17
+  },
+  "2026-12-22": {
+   "count": 5,
+   "uniques": 3
   }
  },
  "stars": {
@@ -305,6 +313,11 @@
     "referrer": "Google",
     "count": 3,
     "uniques": 3
+   },
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
    },
    {
     "referrer": "search.naver.com",
@@ -683,8 +696,8 @@
    {
     "path": "/kanywst/brtc",
     "title": "Overview",
-    "count": 7,
-    "uniques": 7
+    "count": 9,
+    "uniques": 8
    },
    {
     "path": "/kanywst/brtc/blob/main/go.mod",
@@ -693,14 +706,14 @@
     "uniques": 1
    },
    {
-    "path": "/kanywst/brtc/pull/78",
-    "title": "/pull/78",
+    "path": "/kanywst/brtc/commits/main",
+    "title": "/commits/main",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kanywst/brtc/tree/main",
-    "title": "/tree/main",
+    "path": "/kanywst/brtc/pull/78",
+    "title": "/pull/78",
     "count": 1,
     "uniques": 1
    }
@@ -799,12 +812,12 @@
   },
   "2026-12-23": {
    "views": {
-    "count": 11,
+    "count": 13,
     "uniques": 10
    },
    "clones": {
-    "count": 301,
-    "uniques": 104
+    "count": 277,
+    "uniques": 94
    }
   }
  },
@@ -821,7 +834,7 @@
   "2026-12-23"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "releases": [
   {
    "tag": "v1.0.0",
@@ -965,7 +978,7 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-21"
+   "2026-12-22"
   ]
  ],
  "collected": "2026-12-23"

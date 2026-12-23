@@ -87,6 +87,10 @@
   "2026-12-21": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "clones": {
@@ -177,6 +181,10 @@
   "2026-12-21": {
    "count": 4,
    "uniques": 3
+  },
+  "2026-12-22": {
+   "count": 95,
+   "uniques": 17
   }
  },
  "stars": {
@@ -256,6 +264,11 @@
    }
   ],
   "2026-12-23": [
+   {
+    "referrer": "dyokto.github.io",
+    "count": 1,
+    "uniques": 1
+   },
    {
     "referrer": "github.com",
     "count": 1,
@@ -830,6 +843,12 @@
     "uniques": 1
    },
    {
+    "path": "/dyokto/portero",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
     "path": "/dyokto/portero/pull/32",
     "title": "/pull/32",
     "count": 2,
@@ -842,12 +861,6 @@
     "uniques": 1
    },
    {
-    "path": "/dyokto/portero",
-    "title": "Overview",
-    "count": 1,
-    "uniques": 1
-   },
-   {
     "path": "/dyokto/portero/issues",
     "title": "/issues",
     "count": 1,
@@ -856,6 +869,12 @@
    {
     "path": "/dyokto/portero/pull/1",
     "title": "/pull/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/pull/11",
+    "title": "/pull/11",
     "count": 1,
     "uniques": 1
    },
@@ -874,12 +893,6 @@
    {
     "path": "/dyokto/portero/pull/18",
     "title": "/pull/18",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/dyokto/portero/pull/20/changes/b0def9f2232236561d2e248641c65ff86c5dc5ae..c5e36a1018b64769611de44800dde6793d666361",
-    "title": "/pull/20/changes/b0def9f2232236561d2e248641c65ff86c5dc5ae..c5e36a1018b64769611de44800dde6793d666361",
     "count": 1,
     "uniques": 1
    }
@@ -978,12 +991,12 @@
   },
   "2026-12-23": {
    "views": {
-    "count": 25,
-    "uniques": 6
+    "count": 27,
+    "uniques": 7
    },
    "clones": {
-    "count": 1673,
-    "uniques": 259
+    "count": 1765,
+    "uniques": 273
    }
   }
  },
@@ -1000,7 +1013,7 @@
   "2026-12-23"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -1019,6 +1032,12 @@
    "date": "2026-12-17",
    "prerelease": false,
    "url": "https://github.com/dyokto/portero/releases/tag/v0.2.0"
+  },
+  {
+   "tag": "v1.0.0",
+   "date": "2026-12-23",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/portero/releases/tag/v1.0.0"
   }
  ],
  "repo": {
@@ -1036,7 +1055,7 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-21"
+   "2026-12-22"
   ]
  ],
  "collected": "2026-12-23"

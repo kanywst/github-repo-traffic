@@ -1,0 +1,164 @@
+{
+ "views": {
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-12-10": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-11": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "stars": {
+  "2026-12-23": 0
+ },
+ "referrers": {
+  "2026-12-23": []
+ },
+ "paths": {
+  "2026-12-23": []
+ },
+ "rollup": {
+  "2026-12-23": {
+   "views": {
+    "count": 0,
+    "uniques": 0
+   },
+   "clones": {
+    "count": 0,
+    "uniques": 0
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-23"
+ ],
+ "covered": [
+  [
+   "2026-12-10",
+   "2026-12-23"
+  ]
+ ],
+ "since": "2026-12-10",
+ "updated": "2026-12-23",
+ "collected": "2026-12-23",
+ "releases": [],
+ "repo": {
+  "id": 1508964153,
+  "full_name": "0-draft/draw-without-gemini",
+  "owner": "0-draft",
+  "name": "draw-without-gemini",
+  "private": false,
+  "fork": false,
+  "description": "Making logos and illustrations after cancelling Gemini: free tiers, APIs, local models and two small scripts (EN/JA)",
+  "html_url": "https://github.com/0-draft/draw-without-gemini",
+  "language": "Python"
+ },
+ "forks": 0
+}

@@ -87,6 +87,10 @@
   "2026-12-21": {
    "count": 4,
    "uniques": 1
+  },
+  "2026-12-22": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "clones": {
@@ -177,6 +181,10 @@
   "2026-12-21": {
    "count": 87,
    "uniques": 16
+  },
+  "2026-12-22": {
+   "count": 6,
+   "uniques": 5
   }
  },
  "stars": {
@@ -842,6 +850,12 @@
     "uniques": 2
    },
    {
+    "path": "/dyokto/whosent/releases/tag/v0.6.2",
+    "title": "/releases/tag/v0.6.2",
+    "count": 2,
+    "uniques": 2
+   },
+   {
     "path": "/dyokto/whosent/pull/51",
     "title": "/pull/51",
     "count": 2,
@@ -872,14 +886,8 @@
     "uniques": 1
    },
    {
-    "path": "/dyokto/whosent/pull/41",
-    "title": "/pull/41",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/dyokto/whosent/pull/43",
-    "title": "/pull/43",
+    "path": "/dyokto/whosent/pull/37",
+    "title": "/pull/37",
     "count": 1,
     "uniques": 1
    }
@@ -978,12 +986,12 @@
   },
   "2026-12-23": {
    "views": {
-    "count": 32,
-    "uniques": 10
+    "count": 34,
+    "uniques": 11
    },
    "clones": {
-    "count": 655,
-    "uniques": 190
+    "count": 645,
+    "uniques": 187
    }
   }
  },
@@ -1000,7 +1008,7 @@
   "2026-12-23"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -1090,7 +1098,7 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-21"
+   "2026-12-22"
   ]
  ],
  "collected": "2026-12-23"

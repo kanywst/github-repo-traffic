@@ -87,6 +87,10 @@
   "2026-12-21": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 2,
+   "uniques": 1
   }
  },
  "clones": {
@@ -177,6 +181,10 @@
   "2026-12-21": {
    "count": 25,
    "uniques": 7
+  },
+  "2026-12-22": {
+   "count": 159,
+   "uniques": 26
   }
  },
  "stars": {
@@ -766,8 +774,8 @@
    {
     "path": "/dyokto/saysno",
     "title": "Overview",
-    "count": 2,
-    "uniques": 1
+    "count": 3,
+    "uniques": 2
    },
    {
     "path": "/dyokto/saysno/blob/main/docs/how-it-decides.md",
@@ -790,6 +798,12 @@
    {
     "path": "/dyokto/saysno/issues/13",
     "title": "/issues/13",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/pull/11",
+    "title": "/pull/11",
     "count": 1,
     "uniques": 1
    },
@@ -912,12 +926,12 @@
   },
   "2026-12-23": {
    "views": {
-    "count": 10,
+    "count": 12,
     "uniques": 3
    },
    "clones": {
-    "count": 523,
-    "uniques": 140
+    "count": 679,
+    "uniques": 158
    }
   }
  },
@@ -934,7 +948,7 @@
   "2026-12-23"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -953,6 +967,12 @@
    "date": "2026-12-18",
    "prerelease": false,
    "url": "https://github.com/dyokto/saysno/releases/tag/v0.2.0"
+  },
+  {
+   "tag": "v1.0.0",
+   "date": "2026-12-23",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/saysno/releases/tag/v1.0.0"
   }
  ],
  "repo": {
@@ -970,7 +990,7 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-21"
+   "2026-12-22"
   ]
  ],
  "collected": "2026-12-23"
