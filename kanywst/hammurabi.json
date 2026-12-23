@@ -83,6 +83,10 @@
   "2026-12-20": {
    "count": 4,
    "uniques": 2
+  },
+  "2026-12-21": {
+   "count": 15,
+   "uniques": 5
   }
  },
  "clones": {
@@ -169,6 +173,10 @@
   "2026-12-20": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-21": {
+   "count": 93,
+   "uniques": 31
   }
  },
  "stars": {
@@ -180,7 +188,8 @@
   "2026-12-19": 3,
   "2026-12-20": 3,
   "2026-12-21": 3,
-  "2026-12-22": 3
+  "2026-12-22": 3,
+  "2026-12-23": 3
  },
  "referrers": {
   "2026-12-14": [
@@ -254,6 +263,18 @@
     "referrer": "github.com",
     "count": 5,
     "uniques": 2
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-23": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 1
    },
    {
     "referrer": "Google",
@@ -820,6 +841,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-23": [
+   {
+    "path": "/kanywst/hammurabi",
+    "title": "Overview",
+    "count": 18,
+    "uniques": 9
+   },
+   {
+    "path": "/kanywst/hammurabi/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/256",
+    "title": "/pull/256",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/267",
+    "title": "/pull/267",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/268",
+    "title": "/pull/268",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/blob/docs/split-readme/README.md",
+    "title": "/blob/docs/split-readme/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/blob/docs/split-readme/codex/en/distributed-systems.md",
+    "title": "/blob/docs/split-readme/codex/en/distributed-systems.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/blob/docs/split-readme/codex/ja/maintainability.md",
+    "title": "/blob/docs/split-readme/codex/ja/maintainability.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -912,6 +995,16 @@
     "count": 465,
     "uniques": 157
    }
+  },
+  "2026-12-23": {
+   "views": {
+    "count": 57,
+    "uniques": 17
+   },
+   "clones": {
+    "count": 454,
+    "uniques": 157
+   }
   }
  },
  "fetches": [
@@ -923,10 +1016,11 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "releases": [
   {
    "tag": "v1.0.1",
@@ -1070,8 +1164,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-20"
+   "2026-12-21"
   ]
  ],
- "collected": "2026-12-22"
+ "collected": "2026-12-23"
 }

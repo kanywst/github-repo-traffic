@@ -83,6 +83,10 @@
   "2026-12-20": {
    "count": 9,
    "uniques": 6
+  },
+  "2026-12-21": {
+   "count": 6,
+   "uniques": 6
   }
  },
  "clones": {
@@ -169,6 +173,10 @@
   "2026-12-20": {
    "count": 89,
    "uniques": 17
+  },
+  "2026-12-21": {
+   "count": 18,
+   "uniques": 9
   }
  },
  "stars": {
@@ -180,7 +188,8 @@
   "2026-12-19": 15,
   "2026-12-20": 15,
   "2026-12-21": 15,
-  "2026-12-22": 15
+  "2026-12-22": 15,
+  "2026-12-23": 15
  },
  "referrers": {
   "2026-12-14": [
@@ -354,6 +363,28 @@
     "referrer": "Google",
     "count": 22,
     "uniques": 16
+   },
+   {
+    "referrer": "github.com",
+    "count": 12,
+    "uniques": 5
+   },
+   {
+    "referrer": "DuckDuckGo",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "referrer": "chatgpt.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-23": [
+   {
+    "referrer": "Google",
+    "count": 21,
+    "uniques": 15
    },
    {
     "referrer": "github.com",
@@ -930,6 +961,68 @@
     "count": 2,
     "uniques": 2
    }
+  ],
+  "2026-12-23": [
+   {
+    "path": "/kanywst/a2acode",
+    "title": "Overview",
+    "count": 70,
+    "uniques": 51
+   },
+   {
+    "path": "/kanywst/a2acode/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/tree/main/src/a2acode",
+    "title": "/tree/main/src/a2acode",
+    "count": 4,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/releases/tag/v0.10.0",
+    "title": "/releases/tag/v0.10.0",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/src/a2acode/cli.py",
+    "title": "/blob/main/src/a2acode/cli.py",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/pull/113",
+    "title": "/pull/113",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/pyproject.toml",
+    "title": "/blob/main/pyproject.toml",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/src/a2acode/backends/claude.py",
+    "title": "/blob/main/src/a2acode/backends/claude.py",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/src/a2acode/server.py",
+    "title": "/blob/main/src/a2acode/server.py",
+    "count": 2,
+    "uniques": 2
+   }
   ]
  },
  "rollup": {
@@ -1022,6 +1115,16 @@
     "count": 575,
     "uniques": 175
    }
+  },
+  "2026-12-23": {
+   "views": {
+    "count": 130,
+    "uniques": 53
+   },
+   "clones": {
+    "count": 577,
+    "uniques": 179
+   }
   }
  },
  "fetches": [
@@ -1033,10 +1136,11 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -1156,8 +1260,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-20"
+   "2026-12-21"
   ]
  ],
- "collected": "2026-12-22"
+ "collected": "2026-12-23"
 }

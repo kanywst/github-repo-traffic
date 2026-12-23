@@ -83,6 +83,10 @@
   "2026-12-20": {
    "count": 10,
    "uniques": 1
+  },
+  "2026-12-21": {
+   "count": 4,
+   "uniques": 3
   }
  },
  "clones": {
@@ -169,6 +173,10 @@
   "2026-12-20": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 5,
+   "uniques": 5
   }
  },
  "stars": {
@@ -180,7 +188,8 @@
   "2026-12-19": 0,
   "2026-12-20": 0,
   "2026-12-21": 0,
-  "2026-12-22": 0
+  "2026-12-22": 0,
+  "2026-12-23": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -289,6 +298,13 @@
     "referrer": "chatgpt.com",
     "count": 1,
     "uniques": 1
+   }
+  ],
+  "2026-12-23": [
+   {
+    "referrer": "Google",
+    "count": 11,
+    "uniques": 7
    }
   ]
  },
@@ -418,6 +434,44 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-23": [
+   {
+    "path": "/0-draft/claude-english-coach",
+    "title": "Overview",
+    "count": 12,
+    "uniques": 10
+   },
+   {
+    "path": "/0-draft/claude-english-coach/tree/main",
+    "title": "/tree/main",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-english-coach/blob/main/vocab.md",
+    "title": "/blob/main/vocab.md",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-english-coach/blame/main/vocab.md",
+    "title": "/blame/main/vocab.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-english-coach/tree/main/docs",
+    "title": "/tree/main/docs",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-english-coach/tree/main/tech",
+    "title": "/tree/main/tech",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -510,6 +564,16 @@
     "count": 19,
     "uniques": 16
    }
+  },
+  "2026-12-23": {
+   "views": {
+    "count": 23,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 24,
+    "uniques": 21
+   }
   }
  },
  "fetches": [
@@ -521,10 +585,11 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "releases": [],
  "repo": {
   "id": 1449428737,
@@ -541,8 +606,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-20"
+   "2026-12-21"
   ]
  ],
- "collected": "2026-12-22"
+ "collected": "2026-12-23"
 }

@@ -83,6 +83,10 @@
   "2026-12-20": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 3,
+   "uniques": 3
   }
  },
  "clones": {
@@ -169,6 +173,10 @@
   "2026-12-20": {
    "count": 4,
    "uniques": 3
+  },
+  "2026-12-21": {
+   "count": 54,
+   "uniques": 17
   }
  },
  "stars": {
@@ -180,7 +188,8 @@
   "2026-12-19": 0,
   "2026-12-20": 0,
   "2026-12-21": 0,
-  "2026-12-22": 0
+  "2026-12-22": 0,
+  "2026-12-23": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -288,6 +297,23 @@
    {
     "referrer": "search.naver.com",
     "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-23": [
+   {
+    "referrer": "Google",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "referrer": "search.naver.com",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "referrer": "DuckDuckGo",
+    "count": 1,
     "uniques": 1
    }
   ]
@@ -652,6 +678,32 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-23": [
+   {
+    "path": "/kanywst/brtc",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 7
+   },
+   {
+    "path": "/kanywst/brtc/blob/main/go.mod",
+    "title": "/blob/main/go.mod",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/brtc/pull/78",
+    "title": "/pull/78",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/brtc/tree/main",
+    "title": "/tree/main",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -744,6 +796,16 @@
     "count": 325,
     "uniques": 103
    }
+  },
+  "2026-12-23": {
+   "views": {
+    "count": 11,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 301,
+    "uniques": 104
+   }
   }
  },
  "fetches": [
@@ -755,10 +817,11 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "releases": [
   {
    "tag": "v1.0.0",
@@ -902,8 +965,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-20"
+   "2026-12-21"
   ]
  ],
- "collected": "2026-12-22"
+ "collected": "2026-12-23"
 }
