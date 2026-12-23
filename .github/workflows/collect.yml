@@ -2,7 +2,9 @@ name: Collect traffic
 
 on:
   schedule:
-    - cron: "40 23 * * *" # daily; GitHub buckets traffic by UTC day
+    # Twice a day. The API does not list the previous UTC day yet at 02:00-04:00 UTC but did
+    # by 09:42, so the first run may be a day short and the second one picks it up.
+    - cron: "10 7,13 * * *"
   workflow_dispatch:
   push:
     branches: [main]
