@@ -1112,7 +1112,8 @@ function renderChrome() {
   for (const o of owners) $("#owner").append(el("option", { value: o }, o));
   $("#meta").textContent =
     `${DATA.repos.length} repos · ${owners.join(", ")} · tracking since ${FIRST ? fmtMDY.format(toDate(FIRST)) : "–"}` +
-    ` · data through ${LAST ? fmtMDY.format(toDate(LAST)) : "–"} UTC`;
+    ` · data through ${LAST ? fmtMDY.format(toDate(LAST)) : "–"} UTC` +
+    (DATA.status?.collected ? ` · last collected ${fmtMDY.format(toDate(DATA.status.collected))}` : "");
 
   const st = DATA.status;
   if (st?.errors?.length) {
