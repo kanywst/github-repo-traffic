@@ -142,7 +142,8 @@
  "stars": {
   "2026-12-21": 0,
   "2026-12-22": 0,
-  "2026-12-23": 0
+  "2026-12-23": 0,
+  "2026-12-24": 0
  },
  "referrers": {
   "2026-12-21": [
@@ -160,6 +161,13 @@
    }
   ],
   "2026-12-23": [
+   {
+    "referrer": "github.com",
+    "count": 36,
+    "uniques": 1
+   }
+  ],
+  "2026-12-24": [
    {
     "referrer": "github.com",
     "count": 36,
@@ -317,6 +325,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-24": [
+   {
+    "path": "/0-draft/aws-notes",
+    "title": "Overview",
+    "count": 53,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/tree/main/docs",
+    "title": "/tree/main/docs",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/commits/main",
+    "title": "/commits/main",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/tree/main",
+    "title": "/tree/main",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/aws-vpc-networking.md",
+    "title": "/blob/main/docs/aws-vpc-networking.md",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/aws-cost-model.md",
+    "title": "/blob/main/docs/aws-cost-model.md",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/pull/1",
+    "title": "/pull/1",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/pull/1/changes",
+    "title": "/pull/1/changes",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/assets/architecture-overview.svg",
+    "title": "/blob/main/docs/assets/architecture-overview.svg",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/commit/11ea344726fcbc0631783b1fe9e10a878ea5298c",
+    "title": "/commit/11ea344726fcbc0631783b1fe9e10a878ea5298c",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -349,12 +419,23 @@
     "count": 186,
     "uniques": 91
    }
+  },
+  "2026-12-24": {
+   "views": {
+    "count": 80,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 186,
+    "uniques": 91
+   }
   }
  },
  "fetches": [
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "covered": [
   [
@@ -364,7 +445,7 @@
  ],
  "since": "2026-12-06",
  "updated": "2026-12-22",
- "collected": "2026-12-23",
+ "collected": "2026-12-24",
  "releases": [],
  "repo": {
   "id": 1502962496,

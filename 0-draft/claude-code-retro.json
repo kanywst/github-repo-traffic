@@ -197,7 +197,8 @@
   "2026-12-20": 0,
   "2026-12-21": 0,
   "2026-12-22": 0,
-  "2026-12-23": 0
+  "2026-12-23": 0,
+  "2026-12-24": 0
  },
  "referrers": {
   "2026-12-14": [],
@@ -240,6 +241,13 @@
    }
   ],
   "2026-12-23": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 2
+   }
+  ],
+  "2026-12-24": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -855,6 +863,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-24": [
+   {
+    "path": "/0-draft/claude-code-retro",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/17",
+    "title": "/pull/17",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/blob/main/skills/ccretro/SKILL.md",
+    "title": "/blob/main/skills/ccretro/SKILL.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/19",
+    "title": "/pull/19",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/20",
+    "title": "/pull/20",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/21",
+    "title": "/pull/21",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/22",
+    "title": "/pull/22",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/23",
+    "title": "/pull/23",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/releases/tag/v0.6.1",
+    "title": "/releases/tag/v0.6.1",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -957,6 +1027,16 @@
     "count": 433,
     "uniques": 84
    }
+  },
+  "2026-12-24": {
+   "views": {
+    "count": 14,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 433,
+    "uniques": 84
+   }
   }
  },
  "fetches": [
@@ -969,7 +1049,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-22",
@@ -1029,5 +1110,5 @@
    "2026-12-22"
   ]
  ],
- "collected": "2026-12-23"
+ "collected": "2026-12-24"
 }

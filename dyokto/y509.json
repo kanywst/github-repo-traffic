@@ -197,7 +197,8 @@
   "2026-12-20": 44,
   "2026-12-21": 44,
   "2026-12-22": 44,
-  "2026-12-23": 44
+  "2026-12-23": 44,
+  "2026-12-24": 44
  },
  "referrers": {
   "2026-12-14": [
@@ -439,6 +440,28 @@
    }
   ],
   "2026-12-23": [
+   {
+    "referrer": "github.com",
+    "count": 31,
+    "uniques": 10
+   },
+   {
+    "referrer": "terminaltrove.com",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "referrer": "accessibleweb.com",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "search.nixos.org",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-24": [
    {
     "referrer": "github.com",
     "count": 31,
@@ -1081,6 +1104,68 @@
     "count": 6,
     "uniques": 3
    }
+  ],
+  "2026-12-24": [
+   {
+    "path": "/dyokto/y509",
+    "title": "Overview",
+    "count": 56,
+    "uniques": 24
+   },
+   {
+    "path": "/dyokto/y509/pulls",
+    "title": "/pulls",
+    "count": 11,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/y509/discussions",
+    "title": "/discussions",
+    "count": 10,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/y509/pull/195",
+    "title": "/pull/195",
+    "count": 8,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/y509/pull/197",
+    "title": "/pull/197",
+    "count": 8,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/y509/blob/main/Makefile",
+    "title": "/blob/main/Makefile",
+    "count": 7,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/y509/pull/196",
+    "title": "/pull/196",
+    "count": 7,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/y509/pull/199",
+    "title": "/pull/199",
+    "count": 6,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/y509/pull/187",
+    "title": "/pull/187",
+    "count": 6,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/y509/pull/194",
+    "title": "/pull/194",
+    "count": 6,
+    "uniques": 3
+   }
   ]
  },
  "rollup": {
@@ -1183,6 +1268,16 @@
     "count": 1450,
     "uniques": 436
    }
+  },
+  "2026-12-24": {
+   "views": {
+    "count": 260,
+    "uniques": 32
+   },
+   "clones": {
+    "count": 1450,
+    "uniques": 436
+   }
   }
  },
  "fetches": [
@@ -1195,7 +1290,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-22",
@@ -1405,5 +1501,5 @@
    "2026-12-22"
   ]
  ],
- "collected": "2026-12-23"
+ "collected": "2026-12-24"
 }

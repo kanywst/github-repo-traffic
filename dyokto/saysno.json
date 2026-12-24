@@ -197,7 +197,8 @@
   "2026-12-20": 0,
   "2026-12-21": 0,
   "2026-12-22": 0,
-  "2026-12-23": 0
+  "2026-12-23": 0,
+  "2026-12-24": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -289,6 +290,18 @@
    }
   ],
   "2026-12-23": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "referrer": "l.meta.ai",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-24": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -831,6 +844,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-24": [
+   {
+    "path": "/dyokto/saysno",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/saysno/blob/main/docs/how-it-decides.md",
+    "title": "/blob/main/docs/how-it-decides.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/issues/13",
+    "title": "/issues/13",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/pull/11",
+    "title": "/pull/11",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/pull/3",
+    "title": "/pull/3",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/pull/5",
+    "title": "/pull/5",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/pull/6",
+    "title": "/pull/6",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/saysno/tree/docs/readme-checks",
+    "title": "/tree/docs/readme-checks",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -933,6 +1008,16 @@
     "count": 679,
     "uniques": 158
    }
+  },
+  "2026-12-24": {
+   "views": {
+    "count": 12,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 679,
+    "uniques": 158
+   }
   }
  },
  "fetches": [
@@ -945,7 +1030,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-22",
@@ -993,5 +1079,5 @@
    "2026-12-22"
   ]
  ],
- "collected": "2026-12-23"
+ "collected": "2026-12-24"
 }

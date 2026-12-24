@@ -197,7 +197,8 @@
   "2026-12-20": 0,
   "2026-12-21": 0,
   "2026-12-22": 0,
-  "2026-12-23": 0
+  "2026-12-23": 0,
+  "2026-12-24": 0
  },
  "referrers": {
   "2026-12-14": [],
@@ -209,7 +210,8 @@
   "2026-12-20": [],
   "2026-12-21": [],
   "2026-12-22": [],
-  "2026-12-23": []
+  "2026-12-23": [],
+  "2026-12-24": []
  },
  "paths": {
   "2026-12-14": [
@@ -831,6 +833,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-24": [
+   {
+    "path": "/0-draft/aws-s3/pulls",
+    "title": "/pulls",
+    "count": 9,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/05-performance.md",
+    "title": "/blob/main/docs/en/05-performance.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/09-competitors.md",
+    "title": "/blob/main/docs/en/09-competitors.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/58",
+    "title": "/pull/58",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/69",
+    "title": "/pull/69",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/70",
+    "title": "/pull/70",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/07-cli-cookbook.md",
+    "title": "/blob/main/docs/en/07-cli-cookbook.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/10-industry.md",
+    "title": "/blob/main/docs/en/10-industry.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/57",
+    "title": "/pull/57",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -933,6 +997,16 @@
     "count": 502,
     "uniques": 130
    }
+  },
+  "2026-12-24": {
+   "views": {
+    "count": 31,
+    "uniques": 8
+   },
+   "clones": {
+    "count": 502,
+    "uniques": 130
+   }
   }
  },
  "fetches": [
@@ -945,7 +1019,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-22",
@@ -968,5 +1043,5 @@
    "2026-12-22"
   ]
  ],
- "collected": "2026-12-23"
+ "collected": "2026-12-24"
 }

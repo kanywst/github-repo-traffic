@@ -197,7 +197,8 @@
   "2026-12-20": 0,
   "2026-12-21": 0,
   "2026-12-22": 0,
-  "2026-12-23": 0
+  "2026-12-23": 0,
+  "2026-12-24": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -221,7 +222,8 @@
   "2026-12-20": [],
   "2026-12-21": [],
   "2026-12-22": [],
-  "2026-12-23": []
+  "2026-12-23": [],
+  "2026-12-24": []
  },
  "paths": {
   "2026-12-14": [
@@ -705,6 +707,44 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-24": [
+   {
+    "path": "/kanywst/matinee/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/matinee/pull/39",
+    "title": "/pull/39",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/matinee/pull/40",
+    "title": "/pull/40",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/matinee/pull/41",
+    "title": "/pull/41",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/matinee/pull/42",
+    "title": "/pull/42",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/matinee/pull/43",
+    "title": "/pull/43",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -807,6 +847,16 @@
     "count": 147,
     "uniques": 49
    }
+  },
+  "2026-12-24": {
+   "views": {
+    "count": 8,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 147,
+    "uniques": 49
+   }
   }
  },
  "fetches": [
@@ -819,7 +869,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-22",
@@ -849,5 +900,5 @@
    "2026-12-22"
   ]
  ],
- "collected": "2026-12-23"
+ "collected": "2026-12-24"
 }

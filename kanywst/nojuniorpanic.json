@@ -91,6 +91,10 @@
   "2026-12-22": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-23": {
+   "count": 8,
+   "uniques": 2
   }
  },
  "clones": {
@@ -185,6 +189,10 @@
   "2026-12-22": {
    "count": 6,
    "uniques": 3
+  },
+  "2026-12-23": {
+   "count": 16,
+   "uniques": 11
   }
  },
  "stars": {
@@ -197,7 +205,8 @@
   "2026-12-20": 0,
   "2026-12-21": 0,
   "2026-12-22": 0,
-  "2026-12-23": 0
+  "2026-12-23": 0,
+  "2026-12-24": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -267,6 +276,13 @@
    {
     "referrer": "github.com",
     "count": 29,
+    "uniques": 6
+   }
+  ],
+  "2026-12-24": [
+   {
+    "referrer": "github.com",
+    "count": 31,
     "uniques": 6
    }
   ]
@@ -651,6 +667,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-24": [
+   {
+    "path": "/kanywst/nojuniorpanic",
+    "title": "Overview",
+    "count": 44,
+    "uniques": 7
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/commit/814007260d6f394a089e309d39ae1d7c9175dff1",
+    "title": "/commit/814007260d6f394a089e309d39ae1d7c9175dff1",
+    "count": 23,
+    "uniques": 5
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/commits/main",
+    "title": "/commits/main",
+    "count": 4,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/tree/main/src",
+    "title": "/tree/main/src",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/blob/main/test/assets.test.js",
+    "title": "/blob/main/test/assets.test.js",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/blob/main/test/script.test.js",
+    "title": "/blob/main/test/script.test.js",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/commit/263b2cd3477d0f75849e381a4b0b856b0b4150f9",
+    "title": "/commit/263b2cd3477d0f75849e381a4b0b856b0b4150f9",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/commit/7b843147b8ade605b971b1821cbc75b6f1db035c",
+    "title": "/commit/7b843147b8ade605b971b1821cbc75b6f1db035c",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/pull/1",
+    "title": "/pull/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/nojuniorpanic/tree/main/src/img",
+    "title": "/tree/main/src/img",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -753,6 +831,16 @@
     "count": 97,
     "uniques": 56
    }
+  },
+  "2026-12-24": {
+   "views": {
+    "count": 79,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 113,
+    "uniques": 65
+   }
   }
  },
  "fetches": [
@@ -765,10 +853,11 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "releases": [],
  "repo": {
   "id": 1491404807,
@@ -785,8 +874,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-22"
+   "2026-12-23"
   ]
  ],
- "collected": "2026-12-23"
+ "collected": "2026-12-24"
 }

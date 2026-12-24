@@ -197,7 +197,8 @@
   "2026-12-20": 11,
   "2026-12-21": 11,
   "2026-12-22": 11,
-  "2026-12-23": 11
+  "2026-12-23": 11,
+  "2026-12-24": 11
  },
  "referrers": {
   "2026-12-14": [
@@ -339,6 +340,18 @@
    }
   ],
   "2026-12-23": [
+   {
+    "referrer": "github.com",
+    "count": 11,
+    "uniques": 3
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-24": [
    {
     "referrer": "github.com",
     "count": 11,
@@ -905,6 +918,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-24": [
+   {
+    "path": "/kanywst/awesome-authorization",
+    "title": "Overview",
+    "count": 22,
+    "uniques": 16
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/73",
+    "title": "/pull/73",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/74",
+    "title": "/pull/74",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/commit/ccad9c63b9fc3871601f18d2a1fe765135b907d1",
+    "title": "/commit/ccad9c63b9fc3871601f18d2a1fe765135b907d1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/fork",
+    "title": "/fork",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/74/changes",
+    "title": "/pull/74/changes",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/75",
+    "title": "/pull/75",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1007,6 +1082,16 @@
     "count": 80,
     "uniques": 40
    }
+  },
+  "2026-12-24": {
+   "views": {
+    "count": 39,
+    "uniques": 16
+   },
+   "clones": {
+    "count": 80,
+    "uniques": 40
+   }
   }
  },
  "fetches": [
@@ -1019,7 +1104,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "since": "2026-11-30",
  "updated": "2026-12-22",
@@ -1042,5 +1128,5 @@
    "2026-12-22"
   ]
  ],
- "collected": "2026-12-23"
+ "collected": "2026-12-24"
 }
