@@ -53,8 +53,8 @@
    "uniques": 0
   },
   "2026-12-23": {
-   "count": 0,
-   "uniques": 0
+   "count": 3,
+   "uniques": 1
   },
   "2026-12-24": {
    "count": 0,
@@ -115,25 +115,47 @@
    "uniques": 0
   },
   "2026-12-23": {
-   "count": 0,
-   "uniques": 0
+   "count": 40,
+   "uniques": 23
   },
   "2026-12-24": {
-   "count": 0,
-   "uniques": 0
+   "count": 15,
+   "uniques": 14
   }
  },
  "stars": {
   "2026-12-23": 0,
-  "2026-12-24": 0
+  "2026-12-24": 0,
+  "2026-12-25": 0
  },
  "referrers": {
   "2026-12-23": [],
-  "2026-12-24": []
+  "2026-12-24": [],
+  "2026-12-25": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ]
  },
  "paths": {
   "2026-12-23": [],
-  "2026-12-24": []
+  "2026-12-24": [],
+  "2026-12-25": [
+   {
+    "path": "/0-draft/draw-without-gemini",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/draw-without-gemini/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
  },
  "rollup": {
   "2026-12-23": {
@@ -155,11 +177,22 @@
     "count": 0,
     "uniques": 0
    }
+  },
+  "2026-12-25": {
+   "views": {
+    "count": 3,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 55,
+    "uniques": 36
+   }
   }
  },
  "fetches": [
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "covered": [
   [
@@ -169,7 +202,7 @@
  ],
  "since": "2026-12-10",
  "updated": "2026-12-24",
- "collected": "2026-12-24",
+ "collected": "2026-12-25",
  "releases": [],
  "repo": {
   "id": 1508964153,

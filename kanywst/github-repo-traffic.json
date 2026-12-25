@@ -87,6 +87,14 @@
   "2026-12-22": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 7,
+   "uniques": 1
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -177,6 +185,14 @@
   "2026-12-22": {
    "count": 3,
    "uniques": 2
+  },
+  "2026-12-23": {
+   "count": 40,
+   "uniques": 19
+  },
+  "2026-12-24": {
+   "count": 24,
+   "uniques": 13
   }
  },
  "stars": {
@@ -190,7 +206,8 @@
   "2026-12-21": 1,
   "2026-12-22": 1,
   "2026-12-23": 1,
-  "2026-12-24": 1
+  "2026-12-24": 1,
+  "2026-12-25": 1
  },
  "referrers": {
   "2026-12-14": [],
@@ -255,6 +272,13 @@
    {
     "referrer": "github.com",
     "count": 9,
+    "uniques": 5
+   }
+  ],
+  "2026-12-25": [
+   {
+    "referrer": "github.com",
+    "count": 13,
     "uniques": 5
    }
   ]
@@ -477,6 +501,38 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-25": [
+   {
+    "path": "/kanywst/github-repo-traffic",
+    "title": "Overview",
+    "count": 19,
+    "uniques": 6
+   },
+   {
+    "path": "/kanywst/github-repo-traffic/branches",
+    "title": "/branches",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/github-repo-traffic/commits/main",
+    "title": "/commits/main",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/github-repo-traffic/stargazers",
+    "title": "/stargazers",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/github-repo-traffic/actions",
+    "title": "/actions",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -589,6 +645,16 @@
     "count": 292,
     "uniques": 119
    }
+  },
+  "2026-12-25": {
+   "views": {
+    "count": 27,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 356,
+    "uniques": 143
+   }
   }
  },
  "fetches": [
@@ -602,10 +668,11 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "releases": [],
  "repo": {
   "id": 1496480373,
@@ -622,8 +689,8 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-22"
+   "2026-12-24"
   ]
  ],
- "collected": "2026-12-24"
+ "collected": "2026-12-25"
 }

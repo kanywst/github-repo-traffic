@@ -53,12 +53,12 @@
    "uniques": 0
   },
   "2026-12-23": {
-   "count": 0,
-   "uniques": 0
+   "count": 13,
+   "uniques": 1
   },
   "2026-12-24": {
-   "count": 0,
-   "uniques": 0
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -115,25 +115,47 @@
    "uniques": 0
   },
   "2026-12-23": {
-   "count": 0,
-   "uniques": 0
+   "count": 79,
+   "uniques": 36
   },
   "2026-12-24": {
-   "count": 0,
-   "uniques": 0
+   "count": 84,
+   "uniques": 38
   }
  },
  "stars": {
   "2026-12-23": 0,
-  "2026-12-24": 0
+  "2026-12-24": 0,
+  "2026-12-25": 0
  },
  "referrers": {
   "2026-12-23": [],
-  "2026-12-24": []
+  "2026-12-24": [],
+  "2026-12-25": [
+   {
+    "referrer": "github.com",
+    "count": 13,
+    "uniques": 1
+   }
+  ]
  },
  "paths": {
   "2026-12-23": [],
-  "2026-12-24": []
+  "2026-12-24": [],
+  "2026-12-25": [
+   {
+    "path": "/kanywst/sutnar",
+    "title": "Overview",
+    "count": 13,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/sutnar/issues/1",
+    "title": "/issues/1",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
  },
  "rollup": {
   "2026-12-23": {
@@ -155,11 +177,22 @@
     "count": 0,
     "uniques": 0
    }
+  },
+  "2026-12-25": {
+   "views": {
+    "count": 14,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 163,
+    "uniques": 70
+   }
   }
  },
  "fetches": [
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "covered": [
   [
@@ -169,7 +202,7 @@
  ],
  "since": "2026-12-10",
  "updated": "2026-12-24",
- "collected": "2026-12-24",
+ "collected": "2026-12-25",
  "releases": [],
  "repo": {
   "id": 1509121689,

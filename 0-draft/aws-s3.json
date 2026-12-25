@@ -91,6 +91,14 @@
   "2026-12-22": {
    "count": 12,
    "uniques": 1
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 3,
+   "uniques": 3
   }
  },
  "clones": {
@@ -185,6 +193,14 @@
   "2026-12-22": {
    "count": 82,
    "uniques": 21
+  },
+  "2026-12-23": {
+   "count": 121,
+   "uniques": 27
+  },
+  "2026-12-24": {
+   "count": 51,
+   "uniques": 19
   }
  },
  "stars": {
@@ -198,7 +214,8 @@
   "2026-12-21": 0,
   "2026-12-22": 0,
   "2026-12-23": 0,
-  "2026-12-24": 0
+  "2026-12-24": 0,
+  "2026-12-25": 0
  },
  "referrers": {
   "2026-12-14": [],
@@ -211,7 +228,8 @@
   "2026-12-21": [],
   "2026-12-22": [],
   "2026-12-23": [],
-  "2026-12-24": []
+  "2026-12-24": [],
+  "2026-12-25": []
  },
  "paths": {
   "2026-12-14": [
@@ -895,6 +913,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-25": [
+   {
+    "path": "/0-draft/aws-s3/pulls",
+    "title": "/pulls",
+    "count": 9,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/05-performance.md",
+    "title": "/blob/main/docs/en/05-performance.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/09-competitors.md",
+    "title": "/blob/main/docs/en/09-competitors.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/10-industry.md",
+    "title": "/blob/main/docs/en/10-industry.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/58",
+    "title": "/pull/58",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/69",
+    "title": "/pull/69",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/pull/70",
+    "title": "/pull/70",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/07-cli-cookbook.md",
+    "title": "/blob/main/docs/en/07-cli-cookbook.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-s3/blob/main/docs/en/16-ecosystem.md",
+    "title": "/blob/main/docs/en/16-ecosystem.md",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1007,6 +1087,16 @@
     "count": 502,
     "uniques": 130
    }
+  },
+  "2026-12-25": {
+   "views": {
+    "count": 32,
+    "uniques": 9
+   },
+   "clones": {
+    "count": 605,
+    "uniques": 138
+   }
   }
  },
  "fetches": [
@@ -1020,10 +1110,11 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "releases": [],
  "repo": {
   "id": 1402065461,
@@ -1040,8 +1131,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-22"
+   "2026-12-24"
   ]
  ],
- "collected": "2026-12-24"
+ "collected": "2026-12-25"
 }

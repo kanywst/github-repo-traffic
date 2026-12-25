@@ -95,6 +95,10 @@
   "2026-12-23": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -193,6 +197,10 @@
   "2026-12-23": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "stars": {
@@ -206,7 +214,8 @@
   "2026-12-21": 0,
   "2026-12-22": 0,
   "2026-12-23": 0,
-  "2026-12-24": 0
+  "2026-12-24": 0,
+  "2026-12-25": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -310,6 +319,18 @@
    }
   ],
   "2026-12-24": [
+   {
+    "referrer": "github.com",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-25": [
    {
     "referrer": "github.com",
     "count": 5,
@@ -500,6 +521,38 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-25": [
+   {
+    "path": "/dyokto/demo",
+    "title": "Overview",
+    "count": 6,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/demo/pull/3",
+    "title": "/pull/3",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/demo/pull/4",
+    "title": "/pull/4",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/demo/pull/5",
+    "title": "/pull/5",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/demo/pull/6",
+    "title": "/pull/6",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -612,6 +665,16 @@
     "count": 196,
     "uniques": 72
    }
+  },
+  "2026-12-25": {
+   "views": {
+    "count": 10,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 197,
+    "uniques": 73
+   }
   }
  },
  "fetches": [
@@ -625,10 +688,11 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "releases": [],
  "repo": {
   "id": 1484711526,
@@ -645,8 +709,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-23"
+   "2026-12-24"
   ]
  ],
- "collected": "2026-12-24"
+ "collected": "2026-12-25"
 }

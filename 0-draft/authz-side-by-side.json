@@ -91,6 +91,14 @@
   "2026-12-22": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -185,6 +193,14 @@
   "2026-12-22": {
    "count": 5,
    "uniques": 3
+  },
+  "2026-12-23": {
+   "count": 22,
+   "uniques": 10
+  },
+  "2026-12-24": {
+   "count": 17,
+   "uniques": 10
   }
  },
  "stars": {
@@ -198,7 +214,8 @@
   "2026-12-21": 1,
   "2026-12-22": 1,
   "2026-12-23": 1,
-  "2026-12-24": 1
+  "2026-12-24": 1,
+  "2026-12-25": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -315,6 +332,18 @@
    {
     "referrer": "github.com",
     "count": 9,
+    "uniques": 1
+   },
+   {
+    "referrer": "0-draft.github.io",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-25": [
+   {
+    "referrer": "github.com",
+    "count": 3,
     "uniques": 1
    },
    {
@@ -1006,6 +1035,68 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-25": [
+   {
+    "path": "/0-draft/authz-side-by-side",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 4
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pulls",
+    "title": "/pulls",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/65",
+    "title": "/pull/65",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/62",
+    "title": "/pull/62",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/66",
+    "title": "/pull/66",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/61",
+    "title": "/pull/61",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/59",
+    "title": "/pull/59",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/60",
+    "title": "/pull/60",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/67",
+    "title": "/pull/67",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/authz-side-by-side/pull/68",
+    "title": "/pull/68",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1118,6 +1209,16 @@
     "count": 307,
     "uniques": 117
    }
+  },
+  "2026-12-25": {
+   "views": {
+    "count": 29,
+    "uniques": 4
+   },
+   "clones": {
+    "count": 288,
+    "uniques": 113
+   }
   }
  },
  "fetches": [
@@ -1131,10 +1232,11 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "releases": [],
  "repo": {
   "id": 1366982209,
@@ -1151,8 +1253,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-22"
+   "2026-12-24"
   ]
  ],
- "collected": "2026-12-24"
+ "collected": "2026-12-25"
 }

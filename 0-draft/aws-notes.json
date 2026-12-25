@@ -67,6 +67,14 @@
   "2026-12-22": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -137,13 +145,22 @@
   "2026-12-22": {
    "count": 49,
    "uniques": 27
+  },
+  "2026-12-23": {
+   "count": 56,
+   "uniques": 28
+  },
+  "2026-12-24": {
+   "count": 6,
+   "uniques": 5
   }
  },
  "stars": {
   "2026-12-21": 0,
   "2026-12-22": 0,
   "2026-12-23": 0,
-  "2026-12-24": 0
+  "2026-12-24": 0,
+  "2026-12-25": 0
  },
  "referrers": {
   "2026-12-21": [
@@ -168,6 +185,13 @@
    }
   ],
   "2026-12-24": [
+   {
+    "referrer": "github.com",
+    "count": 36,
+    "uniques": 1
+   }
+  ],
+  "2026-12-25": [
    {
     "referrer": "github.com",
     "count": 36,
@@ -387,6 +411,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-25": [
+   {
+    "path": "/0-draft/aws-notes",
+    "title": "Overview",
+    "count": 53,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/tree/main/docs",
+    "title": "/tree/main/docs",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/commits/main",
+    "title": "/commits/main",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/tree/main",
+    "title": "/tree/main",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/aws-vpc-networking.md",
+    "title": "/blob/main/docs/aws-vpc-networking.md",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/aws-cost-model.md",
+    "title": "/blob/main/docs/aws-cost-model.md",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/pull/1",
+    "title": "/pull/1",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/pull/1/changes",
+    "title": "/pull/1/changes",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/assets/architecture-overview.svg",
+    "title": "/blob/main/docs/assets/architecture-overview.svg",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/commit/11ea344726fcbc0631783b1fe9e10a878ea5298c",
+    "title": "/commit/11ea344726fcbc0631783b1fe9e10a878ea5298c",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -429,23 +515,34 @@
     "count": 186,
     "uniques": 91
    }
+  },
+  "2026-12-25": {
+   "views": {
+    "count": 80,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 248,
+    "uniques": 120
+   }
   }
  },
  "fetches": [
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "covered": [
   [
    "2026-12-06",
-   "2026-12-22"
+   "2026-12-24"
   ]
  ],
  "since": "2026-12-06",
- "updated": "2026-12-22",
- "collected": "2026-12-24",
+ "updated": "2026-12-24",
+ "collected": "2026-12-25",
  "releases": [],
  "repo": {
   "id": 1502962496,

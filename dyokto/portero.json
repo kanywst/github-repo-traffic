@@ -91,6 +91,14 @@
   "2026-12-22": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-23": {
+   "count": 2,
+   "uniques": 1
+  },
+  "2026-12-24": {
+   "count": 5,
+   "uniques": 2
   }
  },
  "clones": {
@@ -185,6 +193,14 @@
   "2026-12-22": {
    "count": 95,
    "uniques": 17
+  },
+  "2026-12-23": {
+   "count": 143,
+   "uniques": 17
+  },
+  "2026-12-24": {
+   "count": 375,
+   "uniques": 31
   }
  },
  "stars": {
@@ -198,7 +214,8 @@
   "2026-12-21": 0,
   "2026-12-22": 0,
   "2026-12-23": 0,
-  "2026-12-24": 0
+  "2026-12-24": 0,
+  "2026-12-25": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -284,6 +301,13 @@
    },
    {
     "referrer": "github.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-25": [
+   {
+    "referrer": "dyokto.github.io",
     "count": 1,
     "uniques": 1
    }
@@ -971,6 +995,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-25": [
+   {
+    "path": "/dyokto/portero/pulls",
+    "title": "/pulls",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/portero/pull/32",
+    "title": "/pull/32",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/pull/34",
+    "title": "/pull/34",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/pull/1",
+    "title": "/pull/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/pull/10",
+    "title": "/pull/10",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/pull/11",
+    "title": "/pull/11",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/pull/16",
+    "title": "/pull/16",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/portero/pull/28",
+    "title": "/pull/28",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1083,6 +1169,16 @@
     "count": 1765,
     "uniques": 273
    }
+  },
+  "2026-12-25": {
+   "views": {
+    "count": 28,
+    "uniques": 5
+   },
+   "clones": {
+    "count": 1641,
+    "uniques": 251
+   }
   }
  },
  "fetches": [
@@ -1096,10 +1192,11 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -1141,8 +1238,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-22"
+   "2026-12-24"
   ]
  ],
- "collected": "2026-12-24"
+ "collected": "2026-12-25"
 }

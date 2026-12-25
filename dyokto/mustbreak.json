@@ -91,6 +91,14 @@
   "2026-12-22": {
    "count": 3,
    "uniques": 3
+  },
+  "2026-12-23": {
+   "count": 3,
+   "uniques": 2
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -185,6 +193,14 @@
   "2026-12-22": {
    "count": 293,
    "uniques": 40
+  },
+  "2026-12-23": {
+   "count": 6,
+   "uniques": 4
+  },
+  "2026-12-24": {
+   "count": 57,
+   "uniques": 11
   }
  },
  "stars": {
@@ -198,7 +214,8 @@
   "2026-12-21": 0,
   "2026-12-22": 0,
   "2026-12-23": 0,
-  "2026-12-24": 0
+  "2026-12-24": 0,
+  "2026-12-25": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -276,6 +293,13 @@
     "referrer": "github.com",
     "count": 4,
     "uniques": 4
+   }
+  ],
+  "2026-12-25": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 3
    }
   ]
  },
@@ -961,6 +985,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-25": [
+   {
+    "path": "/dyokto/mustbreak/pulls",
+    "title": "/pulls",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/pull/21",
+    "title": "/pull/21",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/mustbreak/pull/32",
+    "title": "/pull/32",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/pull/11",
+    "title": "/pull/11",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/mustbreak/pull/31",
+    "title": "/pull/31",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/blob/main/docs/cases.md",
+    "title": "/blob/main/docs/cases.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/blob/main/docs/interop.md",
+    "title": "/blob/main/docs/interop.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/blob/main/docs/quickstart.md",
+    "title": "/blob/main/docs/quickstart.md",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1073,6 +1159,16 @@
     "count": 1581,
     "uniques": 206
    }
+  },
+  "2026-12-25": {
+   "views": {
+    "count": 39,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 1491,
+    "uniques": 199
+   }
   }
  },
  "fetches": [
@@ -1086,10 +1182,11 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "releases": [
   {
    "tag": "v0.1.2",
@@ -1137,8 +1234,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-22"
+   "2026-12-24"
   ]
  ],
- "collected": "2026-12-24"
+ "collected": "2026-12-25"
 }
