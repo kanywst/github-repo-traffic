@@ -62,21 +62,24 @@ function repoFor(p) {
 
 const today = new Date().toISOString().slice(0, 10);
 const from = old ? addDays(old.updated, -REFETCH_DAYS) : addDays(today, -FIRST_RUN_DAYS);
-// ask for a day more on both sides: GoatCounter groups days in the account's time zone
-const range = `start=${addDays(from, -1)}T00:00:00Z&end=${addDays(today, 1)}T23:00:00Z`;
 const fresh = {};
-const seen = [];
-for (let more = true; more; ) {
-  const page = await get(`/api/v0/stats/hits?${range}&group=day&limit=100${seen.length ? `&exclude_paths=${seen.join(",")}` : ""}`);
-  for (const h of page.hits || []) {
-    seen.push(h.path_id);
-    const repo = h.event ? undefined : repoFor(h.path);
-    if (!repo) continue;
-    for (const { day, daily } of h.stats || [])
-      if (daily && day >= from) (fresh[repo] ||= {})[day] = (fresh[repo][day] || 0) + daily;
+let paths = 0;
+// One request per UTC day: the API groups days in the account's time zone, while `count` is the
+// total between start and end, so this keeps the days in step with GitHub's.
+for (let day = from; day <= today; day = addDays(day, 1)) {
+  const seen = [];
+  for (let more = true; more; ) {
+    const skip = seen.length ? `&exclude_paths=${seen.join(",")}` : "";
+    const page = await get(`/api/v0/stats/hits?start=${day}T00:00:00Z&end=${day}T23:00:00Z&limit=100${skip}`);
+    for (const h of page.hits || []) {
+      seen.push(h.path_id);
+      const repo = h.event ? undefined : repoFor(h.path);
+      if (repo && h.count) (fresh[repo] ||= {})[day] = (fresh[repo][day] || 0) + h.count;
+    }
+    more = page.more && page.hits.length > 0;
+    await sleep(300); // 4 requests a second
   }
-  more = page.more && page.hits.length > 0;
-  if (more) await sleep(300); // 4 requests a second
+  paths += seen.length;
 }
 
 const sites = {};
@@ -85,7 +88,7 @@ for (const [repo, days] of Object.entries(old?.sites || {}))
 for (const [repo, days] of Object.entries(fresh)) sites[repo] = { ...sites[repo], ...days };
 const firstDay = Object.values(sites).flatMap((d) => Object.keys(d)).sort()[0];
 const out = {
-  since: old?.since || firstDay || null, // counting began with the first visit, not with the first query
+  since: firstDay && !(old?.since < firstDay) ? firstDay : old?.since ?? null, // counting began with the first visit, not with the first query
   updated: today,
   sites: Object.fromEntries(
     Object.entries(sites)
@@ -96,4 +99,4 @@ const out = {
 };
 await writeFile(file + ".tmp", JSON.stringify(out, null, 1) + "\n");
 await rename(file + ".tmp", file);
-console.log(`pages: ${seen.length} paths, ${Object.keys(out.sites).length} sites, from ${from}`);
+console.log(`pages: ${paths} paths, ${Object.keys(out.sites).length} sites, from ${from}`);

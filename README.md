@@ -75,7 +75,7 @@ Then set `GOATCOUNTER_CODE` and `GOATCOUNTER_TOKEN`. Counting starts when the ta
 
 - Only a daily total per collected repo is stored, in `_pages.json` on the `data` branch. Single paths are not, because anyone can send any path to GoatCounter's public endpoint.
 - Visits to a path that matches no collected repo count for `<owner>.github.io`.
-- A visit is one visitor on one page, so someone who reads three pages counts three times. Days follow the time zone of the GoatCounter account, not UTC.
+- A visit is one visitor on one page, so someone who reads three pages counts three times. Days are UTC, like GitHub's.
 
 ## Badges
 
