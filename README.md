@@ -30,6 +30,7 @@ No dependencies. The collector and the build are plain Node scripts, and the sit
    | `EXCLUDE` | variable | optional. Comma-separated `owner/repo` entries to skip. |
    | `INCLUDE_PRIVATE` | variable | `true` to collect and publish private repos. Default is off. It is refused when this repo is public. |
    | `INCLUDE_FORKS` | variable | `true` to include forks. |
+   | `GOATCOUNTER_CODE` | variable | optional. Your [GoatCounter](https://www.goatcounter.com) site code, to count page views of the dashboard itself. Off when empty. |
 
 4. In **Settings → Pages**, set **Source** to **GitHub Actions**.
 5. In **Actions → Collect traffic**, click **Run workflow**. After that it runs every day at 07:10 and 13:10 UTC, because GitHub publishes a day's traffic some hours after that day ends. GitHub can delay scheduled runs, and in a public repo it disables them after 60 days without activity. Each scheduled run calls the workflow's enable endpoint to keep the schedule alive; GitHub does not document that this resets the clock, so if the workflow ever shows as disabled, re-enable it in the Actions tab.

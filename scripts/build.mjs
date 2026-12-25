@@ -5,6 +5,7 @@
 //   OUT_DIR   default: dist
 //   INCLUDE_PRIVATE  "true" to publish private repos too (default: false, even if
 //                    their data was collected earlier)
+//   GOATCOUNTER_CODE  optional GoatCounter site code: count the dashboard's own page views
 
 import { cp, mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -12,6 +13,7 @@ import path from "node:path";
 const DATA_DIR = process.env.DATA_DIR || "data";
 const OUT_DIR = process.env.OUT_DIR || "dist";
 const INCLUDE_PRIVATE = process.env.INCLUDE_PRIVATE === "true";
+const GOATCOUNTER_CODE = process.env.GOATCOUNTER_CODE || "";
 
 // data/<owner>/<repo>.json only. Repo names may start with "." or "_" (.github);
 // owner logins never do, so skipping dot-dirs only drops .git.
@@ -133,6 +135,17 @@ if (status?.viewer?.avatar_url) {
   } catch (e) {
     console.warn(`avatar: ${e.message}`);
   }
+}
+
+// Off unless set, so a copy of this template never reports to someone else's account.
+// The host goes into the path so several sites can share one GoatCounter account.
+if (GOATCOUNTER_CODE) {
+  if (!/^[a-z0-9-]+$/i.test(GOATCOUNTER_CODE)) throw new Error("GOATCOUNTER_CODE must be the site code only, e.g. my-code");
+  const indexPath = path.join(OUT_DIR, "index.html");
+  const tag = `<script>window.goatcounter = { path: (p) => location.host + p };</script>
+<script async data-goatcounter="https://${GOATCOUNTER_CODE}.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+</head>`;
+  await writeFile(indexPath, (await readFile(indexPath, "utf8")).replace("</head>", () => tag));
 }
 
 // https://shields.io/badges/endpoint-badge - public repos only.

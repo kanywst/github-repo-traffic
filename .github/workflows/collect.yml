@@ -124,6 +124,7 @@ jobs:
           node-version: 24
       - run: node scripts/build.mjs
         env:
+          GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
           INCLUDE_PRIVATE: ${{ vars.INCLUDE_PRIVATE }}
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
