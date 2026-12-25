@@ -186,6 +186,8 @@ table.repos tr:hover td { background: var(--wash); }
   padding: 6px 8px; border-radius: 5px; isolation: isolate;
 }
 .bars button.bar { cursor: pointer; }
+#pages-sites .bar { grid-template-columns: minmax(0, 1fr) auto; }
+#pages[hidden] { display: none; }
 .bars button.bar:hover, .bars button.bar:focus-visible { outline: 1px solid var(--border); }
 .bars .bar .fill { position: absolute; inset: 0 auto 0 0; background: var(--bar); border-radius: 5px; z-index: -1; }
 .bars .bar .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

@@ -52,6 +52,13 @@ jobs:
           EXCLUDE: ${{ vars.EXCLUDE }}
           INCLUDE_PRIVATE: ${{ vars.INCLUDE_PRIVATE }}
           INCLUDE_FORKS: ${{ vars.INCLUDE_FORKS }}
+      # Optional. A GoatCounter outage must not lose the GitHub numbers collected above.
+      - name: Collect Pages visits
+        continue-on-error: true
+        run: node scripts/collect-pages.mjs
+        env:
+          GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
       - name: Commit data
         working-directory: data
         env:

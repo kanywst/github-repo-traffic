@@ -821,6 +821,7 @@ function renderAll() {
     series: [{ name: starName, color: c(PALETTE[0]), values: st.values }],
   });
 
+  renderPages(repos, dates, B, weekly);
   renderMultiples(per, B, vb.labels, weekly, dashedFor);
   renderInsights(per, spk, repos, dates);
   renderTable(per, B);
@@ -834,6 +835,46 @@ function renderAll() {
     ),
   );
   $("#clear").hidden = !(state.owner || state.repo || state.offset);
+}
+
+// Visits of the repos' github.io sites, counted by GoatCounter. GitHub's own numbers above
+// are views of the repo on github.com and never include these.
+function renderPages(repos, dates, B, weekly) {
+  const P = DATA.pages;
+  const box = $("#pages");
+  // hidden without GoatCounter data, and for a selection that has no site with visits
+  const mine = P?.since ? repos.filter((r) => P.sites[r.full_name]) : [];
+  box.hidden = !mine.length;
+  if (box.hidden) return;
+  const on = (d) => d >= P.since && d <= P.updated;
+  const rows = mine
+    .map((r) => {
+      const values = dates.map((d) => (on(d) ? P.sites[r.full_name][d] ?? 0 : null));
+      return { r, values, total: sum(values) };
+    })
+    .sort((a, b) => b.total - a.total || a.r.full_name.localeCompare(b.r.full_name));
+  const pb = B(sumSeries(rows.map((x) => x.values), dates.length));
+  lineChart($("#chart-pages .plot"), {
+    labels: pb.labels, weekly, csv: "pages-visits", name: "GitHub Pages visits",
+    uncovered: pb.groups.map((g) => g.every((i) => !on(dates[i]))),
+    // the day of the last collection is still being counted
+    dashed: pb.groups.map((g) => g.some((i) => on(dates[i])) && ((weekly && g.length < 7) || g.some((i) => !on(dates[i]) || dates[i] === P.updated))),
+    series: [{ name: "Visits", color: cssVar(PALETTE[0]), values: pb.values }],
+  });
+  $("#pages-hint").textContent = `counted since ${fmtMDY.format(toDate(P.since))}`;
+  const host = $("#pages-sites");
+  host.replaceChildren();
+  const max = Math.max(rows[0].total, 1);
+  for (const { r, total } of rows) {
+    const root = r.name.toLowerCase() === `${r.owner.toLowerCase()}.github.io`;
+    const site = `${r.owner.toLowerCase()}.github.io/${root ? "" : r.name}`;
+    const row = el("button", { class: "bar", type: "button", title: `Show only ${r.full_name}`, "data-fk": `pages:${r.full_name}` });
+    const fill = el("span", { class: "fill" });
+    fill.style.width = `${(total / max) * 100}%`;
+    row.append(fill, el("span", { class: "name" }, site), el("span", { class: "num" }, fmt.format(total)));
+    row.addEventListener("click", () => setFilter(r.owner, r.full_name));
+    host.append(row);
+  }
 }
 
 // Stable color per repo: rank by all-time views across the whole dataset.

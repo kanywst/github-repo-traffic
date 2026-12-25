@@ -73,4 +73,11 @@ for (const [owner, name, base, growth] of repos) {
   await mkdir(path.dirname(file), { recursive: true });
   await writeFile(file, JSON.stringify(rec, null, 1) + "\n");
 }
+// GoatCounter visits, as collect-pages.mjs writes them: started 45 days ago, two sites
+const sites = {};
+for (const [name, base] of [["demo-user/blog", 30], ["demo-org/docs", 12]]) {
+  sites[name] = {};
+  for (let n = 45; n >= 0; n--) sites[name][iso(n)] = Math.round(base * (0.5 + rand()));
+}
+await writeFile(path.join(OUT, "_pages.json"), JSON.stringify({ since: iso(45), updated: iso(0), sites }, null, 1) + "\n");
 console.log(`wrote ${repos.length} sample repos to ${OUT}/`);

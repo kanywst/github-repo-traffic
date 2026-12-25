@@ -100,6 +100,16 @@ for await (const file of walk(DATA_DIR)) {
 }
 repos.sort((a, b) => a.full_name.localeCompare(b.full_name));
 
+// Optional GoatCounter visits of the repos' Pages sites, for published repos only.
+let pages = null;
+try {
+  const p = JSON.parse(await readFile(path.join(DATA_DIR, "_pages.json"), "utf8"));
+  const published = new Set(repos.map((r) => r.full_name));
+  pages = { since: p.since, updated: p.updated, sites: Object.fromEntries(Object.entries(p.sites).filter(([n]) => published.has(n))) };
+} catch (e) {
+  if (e.code !== "ENOENT") console.warn(`skip _pages.json: ${e.message}`);
+}
+
 // Only fields that describe what is published; never the active list or the
 // errors of repos outside the last collection's scope.
 const status = raw
@@ -114,7 +124,7 @@ const status = raw
 await rm(OUT_DIR, { recursive: true, force: true });
 await mkdir(OUT_DIR, { recursive: true });
 await cp("site", OUT_DIR, { recursive: true });
-await writeFile(path.join(OUT_DIR, "data.json"), JSON.stringify({ generated: new Date().toISOString(), status, repos }));
+await writeFile(path.join(OUT_DIR, "data.json"), JSON.stringify({ generated: new Date().toISOString(), status, repos, pages }));
 
 // Bundle the owner's avatar so visitors' browsers never call a third party.
 if (status?.viewer?.avatar_url) {
@@ -131,7 +141,7 @@ if (status?.viewer?.avatar_url) {
       .replace('<link rel="icon" href="icon.svg" type="image/svg+xml">', '<link rel="icon" href="avatar.png" type="image/png">\n<link rel="apple-touch-icon" href="avatar.png">')
       .replace('<img src="icon.svg" alt="" width="48" height="48" id="avatar">', '<img src="avatar.png" alt="" width="48" height="48" id="avatar" class="avatar">');
     await writeFile(indexPath, html);
-    await writeFile(path.join(OUT_DIR, "data.json"), JSON.stringify({ generated: new Date().toISOString(), status, repos }));
+    await writeFile(path.join(OUT_DIR, "data.json"), JSON.stringify({ generated: new Date().toISOString(), status, repos, pages }));
   } catch (e) {
     console.warn(`avatar: ${e.message}`);
   }

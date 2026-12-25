@@ -31,6 +31,7 @@ No dependencies. The collector and the build are plain Node scripts, and the sit
    | `INCLUDE_PRIVATE` | variable | `true` to collect and publish private repos. Default is off. It is refused when this repo is public. |
    | `INCLUDE_FORKS` | variable | `true` to include forks. |
    | `GOATCOUNTER_CODE` | variable | optional. Your [GoatCounter](https://www.goatcounter.com) site code, to count page views of the dashboard itself. Off when empty. |
+   | `GOATCOUNTER_TOKEN` | secret | optional. A GoatCounter API token with *Read statistics*, to show visits to your GitHub Pages sites. See [Pages visits](#pages-visits). |
 
 4. In **Settings → Pages**, set **Source** to **GitHub Actions**.
 5. In **Actions → Collect traffic**, click **Run workflow**. After that it runs every day at 07:10 and 13:10 UTC, because GitHub publishes a day's traffic some hours after that day ends. GitHub can delay scheduled runs, and in a public repo it disables them after 60 days without activity. Each scheduled run calls the workflow's enable endpoint to keep the schedule alive; GitHub does not document that this resets the clock, so if the workflow ever shows as disabled, re-enable it in the Actions tab.
@@ -55,10 +56,26 @@ Files on the `data` branch:
 
 ```text
 <owner>/<repo>.json   views, clones, coverage, stars, referrer/path snapshots, 14-day rollups, releases
+_pages.json           optional: daily GitHub Pages visits per repo, from GoatCounter
 _status.json          last run: token owner (for the header avatar), selected repos, per-repo errors
 ```
 
 A per-repo error with status 403 usually means the token lacks access: missing scope, SSO not authorized, or a fine-grained token awaiting approval. Rate limits are retried and reported as 429.
+
+## Pages visits
+
+GitHub has no traffic numbers for `*.github.io` sites: everything above is about the repo page on github.com. If the sites report to [GoatCounter](https://www.goatcounter.com), the dashboard can show their visits too. Put this in the `<head>` of every site, with your own site code. The host goes into the path, so one account can hold every site:
+
+```html
+<script>window.goatcounter = { path: (p) => location.host + p };</script>
+<script data-goatcounter="https://MYCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+```
+
+Then set `GOATCOUNTER_CODE` and `GOATCOUNTER_TOKEN`. Counting starts when the tag goes live; nothing earlier can be recovered.
+
+- Only a daily total per collected repo is stored, in `_pages.json` on the `data` branch. Single paths are not, because anyone can send any path to GoatCounter's public endpoint.
+- Visits to a path that matches no collected repo count for `<owner>.github.io`.
+- A visit is one visitor on one page, so someone who reads three pages counts three times. Days follow the time zone of the GoatCounter account, not UTC.
 
 ## Badges
 
