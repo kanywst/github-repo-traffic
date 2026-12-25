@@ -1,0 +1,164 @@
+{
+ "views": {
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "stars": {
+  "2026-12-25": 0
+ },
+ "referrers": {
+  "2026-12-25": []
+ },
+ "paths": {
+  "2026-12-25": []
+ },
+ "rollup": {
+  "2026-12-25": {
+   "views": {
+    "count": 0,
+    "uniques": 0
+   },
+   "clones": {
+    "count": 0,
+    "uniques": 0
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-25"
+ ],
+ "covered": [
+  [
+   "2026-12-12",
+   "2026-12-25"
+  ]
+ ],
+ "since": "2026-12-12",
+ "updated": "2026-12-25",
+ "collected": "2026-12-25",
+ "releases": [],
+ "repo": {
+  "id": 1511651319,
+  "full_name": "kanywst/bainbridge",
+  "owner": "kanywst",
+  "name": "bainbridge",
+  "private": false,
+  "fork": false,
+  "description": "An operations method for teams that let AI agents do part of the work. An agent acts alone only on work a person has recently done by hand.",
+  "html_url": "https://github.com/kanywst/bainbridge",
+  "language": "Python"
+ },
+ "forks": 0
+}

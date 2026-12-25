@@ -1055,6 +1055,12 @@
    "date": "2026-12-09",
    "prerelease": false,
    "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.10.0"
+  },
+  {
+   "tag": "v0.11.0",
+   "date": "2026-12-25",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/wtfi3/releases/tag/v0.11.0"
   }
  ],
  "repo": {

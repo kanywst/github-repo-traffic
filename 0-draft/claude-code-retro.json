@@ -1175,6 +1175,12 @@
    "date": "2026-12-09",
    "prerelease": false,
    "url": "https://github.com/0-draft/claude-code-retro/releases/tag/v0.6.1"
+  },
+  {
+   "tag": "v0.6.2",
+   "date": "2026-12-25",
+   "prerelease": false,
+   "url": "https://github.com/0-draft/claude-code-retro/releases/tag/v0.6.2"
   }
  ],
  "repo": {
