@@ -68,7 +68,7 @@ GitHub has no traffic numbers for `*.github.io` sites: everything above is about
 
 ```html
 <script>window.goatcounter = { path: (p) => location.host + p };</script>
-<script data-goatcounter="https://MYCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://MYCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.v5.js" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ" crossorigin="anonymous"></script>
 ```
 
 Then set `GOATCOUNTER_CODE` and `GOATCOUNTER_TOKEN`. Counting starts when the tag goes live; nothing earlier can be recovered.

@@ -153,7 +153,7 @@ if (GOATCOUNTER_CODE) {
   if (!/^[a-z0-9-]+$/i.test(GOATCOUNTER_CODE)) throw new Error("GOATCOUNTER_CODE must be the site code only, e.g. my-code");
   const indexPath = path.join(OUT_DIR, "index.html");
   const tag = `<script>window.goatcounter = { path: (p) => location.host + p };</script>
-<script async data-goatcounter="https://${GOATCOUNTER_CODE}.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script>
+<script async data-goatcounter="https://${GOATCOUNTER_CODE}.goatcounter.com/count" src="https://gc.zgo.at/count.v5.js" integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ" crossorigin="anonymous"></script>
 </head>`;
   await writeFile(indexPath, (await readFile(indexPath, "utf8")).replace("</head>", () => tag));
 }
