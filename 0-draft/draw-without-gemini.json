@@ -59,6 +59,10 @@
   "2026-12-24": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -121,17 +125,29 @@
   "2026-12-24": {
    "count": 15,
    "uniques": 14
+  },
+  "2026-12-25": {
+   "count": 2,
+   "uniques": 1
   }
  },
  "stars": {
   "2026-12-23": 0,
   "2026-12-24": 0,
-  "2026-12-25": 0
+  "2026-12-25": 0,
+  "2026-12-26": 0
  },
  "referrers": {
   "2026-12-23": [],
   "2026-12-24": [],
   "2026-12-25": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-26": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -143,6 +159,20 @@
   "2026-12-23": [],
   "2026-12-24": [],
   "2026-12-25": [
+   {
+    "path": "/0-draft/draw-without-gemini",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/draw-without-gemini/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-26": [
    {
     "path": "/0-draft/draw-without-gemini",
     "title": "Overview",
@@ -187,22 +217,33 @@
     "count": 55,
     "uniques": 36
    }
+  },
+  "2026-12-26": {
+   "views": {
+    "count": 3,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 57,
+    "uniques": 36
+   }
   }
  },
  "fetches": [
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "covered": [
   [
    "2026-12-10",
-   "2026-12-24"
+   "2026-12-25"
   ]
  ],
  "since": "2026-12-10",
- "updated": "2026-12-24",
- "collected": "2026-12-25",
+ "updated": "2026-12-25",
+ "collected": "2026-12-26",
  "releases": [],
  "repo": {
   "id": 1508964153,

@@ -99,6 +99,10 @@
   "2026-12-24": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -201,6 +205,10 @@
   "2026-12-24": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "stars": {
@@ -215,7 +223,8 @@
   "2026-12-22": 0,
   "2026-12-23": 0,
   "2026-12-24": 0,
-  "2026-12-25": 0
+  "2026-12-25": 0,
+  "2026-12-26": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -296,6 +305,13 @@
    }
   ],
   "2026-12-25": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-26": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -459,6 +475,20 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-26": [
+   {
+    "path": "/kanywst/disclosure-commitments",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/disclosure-commitments/commit/476f64828b6a4c6f4acce2a6c0342dc811b74faf",
+    "title": "/commit/476f64828b6a4c6f4acce2a6c0342dc811b74faf",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -581,6 +611,16 @@
     "count": 30,
     "uniques": 20
    }
+  },
+  "2026-12-26": {
+   "views": {
+    "count": 3,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 30,
+    "uniques": 20
+   }
   }
  },
  "fetches": [
@@ -595,10 +635,11 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "releases": [],
  "repo": {
   "id": 1437025001,
@@ -615,8 +656,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-24"
+   "2026-12-25"
   ]
  ],
- "collected": "2026-12-25"
+ "collected": "2026-12-26"
 }

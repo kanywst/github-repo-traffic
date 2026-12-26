@@ -1,9 +1,33 @@
 {
  "since": "2026-12-25",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "sites": {
+  "0-draft/0-draft.github.io": {
+   "2026-12-26": 5
+  },
+  "0-draft/ai-methods.sh": {
+   "2026-12-26": 2
+  },
+  "0-draft/aws-notes": {
+   "2026-12-26": 4
+  },
+  "kanywst/business-laws": {
+   "2026-12-26": 3
+  },
+  "kanywst/codename": {
+   "2026-12-26": 15
+  },
+  "kanywst/hammurabi": {
+   "2026-12-26": 4
+  },
+  "kanywst/i-watched-movies": {
+   "2026-12-26": 1
+  },
   "kanywst/kanywst.github.io": {
    "2026-12-25": 1
+  },
+  "kanywst/mafia-jp": {
+   "2026-12-25": 4
   }
  }
 }

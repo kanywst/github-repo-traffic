@@ -99,6 +99,10 @@
   "2026-12-24": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -201,6 +205,10 @@
   "2026-12-24": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-25": {
+   "count": 95,
+   "uniques": 34
   }
  },
  "stars": {
@@ -215,7 +223,8 @@
   "2026-12-22": 0,
   "2026-12-23": 0,
   "2026-12-24": 0,
-  "2026-12-25": 0
+  "2026-12-25": 0,
+  "2026-12-26": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -271,7 +280,8 @@
   "2026-12-22": [],
   "2026-12-23": [],
   "2026-12-24": [],
-  "2026-12-25": []
+  "2026-12-25": [],
+  "2026-12-26": []
  },
  "paths": {
   "2026-12-14": [
@@ -447,6 +457,26 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-26": [
+   {
+    "path": "/dyokto/trueque",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/trueque/issues/3",
+    "title": "/issues/3",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/trueque/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -569,6 +599,16 @@
     "count": 147,
     "uniques": 52
    }
+  },
+  "2026-12-26": {
+   "views": {
+    "count": 3,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 242,
+    "uniques": 82
+   }
   }
  },
  "fetches": [
@@ -583,10 +623,11 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -602,7 +643,7 @@
   "name": "trueque",
   "private": false,
   "fork": false,
-  "description": "OAuth 2.0 Token Exchange (RFC 8693) server in one Go binary: verify a token from an issuer you trust, decide, issue a narrowed token with the delegation chain in act. Pre-alpha.",
+  "description": "OAuth 2.0 Token Exchange (RFC 8693) server in one Go binary: verify a token from an issuer you trust, decide, issue a narrowed token with the delegation chain in act.",
   "html_url": "https://github.com/dyokto/trueque",
   "language": "Go"
  },
@@ -610,8 +651,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-24"
+   "2026-12-25"
   ]
  ],
- "collected": "2026-12-25"
+ "collected": "2026-12-26"
 }

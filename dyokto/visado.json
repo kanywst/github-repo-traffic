@@ -99,6 +99,10 @@
   "2026-12-24": {
    "count": 3,
    "uniques": 2
+  },
+  "2026-12-25": {
+   "count": 8,
+   "uniques": 7
   }
  },
  "clones": {
@@ -201,6 +205,10 @@
   "2026-12-24": {
    "count": 124,
    "uniques": 44
+  },
+  "2026-12-25": {
+   "count": 79,
+   "uniques": 13
   }
  },
  "stars": {
@@ -215,7 +223,8 @@
   "2026-12-22": 1,
   "2026-12-23": 1,
   "2026-12-24": 1,
-  "2026-12-25": 1
+  "2026-12-25": 1,
+  "2026-12-26": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -306,6 +315,18 @@
    }
   ],
   "2026-12-25": [
+   {
+    "referrer": "github.com",
+    "count": 8,
+    "uniques": 2
+   },
+   {
+    "referrer": "dyokto.github.io",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-26": [
    {
     "referrer": "github.com",
     "count": 8,
@@ -1062,6 +1083,68 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-26": [
+   {
+    "path": "/dyokto/visado/pulls",
+    "title": "/pulls",
+    "count": 14,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado",
+    "title": "Overview",
+    "count": 8,
+    "uniques": 5
+   },
+   {
+    "path": "/dyokto/visado/pull/93",
+    "title": "/pull/93",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/pull/98",
+    "title": "/pull/98",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/releases",
+    "title": "/releases",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/visado/tree/0503cf311b1acc9dfc5d5c87fc5b7052e7ff7596/crates/authzen",
+    "title": "/tree/0503cf311b1acc9dfc5d5c87fc5b7052e7ff7596/crates/authzen",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/visado/tree/0503cf311b1acc9dfc5d5c87fc5b7052e7ff7596/crates/credentials",
+    "title": "/tree/0503cf311b1acc9dfc5d5c87fc5b7052e7ff7596/crates/credentials",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/visado/tree/7783b41ea262cae7d8416ef4c73cbe71eeb05770/crates/chain-asor",
+    "title": "/tree/7783b41ea262cae7d8416ef4c73cbe71eeb05770/crates/chain-asor",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/visado/tree/7783b41ea262cae7d8416ef4c73cbe71eeb05770/crates/extauthz",
+    "title": "/tree/7783b41ea262cae7d8416ef4c73cbe71eeb05770/crates/extauthz",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/visado/tree/ef5e17c7fc9c87b3d6f4377c1b5cebf1bb57350d/crates/chain-aat",
+    "title": "/tree/ef5e17c7fc9c87b3d6f4377c1b5cebf1bb57350d/crates/chain-aat",
+    "count": 2,
+    "uniques": 2
+   }
   ]
  },
  "rollup": {
@@ -1184,6 +1267,16 @@
     "count": 1510,
     "uniques": 233
    }
+  },
+  "2026-12-26": {
+   "views": {
+    "count": 91,
+    "uniques": 36
+   },
+   "clones": {
+    "count": 1457,
+    "uniques": 210
+   }
   }
  },
  "fetches": [
@@ -1198,10 +1291,11 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -1273,8 +1367,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-24"
+   "2026-12-25"
   ]
  ],
- "collected": "2026-12-25"
+ "collected": "2026-12-26"
 }

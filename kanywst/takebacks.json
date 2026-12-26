@@ -1,0 +1,183 @@
+{
+ "views": {
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 8,
+   "uniques": 1
+  }
+ },
+ "clones": {
+  "2026-12-12": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-13": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 18,
+   "uniques": 12
+  }
+ },
+ "stars": {
+  "2026-12-26": 0
+ },
+ "referrers": {
+  "2026-12-26": [
+   {
+    "referrer": "github.com",
+    "count": 7,
+    "uniques": 1
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-26": [
+   {
+    "path": "/kanywst/takebacks",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-26": {
+   "views": {
+    "count": 8,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 18,
+    "uniques": 12
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-26"
+ ],
+ "covered": [
+  [
+   "2026-12-12",
+   "2026-12-25"
+  ]
+ ],
+ "since": "2026-12-12",
+ "updated": "2026-12-25",
+ "collected": "2026-12-26",
+ "releases": [],
+ "repo": {
+  "id": 1511764260,
+  "full_name": "kanywst/takebacks",
+  "owner": "kanywst",
+  "name": "takebacks",
+  "private": false,
+  "fork": false,
+  "description": "You ran it. Can you take it back? Tells you whether a command can be undone, until when, and how, with the vendor's own words.",
+  "html_url": "https://github.com/kanywst/takebacks",
+  "language": "TypeScript"
+ },
+ "forks": 0
+}

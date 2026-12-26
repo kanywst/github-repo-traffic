@@ -99,6 +99,10 @@
   "2026-12-24": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -201,6 +205,10 @@
   "2026-12-24": {
    "count": 8,
    "uniques": 6
+  },
+  "2026-12-25": {
+   "count": 39,
+   "uniques": 8
   }
  },
  "stars": {
@@ -215,7 +223,8 @@
   "2026-12-22": 0,
   "2026-12-23": 0,
   "2026-12-24": 0,
-  "2026-12-25": 0
+  "2026-12-25": 0,
+  "2026-12-26": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -265,7 +274,8 @@
   "2026-12-22": [],
   "2026-12-23": [],
   "2026-12-24": [],
-  "2026-12-25": []
+  "2026-12-25": [],
+  "2026-12-26": []
  },
  "paths": {
   "2026-12-14": [
@@ -1011,6 +1021,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-26": [
+   {
+    "path": "/0-draft/aws-connectivity/pulls",
+    "title": "/pulls",
+    "count": 8,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 3
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/46",
+    "title": "/pull/46",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/47",
+    "title": "/pull/47",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/blob/main/docs/05-hubs.md",
+    "title": "/blob/main/docs/05-hubs.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-connectivity/issues/38",
+    "title": "/issues/38",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/50",
+    "title": "/pull/50",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/52",
+    "title": "/pull/52",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-connectivity/pull/40",
+    "title": "/pull/40",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1133,6 +1205,16 @@
     "count": 539,
     "uniques": 101
    }
+  },
+  "2026-12-26": {
+   "views": {
+    "count": 34,
+    "uniques": 8
+   },
+   "clones": {
+    "count": 577,
+    "uniques": 105
+   }
   }
  },
  "fetches": [
@@ -1147,10 +1229,11 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "releases": [],
  "repo": {
   "id": 1412304228,
@@ -1167,8 +1250,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-24"
+   "2026-12-25"
   ]
  ],
- "collected": "2026-12-25"
+ "collected": "2026-12-26"
 }

@@ -95,6 +95,10 @@
   "2026-12-24": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -193,6 +197,10 @@
   "2026-12-24": {
    "count": 24,
    "uniques": 13
+  },
+  "2026-12-25": {
+   "count": 1129,
+   "uniques": 28
   }
  },
  "stars": {
@@ -207,7 +215,8 @@
   "2026-12-22": 1,
   "2026-12-23": 1,
   "2026-12-24": 1,
-  "2026-12-25": 1
+  "2026-12-25": 1,
+  "2026-12-26": 1
  },
  "referrers": {
   "2026-12-14": [],
@@ -276,6 +285,13 @@
    }
   ],
   "2026-12-25": [
+   {
+    "referrer": "github.com",
+    "count": 13,
+    "uniques": 5
+   }
+  ],
+  "2026-12-26": [
    {
     "referrer": "github.com",
     "count": 13,
@@ -533,6 +549,38 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-26": [
+   {
+    "path": "/kanywst/github-repo-traffic",
+    "title": "Overview",
+    "count": 19,
+    "uniques": 6
+   },
+   {
+    "path": "/kanywst/github-repo-traffic/branches",
+    "title": "/branches",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/github-repo-traffic/commits/main",
+    "title": "/commits/main",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/github-repo-traffic/stargazers",
+    "title": "/stargazers",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/github-repo-traffic/actions",
+    "title": "/actions",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -655,6 +703,16 @@
     "count": 356,
     "uniques": 143
    }
+  },
+  "2026-12-26": {
+   "views": {
+    "count": 27,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 1485,
+    "uniques": 162
+   }
   }
  },
  "fetches": [
@@ -669,10 +727,11 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "releases": [],
  "repo": {
   "id": 1496480373,
@@ -689,8 +748,8 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-24"
+   "2026-12-25"
   ]
  ],
- "collected": "2026-12-25"
+ "collected": "2026-12-26"
 }

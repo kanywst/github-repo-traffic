@@ -53,8 +53,8 @@
    "uniques": 0
   },
   "2026-12-25": {
-   "count": 0,
-   "uniques": 0
+   "count": 11,
+   "uniques": 2
   }
  },
  "clones": {
@@ -111,18 +111,52 @@
    "uniques": 0
   },
   "2026-12-25": {
-   "count": 0,
-   "uniques": 0
+   "count": 65,
+   "uniques": 28
   }
  },
  "stars": {
-  "2026-12-25": 0
+  "2026-12-25": 0,
+  "2026-12-26": 0
  },
  "referrers": {
-  "2026-12-25": []
+  "2026-12-25": [],
+  "2026-12-26": [
+   {
+    "referrer": "github.com",
+    "count": 7,
+    "uniques": 1
+   }
+  ]
  },
  "paths": {
-  "2026-12-25": []
+  "2026-12-25": [],
+  "2026-12-26": [
+   {
+    "path": "/kanywst/bainbridge",
+    "title": "Overview",
+    "count": 8,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/bainbridge/blob/main/METHOD.md",
+    "title": "/blob/main/METHOD.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   }
+  ]
  },
  "rollup": {
   "2026-12-25": {
@@ -134,10 +168,21 @@
     "count": 0,
     "uniques": 0
    }
+  },
+  "2026-12-26": {
+   "views": {
+    "count": 11,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 65,
+    "uniques": 28
+   }
   }
  },
  "fetches": [
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "covered": [
   [
@@ -147,7 +192,7 @@
  ],
  "since": "2026-12-12",
  "updated": "2026-12-25",
- "collected": "2026-12-25",
+ "collected": "2026-12-26",
  "releases": [],
  "repo": {
   "id": 1511651319,

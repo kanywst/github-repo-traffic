@@ -99,6 +99,10 @@
   "2026-12-24": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -201,6 +205,10 @@
   "2026-12-24": {
    "count": 9,
    "uniques": 8
+  },
+  "2026-12-25": {
+   "count": 267,
+   "uniques": 21
   }
  },
  "stars": {
@@ -215,7 +223,8 @@
   "2026-12-22": 0,
   "2026-12-23": 0,
   "2026-12-24": 0,
-  "2026-12-25": 0
+  "2026-12-25": 0,
+  "2026-12-26": 0
  },
  "referrers": {
   "2026-12-14": [],
@@ -272,6 +281,13 @@
    }
   ],
   "2026-12-25": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 2
+   }
+  ],
+  "2026-12-26": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -999,6 +1015,56 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-26": [
+   {
+    "path": "/0-draft/claude-code-retro",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/blob/main/skills/ccretro/SKILL.md",
+    "title": "/blob/main/skills/ccretro/SKILL.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/20",
+    "title": "/pull/20",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/21",
+    "title": "/pull/21",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/22",
+    "title": "/pull/22",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/pull/23",
+    "title": "/pull/23",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/claude-code-retro/releases/tag/v0.6.1",
+    "title": "/releases/tag/v0.6.1",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1121,6 +1187,16 @@
     "count": 225,
     "uniques": 63
    }
+  },
+  "2026-12-26": {
+   "views": {
+    "count": 10,
+    "uniques": 4
+   },
+   "clones": {
+    "count": 480,
+    "uniques": 74
+   }
   }
  },
  "fetches": [
@@ -1135,10 +1211,11 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "releases": [
   {
    "tag": "v0.3.0",
@@ -1198,8 +1275,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-24"
+   "2026-12-25"
   ]
  ],
- "collected": "2026-12-25"
+ "collected": "2026-12-26"
 }
