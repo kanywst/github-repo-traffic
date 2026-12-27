@@ -79,6 +79,10 @@
   "2026-12-25": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-26": {
+   "count": 5,
+   "uniques": 1
   }
  },
  "clones": {
@@ -161,6 +165,10 @@
   "2026-12-25": {
    "count": 15,
    "uniques": 6
+  },
+  "2026-12-26": {
+   "count": 156,
+   "uniques": 27
   }
  },
  "stars": {
@@ -169,7 +177,8 @@
   "2026-12-23": 0,
   "2026-12-24": 0,
   "2026-12-25": 0,
-  "2026-12-26": 0
+  "2026-12-26": 0,
+  "2026-12-27": 0
  },
  "referrers": {
   "2026-12-21": [
@@ -211,6 +220,13 @@
    {
     "referrer": "github.com",
     "count": 36,
+    "uniques": 1
+   }
+  ],
+  "2026-12-27": [
+   {
+    "referrer": "github.com",
+    "count": 40,
     "uniques": 1
    }
   ]
@@ -551,6 +567,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-27": [
+   {
+    "path": "/0-draft/aws-notes",
+    "title": "Overview",
+    "count": 57,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/tree/main/docs",
+    "title": "/tree/main/docs",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/commits/main",
+    "title": "/commits/main",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/tree/main",
+    "title": "/tree/main",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/aws-vpc-networking.md",
+    "title": "/blob/main/docs/aws-vpc-networking.md",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/aws-cost-model.md",
+    "title": "/blob/main/docs/aws-cost-model.md",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/pull/1",
+    "title": "/pull/1",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/pull/1/changes",
+    "title": "/pull/1/changes",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/assets/architecture-overview.svg",
+    "title": "/blob/main/docs/assets/architecture-overview.svg",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -613,6 +691,16 @@
     "count": 263,
     "uniques": 123
    }
+  },
+  "2026-12-27": {
+   "views": {
+    "count": 85,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 419,
+    "uniques": 144
+   }
   }
  },
  "fetches": [
@@ -621,17 +709,18 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "covered": [
   [
    "2026-12-06",
-   "2026-12-25"
+   "2026-12-26"
   ]
  ],
  "since": "2026-12-06",
- "updated": "2026-12-25",
- "collected": "2026-12-26",
+ "updated": "2026-12-26",
+ "collected": "2026-12-27",
  "releases": [],
  "repo": {
   "id": 1502962496,
@@ -640,9 +729,9 @@
   "name": "aws-notes",
   "private": false,
   "fork": false,
-  "description": "Private field notes for AWS networking, compute, and cost decisions",
+  "description": "AWS notes and four interactive guides: credentials, connectivity, S3 and the bill. Organized around decisions and who is responsible for what. English and Japanese.",
   "html_url": "https://github.com/0-draft/aws-notes",
-  "language": "JavaScript"
+  "language": "TypeScript"
  },
  "forks": 0
 }

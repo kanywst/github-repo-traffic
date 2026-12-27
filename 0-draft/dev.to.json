@@ -103,6 +103,10 @@
   "2026-12-25": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-26": {
+   "count": 4,
+   "uniques": 2
   }
  },
  "clones": {
@@ -209,6 +213,10 @@
   "2026-12-25": {
    "count": 11,
    "uniques": 5
+  },
+  "2026-12-26": {
+   "count": 49,
+   "uniques": 20
   }
  },
  "stars": {
@@ -224,7 +232,8 @@
   "2026-12-23": 1,
   "2026-12-24": 1,
   "2026-12-25": 1,
-  "2026-12-26": 1
+  "2026-12-26": 1,
+  "2026-12-27": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -269,7 +278,14 @@
   "2026-12-23": [],
   "2026-12-24": [],
   "2026-12-25": [],
-  "2026-12-26": []
+  "2026-12-26": [],
+  "2026-12-27": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ]
  },
  "paths": {
   "2026-12-14": [
@@ -1059,6 +1075,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-27": [
+   {
+    "path": "/0-draft/dev.to",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/dev.to/blob/main/articles/google-zanzibar-deep-dive.md",
+    "title": "/blob/main/articles/google-zanzibar-deep-dive.md",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/45",
+    "title": "/pull/45",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/47",
+    "title": "/pull/47",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/blob/HEAD/articles/it-companies-real-ai-usage-2026.md",
+    "title": "/blob/HEAD/articles/it-companies-real-ai-usage-2026.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/blob/HEAD/articles/rbac-abac-rebac-access-control-deep-dive.md",
+    "title": "/blob/HEAD/articles/rbac-abac-rebac-access-control-deep-dive.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/blob/main/articles/rfc7636-pkce-deep-dive.md",
+    "title": "/blob/main/articles/rfc7636-pkce-deep-dive.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/blob/main/articles/rfc8693-token-exchange-deep-dive.md",
+    "title": "/blob/main/articles/rfc8693-token-exchange-deep-dive.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/33",
+    "title": "/pull/33",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/34",
+    "title": "/pull/34",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1191,6 +1269,16 @@
     "count": 270,
     "uniques": 95
    }
+  },
+  "2026-12-27": {
+   "views": {
+    "count": 24,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 309,
+    "uniques": 104
+   }
   }
  },
  "fetches": [
@@ -1206,10 +1294,11 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "releases": [],
  "repo": {
   "id": 1130319996,
@@ -1226,8 +1315,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-25"
+   "2026-12-26"
   ]
  ],
- "collected": "2026-12-26"
+ "collected": "2026-12-27"
 }

@@ -103,6 +103,10 @@
   "2026-12-25": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-26": {
+   "count": 3,
+   "uniques": 3
   }
  },
  "clones": {
@@ -209,6 +213,10 @@
   "2026-12-25": {
    "count": 57,
    "uniques": 20
+  },
+  "2026-12-26": {
+   "count": 6,
+   "uniques": 5
   }
  },
  "stars": {
@@ -224,7 +232,8 @@
   "2026-12-23": 0,
   "2026-12-24": 0,
   "2026-12-25": 0,
-  "2026-12-26": 0
+  "2026-12-26": 0,
+  "2026-12-27": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -315,6 +324,13 @@
    {
     "referrer": "github.com",
     "count": 4,
+    "uniques": 2
+   }
+  ],
+  "2026-12-27": [
+   {
+    "referrer": "github.com",
+    "count": 5,
     "uniques": 2
    }
   ]
@@ -1125,6 +1141,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-27": [
+   {
+    "path": "/dyokto/spiffe-compliance-checker",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/68",
+    "title": "/pull/68",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/76",
+    "title": "/pull/76",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/74",
+    "title": "/pull/74",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/77",
+    "title": "/pull/77",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/issues/57",
+    "title": "/issues/57",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/issues/58",
+    "title": "/issues/58",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/53",
+    "title": "/pull/53",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/55",
+    "title": "/pull/55",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1257,6 +1335,16 @@
     "count": 307,
     "uniques": 122
    }
+  },
+  "2026-12-27": {
+   "views": {
+    "count": 23,
+    "uniques": 4
+   },
+   "clones": {
+    "count": 311,
+    "uniques": 122
+   }
   }
  },
  "fetches": [
@@ -1272,10 +1360,11 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "releases": [
   {
    "tag": "v0.0.1",
@@ -1365,8 +1454,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-25"
+   "2026-12-26"
   ]
  ],
- "collected": "2026-12-26"
+ "collected": "2026-12-27"
 }

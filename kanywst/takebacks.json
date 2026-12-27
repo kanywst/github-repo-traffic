@@ -55,6 +55,10 @@
   "2026-12-25": {
    "count": 8,
    "uniques": 1
+  },
+  "2026-12-26": {
+   "count": 8,
+   "uniques": 1
   }
  },
  "clones": {
@@ -113,16 +117,28 @@
   "2026-12-25": {
    "count": 18,
    "uniques": 12
+  },
+  "2026-12-26": {
+   "count": 76,
+   "uniques": 28
   }
  },
  "stars": {
-  "2026-12-26": 0
+  "2026-12-26": 0,
+  "2026-12-27": 0
  },
  "referrers": {
   "2026-12-26": [
    {
     "referrer": "github.com",
     "count": 7,
+    "uniques": 1
+   }
+  ],
+  "2026-12-27": [
+   {
+    "referrer": "github.com",
+    "count": 13,
     "uniques": 1
    }
   ]
@@ -141,6 +157,38 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-27": [
+   {
+    "path": "/kanywst/takebacks",
+    "title": "Overview",
+    "count": 12,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/pull/2",
+    "title": "/pull/2",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/pull/2/changes",
+    "title": "/pull/2/changes",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -153,20 +201,31 @@
     "count": 18,
     "uniques": 12
    }
+  },
+  "2026-12-27": {
+   "views": {
+    "count": 16,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 94,
+    "uniques": 39
+   }
   }
  },
  "fetches": [
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "covered": [
   [
    "2026-12-12",
-   "2026-12-25"
+   "2026-12-26"
   ]
  ],
  "since": "2026-12-12",
- "updated": "2026-12-25",
- "collected": "2026-12-26",
+ "updated": "2026-12-26",
+ "collected": "2026-12-27",
  "releases": [],
  "repo": {
   "id": 1511764260,

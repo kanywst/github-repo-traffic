@@ -83,6 +83,10 @@
   "2026-12-25": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-26": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -169,6 +173,10 @@
   "2026-12-25": {
    "count": 11,
    "uniques": 6
+  },
+  "2026-12-26": {
+   "count": 26,
+   "uniques": 16
   }
  },
  "stars": {
@@ -179,7 +187,8 @@
   "2026-12-23": 0,
   "2026-12-24": 0,
   "2026-12-25": 0,
-  "2026-12-26": 0
+  "2026-12-26": 0,
+  "2026-12-27": 0
  },
  "referrers": {
   "2026-12-19": [],
@@ -229,6 +238,13 @@
    {
     "referrer": "github.com",
     "count": 11,
+    "uniques": 1
+   }
+  ],
+  "2026-12-27": [
+   {
+    "referrer": "github.com",
+    "count": 12,
     "uniques": 1
    }
   ]
@@ -314,6 +330,26 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-27": [
+   {
+    "path": "/kanywst/mafia-jp",
+    "title": "Overview",
+    "count": 21,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/mafia-jp/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/paypals-of-japan",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -396,8 +432,24 @@
     "count": 252,
     "uniques": 103
    }
+  },
+  "2026-12-27": {
+   "views": {
+    "count": 24,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 278,
+    "uniques": 112
+   }
   }
  },
+ "covered": [
+  [
+   "2026-12-05",
+   "2026-12-26"
+  ]
+ ],
  "fetches": [
   "2026-12-19",
   "2026-12-20",
@@ -406,27 +458,22 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
- ],
- "covered": [
-  [
-   "2026-12-05",
-   "2026-12-25"
-  ]
+  "2026-12-26",
+  "2026-12-27"
  ],
  "since": "2026-12-05",
- "updated": "2026-12-25",
- "collected": "2026-12-26",
  "releases": [],
+ "updated": "2026-12-26",
+ "collected": "2026-12-27",
  "repo": {
   "id": 1502336604,
-  "full_name": "kanywst/mafia-jp",
+  "full_name": "kanywst/paypals-of-japan",
   "owner": "kanywst",
-  "name": "mafia-jp",
+  "name": "paypals-of-japan",
   "private": false,
   "fork": false,
   "description": "Japan's PayPal Mafia: which Japanese internet companies produced which founders. Ledger, lineage chart and timeline, every name sourced. EN/JA.",
-  "html_url": "https://github.com/kanywst/mafia-jp",
+  "html_url": "https://github.com/kanywst/paypals-of-japan",
   "language": "Astro"
  },
  "forks": 0
