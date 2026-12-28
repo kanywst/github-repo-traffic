@@ -107,6 +107,10 @@
   "2026-12-26": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-27": {
+   "count": 3,
+   "uniques": 1
   }
  },
  "clones": {
@@ -217,6 +221,10 @@
   "2026-12-26": {
    "count": 7,
    "uniques": 5
+  },
+  "2026-12-27": {
+   "count": 38,
+   "uniques": 10
   }
  },
  "stars": {
@@ -233,7 +241,8 @@
   "2026-12-24": 0,
   "2026-12-25": 0,
   "2026-12-26": 0,
-  "2026-12-27": 0
+  "2026-12-27": 0,
+  "2026-12-28": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -313,6 +322,13 @@
    {
     "referrer": "github.com",
     "count": 3,
+    "uniques": 1
+   }
+  ],
+  "2026-12-28": [
+   {
+    "referrer": "github.com",
+    "count": 4,
     "uniques": 1
    }
   ]
@@ -759,6 +775,44 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-28": [
+   {
+    "path": "/kanywst/cncf-atlas",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/299",
+    "title": "/pull/299",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/298",
+    "title": "/pull/298",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/300",
+    "title": "/pull/300",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/301",
+    "title": "/pull/301",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -901,6 +955,16 @@
     "count": 169,
     "uniques": 58
    }
+  },
+  "2026-12-28": {
+   "views": {
+    "count": 13,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 184,
+    "uniques": 57
+   }
   }
  },
  "fetches": [
@@ -917,10 +981,11 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "releases": [],
  "repo": {
   "id": 1276065063,
@@ -937,8 +1002,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-26"
+   "2026-12-27"
   ]
  ],
- "collected": "2026-12-27"
+ "collected": "2026-12-28"
 }

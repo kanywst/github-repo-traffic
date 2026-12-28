@@ -59,6 +59,10 @@
   "2026-12-26": {
    "count": 5,
    "uniques": 1
+  },
+  "2026-12-27": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -121,11 +125,16 @@
   "2026-12-26": {
    "count": 36,
    "uniques": 23
+  },
+  "2026-12-27": {
+   "count": 7,
+   "uniques": 3
   }
  },
  "stars": {
   "2026-12-26": 0,
-  "2026-12-27": 0
+  "2026-12-27": 0,
+  "2026-12-28": 0
  },
  "referrers": {
   "2026-12-26": [
@@ -136,6 +145,13 @@
    }
   ],
   "2026-12-27": [
+   {
+    "referrer": "github.com",
+    "count": 5,
+    "uniques": 1
+   }
+  ],
+  "2026-12-28": [
    {
     "referrer": "github.com",
     "count": 5,
@@ -153,6 +169,20 @@
    }
   ],
   "2026-12-27": [
+   {
+    "path": "/kanywst/onyou",
+    "title": "Overview",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/onyou/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-28": [
    {
     "path": "/kanywst/onyou",
     "title": "Overview",
@@ -187,21 +217,32 @@
     "count": 88,
     "uniques": 51
    }
+  },
+  "2026-12-28": {
+   "views": {
+    "count": 6,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 95,
+    "uniques": 53
+   }
   }
  },
  "fetches": [
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "covered": [
   [
    "2026-12-12",
-   "2026-12-26"
+   "2026-12-27"
   ]
  ],
  "since": "2026-12-12",
- "updated": "2026-12-26",
- "collected": "2026-12-27",
+ "updated": "2026-12-27",
+ "collected": "2026-12-28",
  "releases": [
   {
    "tag": "v0.1.0",

@@ -107,6 +107,10 @@
   "2026-12-26": {
    "count": 2,
    "uniques": 1
+  },
+  "2026-12-27": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -217,6 +221,10 @@
   "2026-12-26": {
    "count": 62,
    "uniques": 14
+  },
+  "2026-12-27": {
+   "count": 39,
+   "uniques": 18
   }
  },
  "stars": {
@@ -233,7 +241,8 @@
   "2026-12-24": 0,
   "2026-12-25": 0,
   "2026-12-26": 0,
-  "2026-12-27": 0
+  "2026-12-27": 0,
+  "2026-12-28": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -310,6 +319,13 @@
   "2026-12-25": [],
   "2026-12-26": [],
   "2026-12-27": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-28": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -915,6 +931,44 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-28": [
+   {
+    "path": "/kanywst/codename",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/codename/pull/8",
+    "title": "/pull/8",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/codename/pull/4",
+    "title": "/pull/4",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/codename/pull/6",
+    "title": "/pull/6",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/codename/pull/7",
+    "title": "/pull/7",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/codename/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1057,6 +1111,16 @@
     "count": 336,
     "uniques": 82
    }
+  },
+  "2026-12-28": {
+   "views": {
+    "count": 9,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 326,
+    "uniques": 89
+   }
   }
  },
  "fetches": [
@@ -1073,10 +1137,11 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "releases": [],
  "repo": {
   "id": 1490188760,
@@ -1093,8 +1158,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-26"
+   "2026-12-27"
   ]
  ],
- "collected": "2026-12-27"
+ "collected": "2026-12-28"
 }

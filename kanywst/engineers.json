@@ -1,0 +1,177 @@
+{
+ "views": {
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-27": {
+   "count": 21,
+   "uniques": 3
+  }
+ },
+ "clones": {
+  "2026-12-14": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-15": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-27": {
+   "count": 143,
+   "uniques": 22
+  }
+ },
+ "stars": {
+  "2026-12-28": 0
+ },
+ "referrers": {
+  "2026-12-28": [
+   {
+    "referrer": "github.com",
+    "count": 21,
+    "uniques": 3
+   }
+  ]
+ },
+ "paths": {
+  "2026-12-28": [
+   {
+    "path": "/kanywst/engineers",
+    "title": "Overview",
+    "count": 21,
+    "uniques": 3
+   }
+  ]
+ },
+ "rollup": {
+  "2026-12-28": {
+   "views": {
+    "count": 21,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 143,
+    "uniques": 22
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-28"
+ ],
+ "covered": [
+  [
+   "2026-12-14",
+   "2026-12-27"
+  ]
+ ],
+ "since": "2026-12-14",
+ "updated": "2026-12-27",
+ "collected": "2026-12-28",
+ "releases": [],
+ "repo": {
+  "id": 1514220224,
+  "full_name": "kanywst/engineers",
+  "owner": "kanywst",
+  "name": "engineers",
+  "private": false,
+  "fork": false,
+  "description": "Great engineers, looked up by what they decided and what they gave up for it, with sources. English and Japanese.",
+  "html_url": "https://github.com/kanywst/engineers",
+  "language": "JavaScript"
+ },
+ "forks": 0
+}
