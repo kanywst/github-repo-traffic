@@ -1,0 +1,164 @@
+{
+ "views": {
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-12-16": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-17": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-18": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "stars": {
+  "2026-12-29": 0
+ },
+ "referrers": {
+  "2026-12-29": []
+ },
+ "paths": {
+  "2026-12-29": []
+ },
+ "rollup": {
+  "2026-12-29": {
+   "views": {
+    "count": 0,
+    "uniques": 0
+   },
+   "clones": {
+    "count": 0,
+    "uniques": 0
+   }
+  }
+ },
+ "fetches": [
+  "2026-12-29"
+ ],
+ "covered": [
+  [
+   "2026-12-16",
+   "2026-12-29"
+  ]
+ ],
+ "since": "2026-12-16",
+ "updated": "2026-12-29",
+ "collected": "2026-12-29",
+ "releases": [],
+ "repo": {
+  "id": 1516733702,
+  "full_name": "kanywst/janusgate",
+  "owner": "kanywst",
+  "name": "janusgate",
+  "private": false,
+  "fork": false,
+  "description": "Look up identity and authorization: what each term means, what forced it into existence, and what came before and after. English and Japanese.",
+  "html_url": "https://github.com/kanywst/janusgate",
+  "language": "Astro"
+ },
+ "forks": 0
+}

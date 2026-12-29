@@ -111,6 +111,10 @@
   "2026-12-27": {
    "count": 9,
    "uniques": 2
+  },
+  "2026-12-28": {
+   "count": 4,
+   "uniques": 1
   }
  },
  "clones": {
@@ -225,6 +229,10 @@
   "2026-12-27": {
    "count": 18,
    "uniques": 12
+  },
+  "2026-12-28": {
+   "count": 10,
+   "uniques": 6
   }
  },
  "stars": {
@@ -242,7 +250,8 @@
   "2026-12-25": 11,
   "2026-12-26": 11,
   "2026-12-27": 11,
-  "2026-12-28": 11
+  "2026-12-28": 11,
+  "2026-12-29": 11
  },
  "referrers": {
   "2026-12-14": [
@@ -451,6 +460,23 @@
    },
    {
     "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-29": [
+   {
+    "referrer": "github.com",
+    "count": 16,
+    "uniques": 3
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "search.brave.com",
     "count": 1,
     "uniques": 1
    }
@@ -1320,6 +1346,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "path": "/kanywst/awesome-authorization",
+    "title": "Overview",
+    "count": 19,
+    "uniques": 12
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pulls",
+    "title": "/pulls",
+    "count": 6,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/awesome-authorization/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/73",
+    "title": "/pull/73",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/74",
+    "title": "/pull/74",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/fork",
+    "title": "/fork",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/75",
+    "title": "/pull/75",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/78",
+    "title": "/pull/78",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/pull/78/changes",
+    "title": "/pull/78/changes",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/awesome-authorization/commit/ccad9c63b9fc3871601f18d2a1fe765135b907d1",
+    "title": "/commit/ccad9c63b9fc3871601f18d2a1fe765135b907d1",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1472,6 +1560,16 @@
     "count": 371,
     "uniques": 66
    }
+  },
+  "2026-12-29": {
+   "views": {
+    "count": 53,
+    "uniques": 15
+   },
+   "clones": {
+    "count": 381,
+    "uniques": 71
+   }
   }
  },
  "fetches": [
@@ -1489,10 +1587,11 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "releases": [],
  "repo": {
   "id": 1214094888,
@@ -1509,8 +1608,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-27"
+   "2026-12-28"
   ]
  ],
- "collected": "2026-12-28"
+ "collected": "2026-12-29"
 }

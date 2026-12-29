@@ -111,6 +111,10 @@
   "2026-12-27": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-28": {
+   "count": 5,
+   "uniques": 1
   }
  },
  "clones": {
@@ -225,6 +229,10 @@
   "2026-12-27": {
    "count": 60,
    "uniques": 4
+  },
+  "2026-12-28": {
+   "count": 157,
+   "uniques": 24
   }
  },
  "stars": {
@@ -242,7 +250,8 @@
   "2026-12-25": 0,
   "2026-12-26": 0,
   "2026-12-27": 0,
-  "2026-12-28": 0
+  "2026-12-28": 0,
+  "2026-12-29": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -344,6 +353,13 @@
    }
   ],
   "2026-12-28": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-29": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -1281,6 +1297,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/32",
+    "title": "/pull/32",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/issues/35",
+    "title": "/issues/35",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/31",
+    "title": "/pull/31",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/32/changes",
+    "title": "/pull/32/changes",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/32/changes/2d0c96b30627e24ba7c141b5583686493f7b18fe..c5e3712b2aa0ed9dec1d76ba3f8e6eaa8dce081b",
+    "title": "/pull/32/changes/2d0c96b30627e24ba7c141b5583686493f7b18fe..c5e3712b2aa0ed9dec1d76ba3f8e6eaa8dce081b",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/32/conflicts",
+    "title": "/pull/32/conflicts",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/33",
+    "title": "/pull/33",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1433,6 +1511,16 @@
     "count": 629,
     "uniques": 113
    }
+  },
+  "2026-12-29": {
+   "views": {
+    "count": 21,
+    "uniques": 5
+   },
+   "clones": {
+    "count": 618,
+    "uniques": 99
+   }
   }
  },
  "fetches": [
@@ -1450,10 +1538,11 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "releases": [],
  "repo": {
   "id": 1433238154,
@@ -1470,8 +1559,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-27"
+   "2026-12-28"
   ]
  ],
- "collected": "2026-12-28"
+ "collected": "2026-12-29"
 }

@@ -107,6 +107,10 @@
   "2026-12-27": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -217,6 +221,10 @@
   "2026-12-27": {
    "count": 46,
    "uniques": 17
+  },
+  "2026-12-28": {
+   "count": 84,
+   "uniques": 28
   }
  },
  "stars": {
@@ -234,7 +242,8 @@
   "2026-12-25": 0,
   "2026-12-26": 0,
   "2026-12-27": 0,
-  "2026-12-28": 0
+  "2026-12-28": 0,
+  "2026-12-29": 0
  },
  "referrers": {
   "2026-12-14": [],
@@ -327,6 +336,13 @@
    {
     "referrer": "github.com",
     "count": 8,
+    "uniques": 2
+   }
+  ],
+  "2026-12-29": [
+   {
+    "referrer": "github.com",
+    "count": 3,
     "uniques": 2
    }
   ]
@@ -689,6 +705,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "path": "/0-draft/ai-methods.sh/issues/10",
+    "title": "/issues/10",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-methods.sh",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 3
+   },
+   {
+    "path": "/0-draft/ai-methods.sh/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-methods.sh/issues/14",
+    "title": "/issues/14",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-methods.sh/issues/16",
+    "title": "/issues/16",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-methods.sh/issues/3",
+    "title": "/issues/3",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-methods.sh/pull/11",
+    "title": "/pull/11",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-methods.sh/pull/11/changes",
+    "title": "/pull/11/changes",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-methods.sh/pull/4",
+    "title": "/pull/4",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-methods.sh/pull/5",
+    "title": "/pull/5",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -841,6 +919,16 @@
     "count": 521,
     "uniques": 188
    }
+  },
+  "2026-12-29": {
+   "views": {
+    "count": 19,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 530,
+    "uniques": 183
+   }
   }
  },
  "fetches": [
@@ -858,10 +946,11 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "since": "2026-12-01",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "releases": [],
  "repo": {
   "id": 1496375066,
@@ -878,8 +967,8 @@
  "covered": [
   [
    "2026-12-01",
-   "2026-12-27"
+   "2026-12-28"
   ]
  ],
- "collected": "2026-12-28"
+ "collected": "2026-12-29"
 }

@@ -111,6 +111,10 @@
   "2026-12-27": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -225,6 +229,10 @@
   "2026-12-27": {
    "count": 15,
    "uniques": 5
+  },
+  "2026-12-28": {
+   "count": 60,
+   "uniques": 23
   }
  },
  "stars": {
@@ -242,7 +250,8 @@
   "2026-12-25": 1,
   "2026-12-26": 1,
   "2026-12-27": 1,
-  "2026-12-28": 1
+  "2026-12-28": 1,
+  "2026-12-29": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -296,6 +305,13 @@
    }
   ],
   "2026-12-28": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-29": [
    {
     "referrer": "github.com",
     "count": 2,
@@ -1215,6 +1231,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "path": "/0-draft/dev.to",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/dev.to/blob/main/articles/google-zanzibar-deep-dive.md",
+    "title": "/blob/main/articles/google-zanzibar-deep-dive.md",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/47",
+    "title": "/pull/47",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/blob/HEAD/articles/it-companies-real-ai-usage-2026.md",
+    "title": "/blob/HEAD/articles/it-companies-real-ai-usage-2026.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/blob/HEAD/articles/rbac-abac-rebac-access-control-deep-dive.md",
+    "title": "/blob/HEAD/articles/rbac-abac-rebac-access-control-deep-dive.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/blob/main/articles/rfc7636-pkce-deep-dive.md",
+    "title": "/blob/main/articles/rfc7636-pkce-deep-dive.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/blob/main/articles/rfc8693-token-exchange-deep-dive.md",
+    "title": "/blob/main/articles/rfc8693-token-exchange-deep-dive.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/33",
+    "title": "/pull/33",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/34",
+    "title": "/pull/34",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/dev.to/pull/35",
+    "title": "/pull/35",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1367,6 +1445,16 @@
     "count": 313,
     "uniques": 104
    }
+  },
+  "2026-12-29": {
+   "views": {
+    "count": 23,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 336,
+    "uniques": 103
+   }
   }
  },
  "fetches": [
@@ -1384,10 +1472,11 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "releases": [],
  "repo": {
   "id": 1130319996,
@@ -1404,8 +1493,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-27"
+   "2026-12-28"
   ]
  ],
- "collected": "2026-12-28"
+ "collected": "2026-12-29"
 }

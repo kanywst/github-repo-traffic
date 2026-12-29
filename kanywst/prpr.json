@@ -111,6 +111,10 @@
   "2026-12-27": {
    "count": 24,
    "uniques": 4
+  },
+  "2026-12-28": {
+   "count": 12,
+   "uniques": 1
   }
  },
  "clones": {
@@ -225,6 +229,10 @@
   "2026-12-27": {
    "count": 210,
    "uniques": 56
+  },
+  "2026-12-28": {
+   "count": 198,
+   "uniques": 49
   }
  },
  "stars": {
@@ -242,7 +250,8 @@
   "2026-12-25": 0,
   "2026-12-26": 0,
   "2026-12-27": 0,
-  "2026-12-28": 0
+  "2026-12-28": 0,
+  "2026-12-29": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -329,6 +338,13 @@
    {
     "referrer": "github.com",
     "count": 9,
+    "uniques": 2
+   }
+  ],
+  "2026-12-29": [
+   {
+    "referrer": "github.com",
+    "count": 11,
     "uniques": 2
    }
   ]
@@ -1029,6 +1045,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "path": "/kanywst/prpr",
+    "title": "Overview",
+    "count": 11,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/prpr/pull/49",
+    "title": "/pull/49",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/pull/52",
+    "title": "/pull/52",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/branches",
+    "title": "/branches",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/pull/49/changes",
+    "title": "/pull/49/changes",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/commit/1a308b0f518bf03bdca243f9c6e55fb0494e08a0",
+    "title": "/commit/1a308b0f518bf03bdca243f9c6e55fb0494e08a0",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/pull/46",
+    "title": "/pull/46",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/prpr/pull/47",
+    "title": "/pull/47",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1181,6 +1259,16 @@
     "count": 478,
     "uniques": 148
    }
+  },
+  "2026-12-29": {
+   "views": {
+    "count": 41,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 612,
+    "uniques": 172
+   }
   }
  },
  "fetches": [
@@ -1198,10 +1286,11 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "releases": [
   {
    "tag": "v0.1.1",
@@ -1333,8 +1422,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-27"
+   "2026-12-28"
   ]
  ],
- "collected": "2026-12-28"
+ "collected": "2026-12-29"
 }

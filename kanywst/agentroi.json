@@ -111,6 +111,10 @@
   "2026-12-27": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-28": {
+   "count": 2,
+   "uniques": 1
   }
  },
  "clones": {
@@ -225,6 +229,10 @@
   "2026-12-27": {
    "count": 5,
    "uniques": 4
+  },
+  "2026-12-28": {
+   "count": 48,
+   "uniques": 16
   }
  },
  "stars": {
@@ -242,7 +250,8 @@
   "2026-12-25": 1,
   "2026-12-26": 1,
   "2026-12-27": 1,
-  "2026-12-28": 1
+  "2026-12-28": 1,
+  "2026-12-29": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -347,6 +356,13 @@
    {
     "referrer": "github.com",
     "count": 3,
+    "uniques": 1
+   }
+  ],
+  "2026-12-29": [
+   {
+    "referrer": "github.com",
+    "count": 2,
     "uniques": 1
    }
   ]
@@ -861,6 +877,50 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "path": "/kanywst/agentroi",
+    "title": "Overview",
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/agentroi/blob/main/.gitignore",
+    "title": "/blob/main/.gitignore",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/pull/9",
+    "title": "/pull/9",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/releases/tag/v0.1.0",
+    "title": "/releases/tag/v0.1.0",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/releases/tag/v0.1.1",
+    "title": "/releases/tag/v0.1.1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/agentroi/releases/tag/v0.2.0",
+    "title": "/releases/tag/v0.2.0",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1013,6 +1073,16 @@
     "count": 125,
     "uniques": 62
    }
+  },
+  "2026-12-29": {
+   "views": {
+    "count": 11,
+    "uniques": 8
+   },
+   "clones": {
+    "count": 167,
+    "uniques": 72
+   }
   }
  },
  "fetches": [
@@ -1030,10 +1100,11 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -1081,8 +1152,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-27"
+   "2026-12-28"
   ]
  ],
- "collected": "2026-12-28"
+ "collected": "2026-12-29"
 }

@@ -111,6 +111,10 @@
   "2026-12-27": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -225,6 +229,10 @@
   "2026-12-27": {
    "count": 14,
    "uniques": 8
+  },
+  "2026-12-28": {
+   "count": 10,
+   "uniques": 8
   }
  },
  "stars": {
@@ -242,7 +250,8 @@
   "2026-12-25": 0,
   "2026-12-26": 0,
   "2026-12-27": 0,
-  "2026-12-28": 0
+  "2026-12-28": 0,
+  "2026-12-29": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -344,6 +353,13 @@
    }
   ],
   "2026-12-28": [
+   {
+    "referrer": "github.com",
+    "count": 8,
+    "uniques": 4
+   }
+  ],
+  "2026-12-29": [
    {
     "referrer": "github.com",
     "count": 8,
@@ -1101,6 +1117,44 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "path": "/kanywst/dotfiles",
+    "title": "Overview",
+    "count": 8,
+    "uniques": 5
+   },
+   {
+    "path": "/kanywst/dotfiles/commits/main",
+    "title": "/commits/main",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/dotfiles/blob/main/ghostty/.config/ghostty/config",
+    "title": "/blob/main/ghostty/.config/ghostty/config",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/dotfiles/commit/7ed5b581c10faa6da735535552e01aa693df3d54",
+    "title": "/commit/7ed5b581c10faa6da735535552e01aa693df3d54",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/dotfiles/pull/39",
+    "title": "/pull/39",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/dotfiles/tree/main/ghostty/.config/ghostty",
+    "title": "/tree/main/ghostty/.config/ghostty",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1253,6 +1307,16 @@
     "count": 116,
     "uniques": 53
    }
+  },
+  "2026-12-29": {
+   "views": {
+    "count": 15,
+    "uniques": 5
+   },
+   "clones": {
+    "count": 125,
+    "uniques": 59
+   }
   }
  },
  "fetches": [
@@ -1270,10 +1334,11 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "releases": [],
  "repo": {
   "id": 769205469,
@@ -1290,8 +1355,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-27"
+   "2026-12-28"
   ]
  ],
- "collected": "2026-12-28"
+ "collected": "2026-12-29"
 }

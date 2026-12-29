@@ -111,6 +111,10 @@
   "2026-12-27": {
    "count": 8,
    "uniques": 6
+  },
+  "2026-12-28": {
+   "count": 70,
+   "uniques": 22
   }
  },
  "clones": {
@@ -225,6 +229,10 @@
   "2026-12-27": {
    "count": 29,
    "uniques": 18
+  },
+  "2026-12-28": {
+   "count": 388,
+   "uniques": 67
   }
  },
  "stars": {
@@ -242,7 +250,8 @@
   "2026-12-25": 15,
   "2026-12-26": 15,
   "2026-12-27": 15,
-  "2026-12-28": 15
+  "2026-12-28": 15,
+  "2026-12-29": 15
  },
  "referrers": {
   "2026-12-14": [
@@ -568,6 +577,38 @@
     "referrer": "chatgpt.com",
     "count": 2,
     "uniques": 2
+   },
+   {
+    "referrer": "Bing",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "pypi.org",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-29": [
+   {
+    "referrer": "Google",
+    "count": 19,
+    "uniques": 15
+   },
+   {
+    "referrer": "github.com",
+    "count": 17,
+    "uniques": 4
+   },
+   {
+    "referrer": "chatgpt.com",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "referrer": "DuckDuckGo",
+    "count": 3,
+    "uniques": 1
    },
    {
     "referrer": "Bing",
@@ -1511,6 +1552,68 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "path": "/kanywst/a2acode",
+    "title": "Overview",
+    "count": 85,
+    "uniques": 47
+   },
+   {
+    "path": "/kanywst/a2acode/pulls",
+    "title": "/pulls",
+    "count": 8,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/docs/agents.md",
+    "title": "/blob/main/docs/agents.md",
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/a2acode/tree/main/src/a2acode",
+    "title": "/tree/main/src/a2acode",
+    "count": 5,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/docs/permissions.md",
+    "title": "/blob/main/docs/permissions.md",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/a2acode/releases/tag/v0.10.0",
+    "title": "/releases/tag/v0.10.0",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/pull/118",
+    "title": "/pull/118",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/tree/docs/simplify-readme",
+    "title": "/tree/docs/simplify-readme",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/CONTRIBUTING.md",
+    "title": "/blob/main/CONTRIBUTING.md",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "count": 3,
+    "uniques": 3
+   }
   ]
  },
  "rollup": {
@@ -1663,6 +1766,16 @@
     "count": 612,
     "uniques": 192
    }
+  },
+  "2026-12-29": {
+   "views": {
+    "count": 181,
+    "uniques": 63
+   },
+   "clones": {
+    "count": 975,
+    "uniques": 241
+   }
   }
  },
  "fetches": [
@@ -1680,10 +1793,11 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -1786,6 +1900,12 @@
    "date": "2026-12-17",
    "prerelease": false,
    "url": "https://github.com/kanywst/a2acode/releases/tag/v0.10.0"
+  },
+  {
+   "tag": "v0.10.1",
+   "date": "2026-12-28",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/a2acode/releases/tag/v0.10.1"
   }
  ],
  "repo": {
@@ -1795,7 +1915,7 @@
   "name": "a2acode",
   "private": false,
   "fork": false,
-  "description": "Serves any ACP coding agent (Claude Code, Codex, opencode) over the A2A protocol, with tool progress, file diffs and permission prompts kept intact.",
+  "description": "Let other agents call your coding agent. Serves Claude Code, Codex, opencode or any ACP agent over the A2A protocol, with live progress, file diffs and permission prompts.",
   "html_url": "https://github.com/kanywst/a2acode",
   "language": "Python"
  },
@@ -1803,8 +1923,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-27"
+   "2026-12-28"
   ]
  ],
- "collected": "2026-12-28"
+ "collected": "2026-12-29"
 }

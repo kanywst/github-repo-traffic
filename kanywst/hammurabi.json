@@ -111,6 +111,10 @@
   "2026-12-27": {
    "count": 5,
    "uniques": 3
+  },
+  "2026-12-28": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "clones": {
@@ -225,6 +229,10 @@
   "2026-12-27": {
    "count": 84,
    "uniques": 46
+  },
+  "2026-12-28": {
+   "count": 62,
+   "uniques": 18
   }
  },
  "stars": {
@@ -242,7 +250,8 @@
   "2026-12-25": 3,
   "2026-12-26": 3,
   "2026-12-27": 3,
-  "2026-12-28": 3
+  "2026-12-28": 3,
+  "2026-12-29": 3
  },
  "referrers": {
   "2026-12-14": [
@@ -387,6 +396,18 @@
    {
     "referrer": "github.com",
     "count": 16,
+    "uniques": 3
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-29": [
+   {
+    "referrer": "github.com",
+    "count": 14,
     "uniques": 3
    },
    {
@@ -1326,6 +1347,68 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-29": [
+   {
+    "path": "/kanywst/hammurabi",
+    "title": "Overview",
+    "count": 17,
+    "uniques": 9
+   },
+   {
+    "path": "/kanywst/hammurabi/issues",
+    "title": "/issues",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/267",
+    "title": "/pull/267",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/277",
+    "title": "/pull/277",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/hammurabi/releases/tag/v2.11.3",
+    "title": "/releases/tag/v2.11.3",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/hammurabi/branches",
+    "title": "/branches",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/commits/main",
+    "title": "/commits/main",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/hammurabi/pull/268",
+    "title": "/pull/268",
+    "count": 2,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1478,6 +1561,16 @@
     "count": 568,
     "uniques": 212
    }
+  },
+  "2026-12-29": {
+   "views": {
+    "count": 72,
+    "uniques": 19
+   },
+   "clones": {
+    "count": 544,
+    "uniques": 203
+   }
   }
  },
  "fetches": [
@@ -1495,10 +1588,11 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "releases": [
   {
    "tag": "v1.0.1",
@@ -1654,8 +1748,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-27"
+   "2026-12-28"
   ]
  ],
- "collected": "2026-12-28"
+ "collected": "2026-12-29"
 }
