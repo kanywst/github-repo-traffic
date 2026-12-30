@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-29": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 74,
    "uniques": 27
+  },
+  "2026-12-29": {
+   "count": 189,
+   "uniques": 26
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 111,
   "2026-12-27": 111,
   "2026-12-28": 111,
-  "2026-12-29": 111
+  "2026-12-29": 111,
+  "2026-12-30": 111
  },
  "referrers": {
   "2026-12-14": [
@@ -693,6 +702,33 @@
    {
     "referrer": "github.com",
     "count": 6,
+    "uniques": 3
+   },
+   {
+    "referrer": "linuxunplugged.com",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "referrer": "Bing",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "chatgpt.com",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "com.linkedin.android",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 7,
     "uniques": 3
    },
    {
@@ -1637,6 +1673,44 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/wtfi2",
+    "title": "Overview",
+    "count": 20,
+    "uniques": 14
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/106",
+    "title": "/pull/106",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/104",
+    "title": "/pull/104",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/105",
+    "title": "/pull/105",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/94",
+    "title": "/pull/94",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1799,6 +1873,16 @@
     "count": 513,
     "uniques": 185
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 27,
+    "uniques": 15
+   },
+   "clones": {
+    "count": 686,
+    "uniques": 191
+   }
   }
  },
  "fetches": [
@@ -1817,10 +1901,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -1920,7 +2005,7 @@
   "name": "wtfi2",
   "private": false,
   "fork": false,
-  "description": "Live, visual network-path diagnostic that pinpoints exactly where your Wi-Fi connection dies — and how to fix it. Rust + ratatui TUI.",
+  "description": "TUI that shows where on the network path your connection breaks",
   "html_url": "https://github.com/kanywst/wtfi2",
   "language": "Rust"
  },
@@ -1928,8 +2013,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

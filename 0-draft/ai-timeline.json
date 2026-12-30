@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 6,
    "uniques": 2
+  },
+  "2026-12-29": {
+   "count": 5,
+   "uniques": 2
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 107,
    "uniques": 31
+  },
+  "2026-12-29": {
+   "count": 97,
+   "uniques": 35
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 1,
   "2026-12-27": 1,
   "2026-12-28": 1,
-  "2026-12-29": 1
+  "2026-12-29": 1,
+  "2026-12-30": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -364,6 +373,13 @@
     "referrer": "github.com",
     "count": 8,
     "uniques": 2
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 12,
+    "uniques": 3
    }
   ]
  },
@@ -1359,6 +1375,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/0-draft/ai-timeline",
+    "title": "Overview",
+    "count": 13,
+    "uniques": 4
+   },
+   {
+    "path": "/0-draft/ai-timeline/branches",
+    "title": "/branches",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-timeline/pull/28",
+    "title": "/pull/28",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-timeline/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-timeline/blob/main/docs/upkeep.md",
+    "title": "/blob/main/docs/upkeep.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-timeline/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-timeline/issues/25",
+    "title": "/issues/25",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-timeline/pull/11",
+    "title": "/pull/11",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-timeline/pull/13",
+    "title": "/pull/13",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ai-timeline/pull/17",
+    "title": "/pull/17",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1521,6 +1599,16 @@
     "count": 386,
     "uniques": 141
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 35,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 459,
+    "uniques": 158
+   }
   }
  },
  "fetches": [
@@ -1539,10 +1627,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [],
  "repo": {
   "id": 1484568770,
@@ -1551,7 +1640,7 @@
   "name": "ai-timeline",
   "private": false,
   "fork": false,
-  "description": "AI products, usage, security and agent auth, recorded week by week with sources",
+  "description": "AI products, usage, security and agent auth, week by week, with sources",
   "html_url": "https://github.com/0-draft/ai-timeline",
   "language": "Astro"
  },
@@ -1559,8 +1648,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 4,
    "uniques": 3
+  },
+  "2026-12-29": {
+   "count": 13,
+   "uniques": 2
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 325,
    "uniques": 34
+  },
+  "2026-12-29": {
+   "count": 447,
+   "uniques": 57
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -364,6 +373,13 @@
     "referrer": "github.com",
     "count": 13,
     "uniques": 4
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 17,
+    "uniques": 3
    }
   ]
  },
@@ -1359,6 +1375,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/dyokto/mustbreak",
+    "title": "Overview",
+    "count": 21,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/mustbreak/branches",
+    "title": "/branches",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/issues/53",
+    "title": "/issues/53",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/mustbreak/pull/32",
+    "title": "/pull/32",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/pull/26",
+    "title": "/pull/26",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/mustbreak/pull/31",
+    "title": "/pull/31",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/blob/main/docs/cases.md",
+    "title": "/blob/main/docs/cases.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mustbreak/issues/42",
+    "title": "/issues/42",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1521,6 +1599,16 @@
     "count": 2204,
     "uniques": 292
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 70,
+    "uniques": 8
+   },
+   "clones": {
+    "count": 2504,
+    "uniques": 300
+   }
   }
  },
  "fetches": [
@@ -1539,10 +1627,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [
   {
    "tag": "v0.1.2",
@@ -1603,6 +1692,12 @@
    "date": "2026-12-27",
    "prerelease": false,
    "url": "https://github.com/dyokto/mustbreak/releases/tag/v0.2.1"
+  },
+  {
+   "tag": "v0.3.0",
+   "date": "2026-12-29",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/mustbreak/releases/tag/v0.3.0"
   }
  ],
  "repo": {
@@ -1620,8 +1715,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

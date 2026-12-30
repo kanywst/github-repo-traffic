@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-29": {
+   "count": 2,
+   "uniques": 1
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 166,
    "uniques": 35
+  },
+  "2026-12-29": {
+   "count": 95,
+   "uniques": 24
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 1,
   "2026-12-27": 1,
   "2026-12-28": 1,
-  "2026-12-29": 1
+  "2026-12-29": 1,
+  "2026-12-30": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -363,6 +372,13 @@
    {
     "referrer": "github.com",
     "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 3,
     "uniques": 1
    }
   ]
@@ -1359,6 +1375,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/dyokto/mcp-opa-authz",
+    "title": "Overview",
+    "count": 8,
+    "uniques": 5
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/blob/main/schema.go",
+    "title": "/blob/main/schema.go",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/issues/77",
+    "title": "/issues/77",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/issues/78",
+    "title": "/issues/78",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/pull/100",
+    "title": "/pull/100",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/pull/101",
+    "title": "/pull/101",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/pull/102",
+    "title": "/pull/102",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/mcp-opa-authz/pull/103",
+    "title": "/pull/103",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1521,6 +1599,16 @@
     "count": 590,
     "uniques": 166
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 32,
+    "uniques": 6
+   },
+   "clones": {
+    "count": 605,
+    "uniques": 153
+   }
   }
  },
  "fetches": [
@@ -1539,10 +1627,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [
   {
    "tag": "v0.2.1",
@@ -1636,7 +1725,7 @@
   "name": "mcp-opa-authz",
   "private": false,
   "fork": false,
-  "description": "MCP server giving LLM agents real authorization answers: evaluate Rego in-process via OPA, or ask an OpenID AuthZEN 1.0 PDP",
+  "description": "MCP server that answers an agent's authorization questions with OPA or an AuthZEN PDP",
   "html_url": "https://github.com/dyokto/mcp-opa-authz",
   "language": "Go"
  },
@@ -1644,8 +1733,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

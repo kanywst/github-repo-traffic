@@ -75,6 +75,10 @@
   "2026-12-28": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-29": {
+   "count": 5,
+   "uniques": 1
   }
  },
  "clones": {
@@ -153,6 +157,10 @@
   "2026-12-28": {
    "count": 56,
    "uniques": 19
+  },
+  "2026-12-29": {
+   "count": 65,
+   "uniques": 26
   }
  },
  "stars": {
@@ -162,7 +170,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-23": [],
@@ -199,6 +208,13 @@
    {
     "referrer": "github.com",
     "count": 15,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 18,
     "uniques": 1
    }
   ]
@@ -353,6 +369,56 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/sutnar",
+    "title": "Overview",
+    "count": 21,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/sutnar/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/sutnar/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/sutnar/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/sutnar/issues/1",
+    "title": "/issues/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/sutnar/issues/2",
+    "title": "/issues/2",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/sutnar/tree/main/scripts",
+    "title": "/tree/main/scripts",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/sutnar/tree/main/skills/design-web-ui",
+    "title": "/tree/main/skills/design-web-ui",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -425,6 +491,16 @@
     "count": 267,
     "uniques": 112
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 28,
+    "uniques": 4
+   },
+   "clones": {
+    "count": 332,
+    "uniques": 134
+   }
   }
  },
  "fetches": [
@@ -434,17 +510,18 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "covered": [
   [
    "2026-12-10",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
  "since": "2026-12-10",
- "updated": "2026-12-28",
- "collected": "2026-12-29",
+ "updated": "2026-12-29",
+ "collected": "2026-12-30",
  "releases": [],
  "repo": {
   "id": 1509121689,
@@ -453,7 +530,7 @@
   "name": "sutnar",
   "private": false,
   "fork": false,
-  "description": "Web app design, 1993 to 2026: a visual, sourced explainer and a skill for AI coding agents. English and Japanese.",
+  "description": "Notes on web app design from 1993 to 2026, as a site and a skill for AI coding agents",
   "html_url": "https://github.com/kanywst/sutnar",
   "language": "JavaScript"
  },

@@ -75,6 +75,10 @@
   "2026-12-28": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-29": {
+   "count": 4,
+   "uniques": 1
   }
  },
  "clones": {
@@ -153,6 +157,10 @@
   "2026-12-28": {
    "count": 3,
    "uniques": 1
+  },
+  "2026-12-29": {
+   "count": 29,
+   "uniques": 12
   }
  },
  "stars": {
@@ -162,7 +170,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-23": [],
@@ -196,6 +205,18 @@
    }
   ],
   "2026-12-29": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "0-draft.github.io",
+    "count": 3,
+    "uniques": 1
+   },
    {
     "referrer": "github.com",
     "count": 2,
@@ -275,6 +296,26 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/0-draft/draw-without-gemini",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/draw-without-gemini/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/draw-without-gemini/blob/main/docs/pop-logo.md",
+    "title": "/blob/main/docs/pop-logo.md",
+    "count": 2,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -347,6 +388,16 @@
     "count": 65,
     "uniques": 42
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 8,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 94,
+    "uniques": 52
+   }
   }
  },
  "fetches": [
@@ -356,17 +407,18 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "covered": [
   [
    "2026-12-10",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
  "since": "2026-12-10",
- "updated": "2026-12-28",
- "collected": "2026-12-29",
+ "updated": "2026-12-29",
+ "collected": "2026-12-30",
  "releases": [],
  "repo": {
   "id": 1508964153,
@@ -375,7 +427,7 @@
   "name": "draw-without-gemini",
   "private": false,
   "fork": false,
-  "description": "Making logos and illustrations after cancelling Gemini: free tiers, APIs, local models and two small scripts (EN/JA)",
+  "description": "How to make logos and illustrations without a paid Gemini plan. English and Japanese.",
   "html_url": "https://github.com/0-draft/draw-without-gemini",
   "language": "Python"
  },

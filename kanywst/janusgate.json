@@ -53,8 +53,8 @@
    "uniques": 0
   },
   "2026-12-29": {
-   "count": 0,
-   "uniques": 0
+   "count": 9,
+   "uniques": 1
   }
  },
  "clones": {
@@ -111,18 +111,34 @@
    "uniques": 0
   },
   "2026-12-29": {
-   "count": 0,
-   "uniques": 0
+   "count": 108,
+   "uniques": 43
   }
  },
  "stars": {
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
-  "2026-12-29": []
+  "2026-12-29": [],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 9,
+    "uniques": 1
+   }
+  ]
  },
  "paths": {
-  "2026-12-29": []
+  "2026-12-29": [],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/janusgate",
+    "title": "Overview",
+    "count": 9,
+    "uniques": 1
+   }
+  ]
  },
  "rollup": {
   "2026-12-29": {
@@ -134,10 +150,21 @@
     "count": 0,
     "uniques": 0
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 9,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 108,
+    "uniques": 43
+   }
   }
  },
  "fetches": [
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "covered": [
   [
@@ -147,7 +174,7 @@
  ],
  "since": "2026-12-16",
  "updated": "2026-12-29",
- "collected": "2026-12-29",
+ "collected": "2026-12-30",
  "releases": [],
  "repo": {
   "id": 1516733702,
@@ -156,9 +183,9 @@
   "name": "janusgate",
   "private": false,
   "fork": false,
-  "description": "Look up identity and authorization: what each term means, what forced it into existence, and what came before and after. English and Japanese.",
+  "description": "Identity and authorization terms: what each means and what problem led to it. English and Japanese.",
   "html_url": "https://github.com/kanywst/janusgate",
-  "language": "Astro"
+  "language": "JavaScript"
  },
  "forks": 0
 }

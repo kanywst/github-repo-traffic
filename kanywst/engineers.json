@@ -59,6 +59,10 @@
   "2026-12-28": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-12-29": {
+   "count": 16,
+   "uniques": 3
   }
  },
  "clones": {
@@ -121,11 +125,16 @@
   "2026-12-28": {
    "count": 33,
    "uniques": 15
+  },
+  "2026-12-29": {
+   "count": 107,
+   "uniques": 43
   }
  },
  "stars": {
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-28": [
@@ -139,6 +148,13 @@
    {
     "referrer": "github.com",
     "count": 22,
+    "uniques": 4
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 30,
     "uniques": 4
    }
   ]
@@ -158,6 +174,50 @@
     "title": "Overview",
     "count": 22,
     "uniques": 4
+   }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/engineers",
+    "title": "Overview",
+    "count": 30,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/engineers/commits/main",
+    "title": "/commits/main",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/engineers/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/engineers/commit/7026bbc6dfd3745a2f79a68a88806ab732b9da76",
+    "title": "/commit/7026bbc6dfd3745a2f79a68a88806ab732b9da76",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/engineers/issues/1",
+    "title": "/issues/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/engineers/pull/3",
+    "title": "/pull/3",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/engineers/pull/3/files",
+    "title": "/pull/3/files",
+    "count": 1,
+    "uniques": 1
    }
   ]
  },
@@ -181,21 +241,32 @@
     "count": 176,
     "uniques": 34
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 38,
+    "uniques": 4
+   },
+   "clones": {
+    "count": 283,
+    "uniques": 73
+   }
   }
  },
  "fetches": [
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "covered": [
   [
    "2026-12-14",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
  "since": "2026-12-14",
- "updated": "2026-12-28",
- "collected": "2026-12-29",
+ "updated": "2026-12-29",
+ "collected": "2026-12-30",
  "releases": [],
  "repo": {
   "id": 1514220224,
@@ -204,7 +275,7 @@
   "name": "engineers",
   "private": false,
   "fork": false,
-  "description": "Great engineers, looked up by what they decided and what they gave up for it, with sources. English and Japanese.",
+  "description": "Engineers, looked up by what they decided and what it cost them. English and Japanese.",
   "html_url": "https://github.com/kanywst/engineers",
   "language": "JavaScript"
  },

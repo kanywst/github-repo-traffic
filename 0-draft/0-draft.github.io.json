@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 8,
    "uniques": 4
+  },
+  "2026-12-29": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 114,
    "uniques": 21
+  },
+  "2026-12-29": {
+   "count": 68,
+   "uniques": 13
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -489,6 +498,18 @@
     "referrer": "Google",
     "count": 2,
     "uniques": 2
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 23,
+    "uniques": 16
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
    }
   ]
  },
@@ -1484,6 +1505,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/0-draft/0-draft.github.io",
+    "title": "Overview",
+    "count": 24,
+    "uniques": 16
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pull/60",
+    "title": "/pull/60",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/tree/main",
+    "title": "/tree/main",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/blob/main/public/og.jpg",
+    "title": "/blob/main/public/og.jpg",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/blob/main/tsconfig.json",
+    "title": "/blob/main/tsconfig.json",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pull/40",
+    "title": "/pull/40",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/0-draft.github.io/pull/42",
+    "title": "/pull/42",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1646,6 +1729,16 @@
     "count": 836,
     "uniques": 144
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 53,
+    "uniques": 18
+   },
+   "clones": {
+    "count": 806,
+    "uniques": 128
+   }
   }
  },
  "fetches": [
@@ -1664,10 +1757,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [],
  "repo": {
   "id": 1431274161,
@@ -1676,7 +1770,7 @@
   "name": "0-draft.github.io",
   "private": false,
   "fork": false,
-  "description": "Every v0 thing in 0-draft, pinned to one wall.",
+  "description": "The 0-draft home page",
   "html_url": "https://github.com/0-draft/0-draft.github.io",
   "language": "TypeScript"
  },
@@ -1684,8 +1778,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

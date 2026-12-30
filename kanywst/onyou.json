@@ -67,6 +67,10 @@
   "2026-12-28": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -137,13 +141,18 @@
   "2026-12-28": {
    "count": 56,
    "uniques": 20
+  },
+  "2026-12-29": {
+   "count": 63,
+   "uniques": 21
   }
  },
  "stars": {
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-26": [
@@ -168,6 +177,13 @@
    }
   ],
   "2026-12-29": [
+   {
+    "referrer": "github.com",
+    "count": 5,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
    {
     "referrer": "github.com",
     "count": 5,
@@ -225,6 +241,20 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/onyou",
+    "title": "Overview",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/onyou/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -267,29 +297,46 @@
     "count": 151,
     "uniques": 68
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 6,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 214,
+    "uniques": 85
+   }
   }
  },
  "fetches": [
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "covered": [
   [
    "2026-12-12",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
  "since": "2026-12-12",
- "updated": "2026-12-28",
- "collected": "2026-12-29",
+ "updated": "2026-12-29",
+ "collected": "2026-12-30",
  "releases": [
   {
    "tag": "v0.1.0",
    "date": "2026-12-25",
    "prerelease": false,
    "url": "https://github.com/kanywst/onyou/releases/tag/v0.1.0"
+  },
+  {
+   "tag": "v0.2.0",
+   "date": "2026-12-29",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/onyou/releases/tag/v0.2.0"
   }
  ],
  "repo": {
@@ -299,7 +346,7 @@
   "name": "onyou",
   "private": false,
   "fork": false,
-  "description": "Which spec-driven work is waiting for you, and which \"done\" does not hold up? Reads AI-DLC, OpenSpec and Spec Kit records.",
+  "description": "Lists the spec-driven work that is waiting for you: AI-DLC, OpenSpec and Spec Kit",
   "html_url": "https://github.com/kanywst/onyou",
   "language": "Go"
  },

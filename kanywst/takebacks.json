@@ -67,6 +67,10 @@
   "2026-12-28": {
    "count": 5,
    "uniques": 1
+  },
+  "2026-12-29": {
+   "count": 6,
+   "uniques": 1
   }
  },
  "clones": {
@@ -137,13 +141,18 @@
   "2026-12-28": {
    "count": 463,
    "uniques": 118
+  },
+  "2026-12-29": {
+   "count": 420,
+   "uniques": 110
   }
  },
  "stars": {
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-26": [
@@ -171,6 +180,13 @@
    {
     "referrer": "github.com",
     "count": 21,
+    "uniques": 2
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 24,
     "uniques": 2
    }
   ]
@@ -345,6 +361,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/takebacks",
+    "title": "Overview",
+    "count": 23,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/takebacks/branches",
+    "title": "/branches",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/commits/main",
+    "title": "/commits/main",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/takebacks/branches/yours",
+    "title": "/branches/yours",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/pull/10",
+    "title": "/pull/10",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/pull/10/changes",
+    "title": "/pull/10/changes",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/pull/11",
+    "title": "/pull/11",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/pull/2",
+    "title": "/pull/2",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/pull/2/changes",
+    "title": "/pull/2/changes",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/takebacks/pull/9",
+    "title": "/pull/9",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -387,23 +465,34 @@
     "count": 902,
     "uniques": 216
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 41,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 1322,
+    "uniques": 288
+   }
   }
  },
  "fetches": [
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "covered": [
   [
    "2026-12-12",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
  "since": "2026-12-12",
- "updated": "2026-12-28",
- "collected": "2026-12-29",
+ "updated": "2026-12-29",
+ "collected": "2026-12-30",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -416,6 +505,12 @@
    "date": "2026-12-28",
    "prerelease": true,
    "url": "https://github.com/kanywst/takebacks/releases/tag/v0.1.0-rc.1"
+  },
+  {
+   "tag": "v0.1.1",
+   "date": "2026-12-29",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/takebacks/releases/tag/v0.1.1"
   }
  ],
  "repo": {
@@ -425,7 +520,7 @@
   "name": "takebacks",
   "private": false,
   "fork": false,
-  "description": "You ran it. Can you take it back? Tells you whether a command can be undone, until when, and how, with the vendor's own words.",
+  "description": "Tells you whether a command can be undone, until when and how, quoting the vendor's docs",
   "html_url": "https://github.com/kanywst/takebacks",
   "language": "TypeScript"
  },

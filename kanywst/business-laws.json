@@ -99,6 +99,10 @@
   "2026-12-28": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -201,6 +205,10 @@
   "2026-12-28": {
    "count": 29,
    "uniques": 13
+  },
+  "2026-12-29": {
+   "count": 47,
+   "uniques": 18
   }
  },
  "stars": {
@@ -215,7 +223,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-18": [],
@@ -290,6 +299,13 @@
    }
   ],
   "2026-12-29": [
+   {
+    "referrer": "github.com",
+    "count": 18,
+    "uniques": 2
+   }
+  ],
+  "2026-12-30": [
    {
     "referrer": "github.com",
     "count": 18,
@@ -446,6 +462,20 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/business-laws",
+    "title": "Overview",
+    "count": 19,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/business-laws/pull/3",
+    "title": "/pull/3",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -568,6 +598,16 @@
     "count": 534,
     "uniques": 178
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 20,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 581,
+    "uniques": 192
+   }
   }
  },
  "fetches": [
@@ -582,17 +622,18 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "covered": [
   [
    "2026-12-04",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
  "since": "2026-12-04",
- "updated": "2026-12-28",
- "collected": "2026-12-29",
+ "updated": "2026-12-29",
+ "collected": "2026-12-30",
  "releases": [],
  "repo": {
   "id": 1501155005,
@@ -601,7 +642,7 @@
   "name": "business-laws",
   "private": false,
   "fork": false,
-  "description": "Business, market and organizational laws, each checked against where it came from and how good the evidence is. English and Japanese.",
+  "description": "Business laws and sayings, checked against the evidence. English and Japanese.",
   "html_url": "https://github.com/kanywst/business-laws",
   "language": "Astro"
  },

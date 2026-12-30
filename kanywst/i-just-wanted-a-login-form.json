@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 5,
    "uniques": 1
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 80,
    "uniques": 31
+  },
+  "2026-12-29": {
+   "count": 56,
+   "uniques": 23
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -390,7 +399,8 @@
   "2026-12-26": [],
   "2026-12-27": [],
   "2026-12-28": [],
-  "2026-12-29": []
+  "2026-12-29": [],
+  "2026-12-30": []
  },
  "paths": {
   "2026-12-14": [
@@ -1384,6 +1394,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/i-just-wanted-a-login-form/pull/197",
+    "title": "/pull/197",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-just-wanted-a-login-form/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-just-wanted-a-login-form/pull/178",
+    "title": "/pull/178",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-just-wanted-a-login-form/pull/180",
+    "title": "/pull/180",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-just-wanted-a-login-form/pull/181",
+    "title": "/pull/181",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-just-wanted-a-login-form/pull/191",
+    "title": "/pull/191",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-just-wanted-a-login-form/pull/192",
+    "title": "/pull/192",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-just-wanted-a-login-form/pull/193",
+    "title": "/pull/193",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-just-wanted-a-login-form/pull/194",
+    "title": "/pull/194",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-just-wanted-a-login-form/pull/195",
+    "title": "/pull/195",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1546,6 +1618,16 @@
     "count": 193,
     "uniques": 83
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 15,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 219,
+    "uniques": 90
+   }
   }
  },
  "fetches": [
@@ -1564,10 +1646,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [],
  "repo": {
   "id": 1177761545,
@@ -1576,7 +1659,7 @@
   "name": "i-just-wanted-a-login-form",
   "private": false,
   "fork": false,
-  "description": "You start with a login form. You end with 14 identity providers and a service mesh. A satirical scrollytelling essay on modern auth/authz.",
+  "description": "A satirical essay about how a login form turns into 14 identity providers and a service mesh",
   "html_url": "https://github.com/kanywst/i-just-wanted-a-login-form",
   "language": "TypeScript"
  },
@@ -1584,8 +1667,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

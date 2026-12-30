@@ -53,8 +53,8 @@
    "uniques": 0
   },
   "2026-12-29": {
-   "count": 0,
-   "uniques": 0
+   "count": 2,
+   "uniques": 1
   }
  },
  "clones": {
@@ -111,33 +111,46 @@
    "uniques": 0
   },
   "2026-12-29": {
-   "count": 0,
-   "uniques": 0
+   "count": 63,
+   "uniques": 37
   }
  },
  "stars": {
-  "2026-12-29": 0
+  "2026-12-30": 0
  },
  "referrers": {
-  "2026-12-29": []
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ]
  },
  "paths": {
-  "2026-12-29": []
+  "2026-12-30": [
+   {
+    "path": "/dyokto/respell",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 1
+   }
+  ]
  },
  "rollup": {
-  "2026-12-29": {
+  "2026-12-30": {
    "views": {
-    "count": 0,
-    "uniques": 0
+    "count": 2,
+    "uniques": 1
    },
    "clones": {
-    "count": 0,
-    "uniques": 0
+    "count": 63,
+    "uniques": 37
    }
   }
  },
  "fetches": [
-  "2026-12-29"
+  "2026-12-30"
  ],
  "covered": [
   [
@@ -147,18 +160,37 @@
  ],
  "since": "2026-12-16",
  "updated": "2026-12-29",
- "collected": "2026-12-29",
- "releases": [],
+ "collected": "2026-12-30",
+ "releases": [
+  {
+   "tag": "v0.1.1",
+   "date": "2026-12-29",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/respell/releases/tag/v0.1.1"
+  },
+  {
+   "tag": "v0.1.0",
+   "date": "2026-12-29",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/respell/releases/tag/v0.1.0"
+  },
+  {
+   "tag": "v0.2.0",
+   "date": "2026-12-30",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/respell/releases/tag/v0.2.0"
+  }
+ ],
  "repo": {
-  "id": 1516673499,
-  "full_name": "0-draft/janusgate",
-  "owner": "0-draft",
-  "name": "janusgate",
+  "id": 1517284711,
+  "full_name": "dyokto/respell",
+  "owner": "dyokto",
+  "name": "respell",
   "private": false,
   "fork": false,
-  "description": null,
-  "html_url": "https://github.com/0-draft/janusgate",
-  "language": null
+  "description": "Checks whether your admission policy still refuses the same Pod when it is written another way",
+  "html_url": "https://github.com/dyokto/respell",
+  "language": "Go"
  },
  "forks": 0
 }

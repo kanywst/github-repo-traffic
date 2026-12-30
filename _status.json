@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-29",
+ "collected": "2026-12-30",
  "viewer": {
   "login": "kanywst",
   "name": "kt",
@@ -18,7 +18,6 @@
   "0-draft/draw-without-gemini",
   "0-draft/engineering-comics",
   "0-draft/identity-deep-dive",
-  "0-draft/janusgate",
   "0-draft/ransomware-via-vpn",
   "dyokto/.github",
   "dyokto/demo",
@@ -29,6 +28,7 @@
   "dyokto/omega",
   "dyokto/opa-authzen-plugin",
   "dyokto/portero",
+  "dyokto/respell",
   "dyokto/saysno",
   "dyokto/spiffe-compliance-checker",
   "dyokto/trueque",

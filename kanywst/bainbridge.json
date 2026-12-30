@@ -67,6 +67,10 @@
   "2026-12-28": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -137,6 +141,10 @@
   "2026-12-28": {
    "count": 31,
    "uniques": 14
+  },
+  "2026-12-29": {
+   "count": 50,
+   "uniques": 15
   }
  },
  "stars": {
@@ -144,7 +152,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-25": [],
@@ -170,6 +179,13 @@
    }
   ],
   "2026-12-29": [
+   {
+    "referrer": "github.com",
+    "count": 9,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
    {
     "referrer": "github.com",
     "count": 9,
@@ -390,6 +406,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/bainbridge",
+    "title": "Overview",
+    "count": 12,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/bainbridge/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/bainbridge/blob/main/METHOD.md",
+    "title": "/blob/main/METHOD.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues/1",
+    "title": "/issues/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues/12",
+    "title": "/issues/12",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues/13",
+    "title": "/issues/13",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues/2",
+    "title": "/issues/2",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues/4",
+    "title": "/issues/4",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -442,6 +520,16 @@
     "count": 192,
     "uniques": 68
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 25,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 242,
+    "uniques": 79
+   }
   }
  },
  "fetches": [
@@ -449,17 +537,18 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "covered": [
   [
    "2026-12-12",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
  "since": "2026-12-12",
- "updated": "2026-12-28",
- "collected": "2026-12-29",
+ "updated": "2026-12-29",
+ "collected": "2026-12-30",
  "releases": [],
  "repo": {
   "id": 1511651319,
@@ -468,7 +557,7 @@
   "name": "bainbridge",
   "private": false,
   "fork": false,
-  "description": "An operations method for teams that let AI agents do part of the work. An agent acts alone only on work a person has recently done by hand.",
+  "description": "An operations method for teams that let AI agents do part of the work",
   "html_url": "https://github.com/kanywst/bainbridge",
   "language": "Python"
  },

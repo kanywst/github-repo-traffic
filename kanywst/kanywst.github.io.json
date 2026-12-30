@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 7,
    "uniques": 1
+  },
+  "2026-12-29": {
+   "count": 11,
+   "uniques": 2
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 125,
    "uniques": 23
+  },
+  "2026-12-29": {
+   "count": 153,
+   "uniques": 32
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -363,6 +372,13 @@
    {
     "referrer": "github.com",
     "count": 7,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 10,
     "uniques": 1
    }
   ]
@@ -1281,6 +1297,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/kanywst.github.io",
+    "title": "Overview",
+    "count": 8,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/issues/105",
+    "title": "/issues/105",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pull/102",
+    "title": "/pull/102",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pull/109",
+    "title": "/pull/109",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pull/97",
+    "title": "/pull/97",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/issues/104",
+    "title": "/issues/104",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pull/102/changes",
+    "title": "/pull/102/changes",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/kanywst.github.io/pull/110",
+    "title": "/pull/110",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1443,6 +1521,16 @@
     "count": 516,
     "uniques": 129
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 37,
+    "uniques": 4
+   },
+   "clones": {
+    "count": 651,
+    "uniques": 146
+   }
   }
  },
  "fetches": [
@@ -1461,10 +1549,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -1480,7 +1569,7 @@
   "name": "kanywst.github.io",
   "private": false,
   "fork": false,
-  "description": "kanywst's profile page: selected work and upstream contributions, synced from the GitHub API.",
+  "description": "Source of my profile page",
   "html_url": "https://github.com/kanywst/kanywst.github.io",
   "language": "HTML"
  },
@@ -1488,8 +1577,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

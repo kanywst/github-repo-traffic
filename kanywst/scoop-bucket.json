@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 3,
+   "uniques": 1
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 49,
    "uniques": 23
+  },
+  "2026-12-29": {
+   "count": 57,
+   "uniques": 25
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -315,6 +324,13 @@
    {
     "referrer": "github.com",
     "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 3,
     "uniques": 1
    }
   ]
@@ -439,6 +455,20 @@
    {
     "path": "/kanywst/scoop-bucket",
     "title": "Overview",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/scoop-bucket",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/scoop-bucket/branches",
+    "title": "/branches",
     "count": 1,
     "uniques": 1
    }
@@ -604,6 +634,16 @@
     "count": 275,
     "uniques": 141
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 4,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 326,
+    "uniques": 154
+   }
   }
  },
  "fetches": [
@@ -622,10 +662,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [],
  "repo": {
   "id": 1361458697,
@@ -642,8 +683,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

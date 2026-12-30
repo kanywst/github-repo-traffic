@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 11,
    "uniques": 4
+  },
+  "2026-12-29": {
+   "count": 8,
+   "uniques": 2
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 615,
    "uniques": 56
+  },
+  "2026-12-29": {
+   "count": 406,
+   "uniques": 68
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 1,
   "2026-12-27": 1,
   "2026-12-28": 1,
-  "2026-12-29": 1
+  "2026-12-29": 1,
+  "2026-12-30": 1
  },
  "referrers": {
   "2026-12-14": [
@@ -393,6 +402,18 @@
    {
     "referrer": "github.com",
     "count": 13,
+    "uniques": 2
+   },
+   {
+    "referrer": "dyokto.github.io",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 18,
     "uniques": 2
    },
    {
@@ -1394,6 +1415,68 @@
     "count": 2,
     "uniques": 2
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/dyokto/visado",
+    "title": "Overview",
+    "count": 17,
+    "uniques": 7
+   },
+   {
+    "path": "/dyokto/visado/pulls",
+    "title": "/pulls",
+    "count": 16,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/tree/7783b41ea262cae7d8416ef4c73cbe71eeb05770/crates/chain-asor",
+    "title": "/tree/7783b41ea262cae7d8416ef4c73cbe71eeb05770/crates/chain-asor",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/visado/tree/ef5e17c7fc9c87b3d6f4377c1b5cebf1bb57350d/crates/chain-aat",
+    "title": "/tree/ef5e17c7fc9c87b3d6f4377c1b5cebf1bb57350d/crates/chain-aat",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/visado/tree/ef5e17c7fc9c87b3d6f4377c1b5cebf1bb57350d/crates/extauthz",
+    "title": "/tree/ef5e17c7fc9c87b3d6f4377c1b5cebf1bb57350d/crates/extauthz",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/visado/branches",
+    "title": "/branches",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/pull/93",
+    "title": "/pull/93",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/pull/98",
+    "title": "/pull/98",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/visado/releases",
+    "title": "/releases",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/visado/tree/0503cf311b1acc9dfc5d5c87fc5b7052e7ff7596/crates/authzen",
+    "title": "/tree/0503cf311b1acc9dfc5d5c87fc5b7052e7ff7596/crates/authzen",
+    "count": 2,
+    "uniques": 2
+   }
   ]
  },
  "rollup": {
@@ -1556,6 +1639,16 @@
     "count": 2103,
     "uniques": 269
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 120,
+    "uniques": 40
+   },
+   "clones": {
+    "count": 2506,
+    "uniques": 320
+   }
   }
  },
  "fetches": [
@@ -1574,10 +1667,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -1641,7 +1735,7 @@
   "name": "visado",
   "private": false,
   "fork": false,
-  "description": "Verify AI agent delegation chains and workload credentials at the enforcement point, ask an AuthZEN PDP, and pass the result downstream as an OAuth Transaction Token.",
+  "description": "Checks who an AI agent is acting for before its request reaches your service",
   "html_url": "https://github.com/dyokto/visado",
   "language": "Rust"
  },
@@ -1649,8 +1743,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

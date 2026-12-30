@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 6,
    "uniques": 1
+  },
+  "2026-12-29": {
+   "count": 7,
+   "uniques": 2
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 134,
    "uniques": 35
+  },
+  "2026-12-29": {
+   "count": 78,
+   "uniques": 14
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -363,6 +372,13 @@
    {
     "referrer": "github.com",
     "count": 4,
+    "uniques": 2
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 9,
     "uniques": 2
    }
   ]
@@ -1215,6 +1231,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/verified-quotes",
+    "title": "Overview",
+    "count": 7,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/whosaid",
+    "title": "Overview",
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/whosaid/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/verified-quotes/pulls",
+    "title": "/pulls",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/whosaid/commits/main",
+    "title": "/commits/main",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/whosaid/pull/5",
+    "title": "/pull/5",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/verified-quotes/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/verified-quotes/issues/20",
+    "title": "/issues/20",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/verified-quotes/pull/15",
+    "title": "/pull/15",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/verified-quotes/pull/16",
+    "title": "/pull/16",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1377,12 +1455,22 @@
     "count": 499,
     "uniques": 120
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 34,
+    "uniques": 4
+   },
+   "clones": {
+    "count": 572,
+    "uniques": 129
+   }
   }
  },
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
  "fetches": [
@@ -1401,12 +1489,13 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
  "releases": [],
- "updated": "2026-12-28",
- "collected": "2026-12-29",
+ "updated": "2026-12-29",
+ "collected": "2026-12-30",
  "repo": {
   "id": 1490190286,
   "full_name": "kanywst/verified-quotes",

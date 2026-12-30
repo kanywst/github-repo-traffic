@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 70,
    "uniques": 22
+  },
+  "2026-12-29": {
+   "count": 20,
+   "uniques": 5
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 388,
    "uniques": 67
+  },
+  "2026-12-29": {
+   "count": 271,
+   "uniques": 49
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 15,
   "2026-12-27": 15,
   "2026-12-28": 15,
-  "2026-12-29": 15
+  "2026-12-29": 15,
+  "2026-12-30": 15
  },
  "referrers": {
   "2026-12-14": [
@@ -609,6 +618,33 @@
     "referrer": "DuckDuckGo",
     "count": 3,
     "uniques": 1
+   },
+   {
+    "referrer": "Bing",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "pypi.org",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 24,
+    "uniques": 4
+   },
+   {
+    "referrer": "Google",
+    "count": 20,
+    "uniques": 16
+   },
+   {
+    "referrer": "chatgpt.com",
+    "count": 4,
+    "uniques": 2
    },
    {
     "referrer": "Bing",
@@ -1614,6 +1650,68 @@
     "count": 3,
     "uniques": 3
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/a2acode",
+    "title": "Overview",
+    "count": 92,
+    "uniques": 47
+   },
+   {
+    "path": "/kanywst/a2acode/pulls",
+    "title": "/pulls",
+    "count": 8,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/docs/agents.md",
+    "title": "/blob/main/docs/agents.md",
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/a2acode/tree/main/src/a2acode",
+    "title": "/tree/main/src/a2acode",
+    "count": 5,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/docs/permissions.md",
+    "title": "/blob/main/docs/permissions.md",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/a2acode/releases/tag/v0.10.0",
+    "title": "/releases/tag/v0.10.0",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/pull/118",
+    "title": "/pull/118",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/tree/docs/simplify-readme",
+    "title": "/tree/docs/simplify-readme",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/CONTRIBUTING.md",
+    "title": "/blob/main/CONTRIBUTING.md",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "count": 3,
+    "uniques": 3
+   }
   ]
  },
  "rollup": {
@@ -1776,6 +1874,16 @@
     "count": 975,
     "uniques": 241
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 193,
+    "uniques": 64
+   },
+   "clones": {
+    "count": 1222,
+    "uniques": 260
+   }
   }
  },
  "fetches": [
@@ -1794,10 +1902,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -1915,7 +2024,7 @@
   "name": "a2acode",
   "private": false,
   "fork": false,
-  "description": "Let other agents call your coding agent. Serves Claude Code, Codex, opencode or any ACP agent over the A2A protocol, with live progress, file diffs and permission prompts.",
+  "description": "A server that lets other agents call your coding agent over A2A",
   "html_url": "https://github.com/kanywst/a2acode",
   "language": "Python"
  },
@@ -1923,8 +2032,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

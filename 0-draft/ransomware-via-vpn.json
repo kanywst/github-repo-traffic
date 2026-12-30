@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 5,
    "uniques": 1
+  },
+  "2026-12-29": {
+   "count": 5,
+   "uniques": 3
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 157,
    "uniques": 24
+  },
+  "2026-12-29": {
+   "count": 88,
+   "uniques": 17
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -364,6 +373,13 @@
     "referrer": "github.com",
     "count": 2,
     "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 5,
+    "uniques": 2
    }
   ]
  },
@@ -1359,6 +1375,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/0-draft/ransomware-via-vpn",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/32",
+    "title": "/pull/32",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/issues/35",
+    "title": "/issues/35",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/26",
+    "title": "/pull/26",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/31",
+    "title": "/pull/31",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/32/changes",
+    "title": "/pull/32/changes",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/32/changes/2d0c96b30627e24ba7c141b5583686493f7b18fe..c5e3712b2aa0ed9dec1d76ba3f8e6eaa8dce081b",
+    "title": "/pull/32/changes/2d0c96b30627e24ba7c141b5583686493f7b18fe..c5e3712b2aa0ed9dec1d76ba3f8e6eaa8dce081b",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/ransomware-via-vpn/pull/32/conflicts",
+    "title": "/pull/32/conflicts",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1521,6 +1599,16 @@
     "count": 618,
     "uniques": 99
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 26,
+    "uniques": 7
+   },
+   "clones": {
+    "count": 632,
+    "uniques": 90
+   }
   }
  },
  "fetches": [
@@ -1539,10 +1627,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [],
  "repo": {
   "id": 1433238154,
@@ -1551,7 +1640,7 @@
   "name": "ransomware-via-vpn",
   "private": false,
   "fork": false,
-  "description": "Why VPN appliances are the main way ransomware gets into Japanese organizations (61 of 92 known entry routes in 2025, NPA): statistics, real cases, 31 exploited VPN flaws. EN / 日本語.",
+  "description": "Why VPN appliances are the main way ransomware gets into Japanese organizations",
   "html_url": "https://github.com/0-draft/ransomware-via-vpn",
   "language": "Astro"
  },
@@ -1559,8 +1648,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

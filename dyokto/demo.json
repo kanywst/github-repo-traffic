@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 95,
    "uniques": 25
+  },
+  "2026-12-29": {
+   "count": 62,
+   "uniques": 22
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -418,6 +427,18 @@
    {
     "referrer": "github.com",
     "count": 6,
+    "uniques": 1
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 7,
     "uniques": 1
    },
    {
@@ -777,6 +798,44 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/dyokto/demo",
+    "title": "Overview",
+    "count": 8,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/demo/pull/2",
+    "title": "/pull/2",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/demo/pull/3",
+    "title": "/pull/3",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/demo/pull/4",
+    "title": "/pull/4",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/demo/pull/5",
+    "title": "/pull/5",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/demo/pull/6",
+    "title": "/pull/6",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -939,6 +998,16 @@
     "count": 291,
     "uniques": 92
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 13,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 352,
+    "uniques": 108
+   }
   }
  },
  "fetches": [
@@ -957,10 +1026,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [],
  "repo": {
   "id": 1484711526,
@@ -969,7 +1039,7 @@
   "name": "demo",
   "private": false,
   "fork": false,
-  "description": "One request through omega, portero, visado, laissez and mustbreak, in docker compose",
+  "description": "One request through omega, portero, visado, laissez and mustbreak, in Docker Compose",
   "html_url": "https://github.com/dyokto/demo",
   "language": "Go"
  },
@@ -977,8 +1047,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

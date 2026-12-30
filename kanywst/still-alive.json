@@ -59,6 +59,10 @@
   "2026-12-28": {
    "count": 7,
    "uniques": 5
+  },
+  "2026-12-29": {
+   "count": 9,
+   "uniques": 2
   }
  },
  "clones": {
@@ -121,11 +125,16 @@
   "2026-12-28": {
    "count": 39,
    "uniques": 18
+  },
+  "2026-12-29": {
+   "count": 64,
+   "uniques": 25
   }
  },
  "stars": {
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-28": [
@@ -139,6 +148,13 @@
    {
     "referrer": "github.com",
     "count": 26,
+    "uniques": 4
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 29,
     "uniques": 4
    }
   ]
@@ -183,6 +199,62 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/still-alive",
+    "title": "Overview",
+    "count": 29,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/still-alive/issues/2",
+    "title": "/issues/2",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/commit/bbad5df03a2f4b74333f8b3b7884090e00738ca6",
+    "title": "/commit/bbad5df03a2f4b74333f8b3b7884090e00738ca6",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/commits/ci/auto-merge-deploy",
+    "title": "/commits/ci/auto-merge-deploy",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/compare/main...ci/auto-merge-deploy",
+    "title": "/compare/main...ci/auto-merge-deploy",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/issues/1",
+    "title": "/issues/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/tree/ci/auto-merge-deploy",
+    "title": "/tree/ci/auto-merge-deploy",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/tree/main/scripts",
+    "title": "/tree/main/scripts",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -205,21 +277,32 @@
     "count": 67,
     "uniques": 30
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 38,
+    "uniques": 5
+   },
+   "clones": {
+    "count": 131,
+    "uniques": 50
+   }
   }
  },
  "fetches": [
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "covered": [
   [
    "2026-12-14",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
  "since": "2026-12-14",
- "updated": "2026-12-28",
- "collected": "2026-12-29",
+ "updated": "2026-12-29",
+ "collected": "2026-12-30",
  "releases": [],
  "repo": {
   "id": 1514244103,
@@ -228,7 +311,7 @@
   "name": "still-alive",
   "private": false,
   "fork": false,
-  "description": "A timeline of your public GitHub repositories: logos for the living, gravestones for the archived. Fork it and set your name.",
+  "description": "A timeline of your GitHub repositories, with gravestones for the archived ones",
   "html_url": "https://github.com/kanywst/still-alive",
   "language": "JavaScript"
  },

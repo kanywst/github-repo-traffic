@@ -95,6 +95,10 @@
   "2026-12-28": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 2,
+   "uniques": 1
   }
  },
  "clones": {
@@ -193,6 +197,10 @@
   "2026-12-28": {
    "count": 41,
    "uniques": 18
+  },
+  "2026-12-29": {
+   "count": 56,
+   "uniques": 22
   }
  },
  "stars": {
@@ -206,7 +214,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-19": [],
@@ -277,6 +286,13 @@
    {
     "referrer": "github.com",
     "count": 12,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 14,
     "uniques": 1
    }
   ]
@@ -422,6 +438,26 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/kanywst/mafia-jp",
+    "title": "Overview",
+    "count": 21,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/paypals-of-japan",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/mafia-jp/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -534,12 +570,22 @@
     "count": 323,
     "uniques": 128
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 26,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 379,
+    "uniques": 145
+   }
   }
  },
  "covered": [
   [
    "2026-12-05",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
  "fetches": [
@@ -553,12 +599,13 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-12-05",
  "releases": [],
- "updated": "2026-12-28",
- "collected": "2026-12-29",
+ "updated": "2026-12-29",
+ "collected": "2026-12-30",
  "repo": {
   "id": 1502336604,
   "full_name": "kanywst/paypals-of-japan",
@@ -566,7 +613,7 @@
   "name": "paypals-of-japan",
   "private": false,
   "fork": false,
-  "description": "Japan's PayPal Mafia: which Japanese internet companies produced which founders. Ledger, lineage chart and timeline, every name sourced. EN/JA.",
+  "description": "Founders who left Japanese tech companies, and the companies they started. English and Japanese.",
   "html_url": "https://github.com/kanywst/paypals-of-japan",
   "language": "Astro"
  },

@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 12,
    "uniques": 2
+  },
+  "2026-12-29": {
+   "count": 26,
+   "uniques": 4
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 82,
    "uniques": 25
+  },
+  "2026-12-29": {
+   "count": 194,
+   "uniques": 56
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 0,
   "2026-12-27": 0,
   "2026-12-28": 0,
-  "2026-12-29": 0
+  "2026-12-29": 0,
+  "2026-12-30": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -363,6 +372,13 @@
    {
     "referrer": "github.com",
     "count": 4,
+    "uniques": 2
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 7,
     "uniques": 2
    }
   ]
@@ -1359,6 +1375,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pulls",
+    "title": "/pulls",
+    "count": 9,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker",
+    "title": "Overview",
+    "count": 8,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/61",
+    "title": "/pull/61",
+    "count": 7,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/89",
+    "title": "/pull/89",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/61/checks",
+    "title": "/pull/61/checks",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/89/checks",
+    "title": "/pull/89/checks",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/76",
+    "title": "/pull/76",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/pull/77",
+    "title": "/pull/77",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/spiffe-compliance-checker/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1521,6 +1599,16 @@
     "count": 315,
     "uniques": 118
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 56,
+    "uniques": 8
+   },
+   "clones": {
+    "count": 450,
+    "uniques": 145
+   }
   }
  },
  "fetches": [
@@ -1539,10 +1627,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [
   {
    "tag": "v0.0.1",
@@ -1615,6 +1704,18 @@
    "date": "2026-11-18",
    "prerelease": false,
    "url": "https://github.com/dyokto/spiffe-compliance-checker/releases/tag/v0.8.0"
+  },
+  {
+   "tag": "v0.9.0",
+   "date": "2026-12-29",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/spiffe-compliance-checker/releases/tag/v0.9.0"
+  },
+  {
+   "tag": "v0.8.1",
+   "date": "2026-12-29",
+   "prerelease": false,
+   "url": "https://github.com/dyokto/spiffe-compliance-checker/releases/tag/v0.8.1"
   }
  ],
  "repo": {
@@ -1624,7 +1725,7 @@
   "name": "spiffe-compliance-checker",
   "private": false,
   "fork": false,
-  "description": "Check a SPIFFE ID, SVID or trust bundle against the spec's MUST clauses, and see which section each failure breaks.",
+  "description": "Checks SPIFFE IDs, SVIDs and trust bundles against the MUSTs in the spec",
   "html_url": "https://github.com/dyokto/spiffe-compliance-checker",
   "language": "Go"
  },
@@ -1632,8 +1733,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }

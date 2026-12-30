@@ -115,6 +115,10 @@
   "2026-12-28": {
    "count": 9,
    "uniques": 5
+  },
+  "2026-12-29": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "clones": {
@@ -233,6 +237,10 @@
   "2026-12-28": {
    "count": 114,
    "uniques": 35
+  },
+  "2026-12-29": {
+   "count": 96,
+   "uniques": 39
   }
  },
  "stars": {
@@ -251,7 +259,8 @@
   "2026-12-26": 44,
   "2026-12-27": 44,
   "2026-12-28": 44,
-  "2026-12-29": 44
+  "2026-12-29": 44,
+  "2026-12-30": 44
  },
  "referrers": {
   "2026-12-14": [
@@ -649,6 +658,28 @@
     "referrer": "Google",
     "count": 3,
     "uniques": 2
+   },
+   {
+    "referrer": "search.nixos.org",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 34,
+    "uniques": 8
+   },
+   {
+    "referrer": "Google",
+    "count": 4,
+    "uniques": 3
+   },
+   {
+    "referrer": "terminaltrove.com",
+    "count": 3,
+    "uniques": 3
    },
    {
     "referrer": "search.nixos.org",
@@ -1649,6 +1680,68 @@
     "count": 5,
     "uniques": 3
    }
+  ],
+  "2026-12-30": [
+   {
+    "path": "/dyokto/y509",
+    "title": "Overview",
+    "count": 48,
+    "uniques": 18
+   },
+   {
+    "path": "/dyokto/y509/discussions",
+    "title": "/discussions",
+    "count": 8,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/y509/pulls",
+    "title": "/pulls",
+    "count": 8,
+    "uniques": 2
+   },
+   {
+    "path": "/dyokto/y509/pull/196",
+    "title": "/pull/196",
+    "count": 6,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/y509/issues/207",
+    "title": "/issues/207",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/y509/commits/main",
+    "title": "/commits/main",
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/y509/pull/194",
+    "title": "/pull/194",
+    "count": 5,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/y509/pull/195",
+    "title": "/pull/195",
+    "count": 5,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/y509/pull/197",
+    "title": "/pull/197",
+    "count": 5,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/y509/branches",
+    "title": "/branches",
+    "count": 5,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1811,6 +1904,16 @@
     "count": 1446,
     "uniques": 453
    }
+  },
+  "2026-12-30": {
+   "views": {
+    "count": 186,
+    "uniques": 24
+   },
+   "clones": {
+    "count": 1393,
+    "uniques": 424
+   }
   }
  },
  "fetches": [
@@ -1829,10 +1932,11 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "releases": [
   {
    "tag": "v0.11.0",
@@ -2028,7 +2132,7 @@
   "name": "y509",
   "private": false,
   "fork": false,
-  "description": "TUI for X.509 certificate chains: verifies trust, and catches the missing intermediates and bad ordering that break curl but not browsers",
+  "description": "TUI that finds missing intermediates and wrong order in X.509 certificate chains",
   "html_url": "https://github.com/dyokto/y509",
   "language": "Go"
  },
@@ -2036,8 +2140,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-28"
+   "2026-12-29"
   ]
  ],
- "collected": "2026-12-29"
+ "collected": "2026-12-30"
 }
