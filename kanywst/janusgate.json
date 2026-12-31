@@ -55,6 +55,10 @@
   "2026-12-29": {
    "count": 9,
    "uniques": 1
+  },
+  "2026-12-30": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -113,15 +117,27 @@
   "2026-12-29": {
    "count": 108,
    "uniques": 43
+  },
+  "2026-12-30": {
+   "count": 65,
+   "uniques": 26
   }
  },
  "stars": {
   "2026-12-29": 0,
-  "2026-12-30": 0
+  "2026-12-30": 0,
+  "2026-12-31": 0
  },
  "referrers": {
   "2026-12-29": [],
   "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 9,
+    "uniques": 1
+   }
+  ],
+  "2026-12-31": [
    {
     "referrer": "github.com",
     "count": 9,
@@ -132,6 +148,14 @@
  "paths": {
   "2026-12-29": [],
   "2026-12-30": [
+   {
+    "path": "/kanywst/janusgate",
+    "title": "Overview",
+    "count": 9,
+    "uniques": 1
+   }
+  ],
+  "2026-12-31": [
    {
     "path": "/kanywst/janusgate",
     "title": "Overview",
@@ -160,21 +184,32 @@
     "count": 108,
     "uniques": 43
    }
+  },
+  "2026-12-31": {
+   "views": {
+    "count": 9,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 173,
+    "uniques": 68
+   }
   }
  },
  "fetches": [
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "covered": [
   [
    "2026-12-16",
-   "2026-12-29"
+   "2026-12-30"
   ]
  ],
  "since": "2026-12-16",
- "updated": "2026-12-29",
- "collected": "2026-12-30",
+ "updated": "2026-12-30",
+ "collected": "2026-12-31",
  "releases": [],
  "repo": {
   "id": 1516733702,

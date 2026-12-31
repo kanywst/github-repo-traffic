@@ -71,6 +71,10 @@
   "2026-12-29": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-30": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -145,6 +149,10 @@
   "2026-12-29": {
    "count": 50,
    "uniques": 15
+  },
+  "2026-12-30": {
+   "count": 17,
+   "uniques": 6
   }
  },
  "stars": {
@@ -153,7 +161,8 @@
   "2026-12-27": 0,
   "2026-12-28": 0,
   "2026-12-29": 0,
-  "2026-12-30": 0
+  "2026-12-30": 0,
+  "2026-12-31": 0
  },
  "referrers": {
   "2026-12-25": [],
@@ -186,6 +195,13 @@
    }
   ],
   "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 9,
+    "uniques": 1
+   }
+  ],
+  "2026-12-31": [
    {
     "referrer": "github.com",
     "count": 9,
@@ -468,6 +484,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-31": [
+   {
+    "path": "/kanywst/bainbridge",
+    "title": "Overview",
+    "count": 12,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/bainbridge/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/bainbridge/blob/main/METHOD.md",
+    "title": "/blob/main/METHOD.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues",
+    "title": "/issues",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues/1",
+    "title": "/issues/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues/12",
+    "title": "/issues/12",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues/13",
+    "title": "/issues/13",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues/2",
+    "title": "/issues/2",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/bainbridge/issues/4",
+    "title": "/issues/4",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -530,6 +608,16 @@
     "count": 242,
     "uniques": 79
    }
+  },
+  "2026-12-31": {
+   "views": {
+    "count": 25,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 259,
+    "uniques": 83
+   }
   }
  },
  "fetches": [
@@ -538,17 +626,18 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "covered": [
   [
    "2026-12-12",
-   "2026-12-29"
+   "2026-12-30"
   ]
  ],
  "since": "2026-12-12",
- "updated": "2026-12-29",
- "collected": "2026-12-30",
+ "updated": "2026-12-30",
+ "collected": "2026-12-31",
  "releases": [],
  "repo": {
   "id": 1511651319,

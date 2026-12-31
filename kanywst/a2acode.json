@@ -119,6 +119,10 @@
   "2026-12-29": {
    "count": 20,
    "uniques": 5
+  },
+  "2026-12-30": {
+   "count": 4,
+   "uniques": 3
   }
  },
  "clones": {
@@ -241,6 +245,10 @@
   "2026-12-29": {
    "count": 271,
    "uniques": 49
+  },
+  "2026-12-30": {
+   "count": 164,
+   "uniques": 40
   }
  },
  "stars": {
@@ -260,7 +268,8 @@
   "2026-12-27": 15,
   "2026-12-28": 15,
   "2026-12-29": 15,
-  "2026-12-30": 15
+  "2026-12-30": 15,
+  "2026-12-31": 15
  },
  "referrers": {
   "2026-12-14": [
@@ -653,6 +662,33 @@
    },
    {
     "referrer": "pypi.org",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-31": [
+   {
+    "referrer": "github.com",
+    "count": 25,
+    "uniques": 4
+   },
+   {
+    "referrer": "Google",
+    "count": 17,
+    "uniques": 13
+   },
+   {
+    "referrer": "chatgpt.com",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "referrer": "pypi.org",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "referrer": "Bing",
     "count": 1,
     "uniques": 1
    }
@@ -1712,6 +1748,68 @@
     "count": 3,
     "uniques": 3
    }
+  ],
+  "2026-12-31": [
+   {
+    "path": "/kanywst/a2acode",
+    "title": "Overview",
+    "count": 90,
+    "uniques": 43
+   },
+   {
+    "path": "/kanywst/a2acode/pulls",
+    "title": "/pulls",
+    "count": 8,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/docs/agents.md",
+    "title": "/blob/main/docs/agents.md",
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/docs/permissions.md",
+    "title": "/blob/main/docs/permissions.md",
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/a2acode/releases/tag/v0.10.0",
+    "title": "/releases/tag/v0.10.0",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/a2acode/pull/118",
+    "title": "/pull/118",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/tree/docs/simplify-readme",
+    "title": "/tree/docs/simplify-readme",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/CONTRIBUTING.md",
+    "title": "/blob/main/CONTRIBUTING.md",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/kanywst/a2acode/blob/main/docs/deployment.md",
+    "title": "/blob/main/docs/deployment.md",
+    "count": 3,
+    "uniques": 3
+   }
   ]
  },
  "rollup": {
@@ -1884,6 +1982,16 @@
     "count": 1222,
     "uniques": 260
    }
+  },
+  "2026-12-31": {
+   "views": {
+    "count": 169,
+    "uniques": 60
+   },
+   "clones": {
+    "count": 1375,
+    "uniques": 283
+   }
   }
  },
  "fetches": [
@@ -1903,10 +2011,11 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -2032,8 +2141,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-29"
+   "2026-12-30"
   ]
  ],
- "collected": "2026-12-30"
+ "collected": "2026-12-31"
 }

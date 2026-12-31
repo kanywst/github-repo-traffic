@@ -79,6 +79,10 @@
   "2026-12-29": {
    "count": 4,
    "uniques": 1
+  },
+  "2026-12-30": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -161,6 +165,10 @@
   "2026-12-29": {
    "count": 29,
    "uniques": 12
+  },
+  "2026-12-30": {
+   "count": 10,
+   "uniques": 5
   }
  },
  "stars": {
@@ -171,7 +179,8 @@
   "2026-12-27": 0,
   "2026-12-28": 0,
   "2026-12-29": 0,
-  "2026-12-30": 0
+  "2026-12-30": 0,
+  "2026-12-31": 0
  },
  "referrers": {
   "2026-12-23": [],
@@ -212,6 +221,18 @@
    }
   ],
   "2026-12-30": [
+   {
+    "referrer": "0-draft.github.io",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "referrer": "github.com",
+    "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-31": [
    {
     "referrer": "0-draft.github.io",
     "count": 3,
@@ -316,6 +337,26 @@
     "count": 2,
     "uniques": 1
    }
+  ],
+  "2026-12-31": [
+   {
+    "path": "/0-draft/draw-without-gemini",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/draw-without-gemini/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/draw-without-gemini/blob/main/docs/pop-logo.md",
+    "title": "/blob/main/docs/pop-logo.md",
+    "count": 2,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -398,6 +439,16 @@
     "count": 94,
     "uniques": 52
    }
+  },
+  "2026-12-31": {
+   "views": {
+    "count": 8,
+    "uniques": 3
+   },
+   "clones": {
+    "count": 104,
+    "uniques": 56
+   }
   }
  },
  "fetches": [
@@ -408,17 +459,18 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "covered": [
   [
    "2026-12-10",
-   "2026-12-29"
+   "2026-12-30"
   ]
  ],
  "since": "2026-12-10",
- "updated": "2026-12-29",
- "collected": "2026-12-30",
+ "updated": "2026-12-30",
+ "collected": "2026-12-31",
  "releases": [],
  "repo": {
   "id": 1508964153,

@@ -119,6 +119,10 @@
   "2026-12-29": {
    "count": 8,
    "uniques": 6
+  },
+  "2026-12-30": {
+   "count": 27,
+   "uniques": 8
   }
  },
  "clones": {
@@ -241,6 +245,10 @@
   "2026-12-29": {
    "count": 141,
    "uniques": 70
+  },
+  "2026-12-30": {
+   "count": 201,
+   "uniques": 78
   }
  },
  "stars": {
@@ -260,7 +268,8 @@
   "2026-12-27": 0,
   "2026-12-28": 0,
   "2026-12-29": 0,
-  "2026-12-30": 0
+  "2026-12-30": 0,
+  "2026-12-31": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -450,6 +459,18 @@
     "referrer": "github.com",
     "count": 18,
     "uniques": 3
+   },
+   {
+    "referrer": "search.brave.com",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-31": [
+   {
+    "referrer": "github.com",
+    "count": 34,
+    "uniques": 6
    },
    {
     "referrer": "search.brave.com",
@@ -1512,6 +1533,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-31": [
+   {
+    "path": "/kanywst/i-watched-movies",
+    "title": "Overview",
+    "count": 37,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/i-watched-movies/actions",
+    "title": "/actions",
+    "count": 12,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/commits/main",
+    "title": "/commits/main",
+    "count": 9,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/i-watched-movies/issues",
+    "title": "/issues",
+    "count": 7,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/branches",
+    "title": "/branches",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/pull/2156/changes",
+    "title": "/pull/2156/changes",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/i-watched-movies/issues/2100",
+    "title": "/issues/2100",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/i-watched-movies/issues/2101",
+    "title": "/issues/2101",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/i-watched-movies/issues/2122",
+    "title": "/issues/2122",
+    "count": 2,
+    "uniques": 2
+   }
   ]
  },
  "rollup": {
@@ -1684,6 +1767,16 @@
     "count": 1510,
     "uniques": 525
    }
+  },
+  "2026-12-31": {
+   "views": {
+    "count": 153,
+    "uniques": 51
+   },
+   "clones": {
+    "count": 1709,
+    "uniques": 580
+   }
   }
  },
  "fetches": [
@@ -1703,10 +1796,11 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "releases": [
   {
    "tag": "v1.0.0",
@@ -1742,8 +1836,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-29"
+   "2026-12-30"
   ]
  ],
- "collected": "2026-12-30"
+ "collected": "2026-12-31"
 }

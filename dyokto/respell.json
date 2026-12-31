@@ -55,6 +55,10 @@
   "2026-12-29": {
    "count": 2,
    "uniques": 1
+  },
+  "2026-12-30": {
+   "count": 14,
+   "uniques": 10
   }
  },
  "clones": {
@@ -113,16 +117,28 @@
   "2026-12-29": {
    "count": 63,
    "uniques": 37
+  },
+  "2026-12-30": {
+   "count": 135,
+   "uniques": 54
   }
  },
  "stars": {
-  "2026-12-30": 0
+  "2026-12-30": 0,
+  "2026-12-31": 0
  },
  "referrers": {
   "2026-12-30": [
    {
     "referrer": "github.com",
     "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-31": [
+   {
+    "referrer": "github.com",
+    "count": 3,
     "uniques": 1
    }
   ]
@@ -133,6 +149,44 @@
     "path": "/dyokto/respell",
     "title": "Overview",
     "count": 2,
+    "uniques": 1
+   }
+  ],
+  "2026-12-31": [
+   {
+    "path": "/dyokto/respell",
+    "title": "Overview",
+    "count": 6,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/respell/actions/workflows/ci.yml",
+    "title": "/actions/workflows/ci.yml",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/respell/releases",
+    "title": "/releases",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/respell/pull/2",
+    "title": "/pull/2",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/respell/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/respell/releases/tag/v0.1.1",
+    "title": "/releases/tag/v0.1.1",
+    "count": 1,
     "uniques": 1
    }
   ]
@@ -147,20 +201,31 @@
     "count": 63,
     "uniques": 37
    }
+  },
+  "2026-12-31": {
+   "views": {
+    "count": 16,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 198,
+    "uniques": 86
+   }
   }
  },
  "fetches": [
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "covered": [
   [
    "2026-12-16",
-   "2026-12-29"
+   "2026-12-30"
   ]
  ],
  "since": "2026-12-16",
- "updated": "2026-12-29",
- "collected": "2026-12-30",
+ "updated": "2026-12-30",
+ "collected": "2026-12-31",
  "releases": [
   {
    "tag": "v0.1.1",

@@ -119,6 +119,10 @@
   "2026-12-29": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-30": {
+   "count": 1,
+   "uniques": 1
   }
  },
  "clones": {
@@ -241,6 +245,10 @@
   "2026-12-29": {
    "count": 81,
    "uniques": 24
+  },
+  "2026-12-30": {
+   "count": 19,
+   "uniques": 9
   }
  },
  "stars": {
@@ -260,7 +268,8 @@
   "2026-12-27": 0,
   "2026-12-28": 0,
   "2026-12-29": 0,
-  "2026-12-30": 0
+  "2026-12-30": 0,
+  "2026-12-31": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -358,6 +367,13 @@
    }
   ],
   "2026-12-30": [
+   {
+    "referrer": "github.com",
+    "count": 4,
+    "uniques": 1
+   }
+  ],
+  "2026-12-31": [
    {
     "referrer": "github.com",
     "count": 4,
@@ -921,6 +937,50 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-31": [
+   {
+    "path": "/kanywst/cncf-atlas",
+    "title": "Overview",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pulls",
+    "title": "/pulls",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/299",
+    "title": "/pull/299",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/285",
+    "title": "/pull/285",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/298",
+    "title": "/pull/298",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/300",
+    "title": "/pull/300",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/cncf-atlas/pull/301",
+    "title": "/pull/301",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1093,6 +1153,16 @@
     "count": 316,
     "uniques": 88
    }
+  },
+  "2026-12-31": {
+   "views": {
+    "count": 14,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 331,
+    "uniques": 91
+   }
   }
  },
  "fetches": [
@@ -1112,10 +1182,11 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "releases": [],
  "repo": {
   "id": 1276065063,
@@ -1132,8 +1203,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-29"
+   "2026-12-30"
   ]
  ],
- "collected": "2026-12-30"
+ "collected": "2026-12-31"
 }

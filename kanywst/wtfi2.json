@@ -119,6 +119,10 @@
   "2026-12-29": {
    "count": 2,
    "uniques": 2
+  },
+  "2026-12-30": {
+   "count": 2,
+   "uniques": 2
   }
  },
  "clones": {
@@ -241,6 +245,10 @@
   "2026-12-29": {
    "count": 189,
    "uniques": 26
+  },
+  "2026-12-30": {
+   "count": 69,
+   "uniques": 35
   }
  },
  "stars": {
@@ -260,7 +268,8 @@
   "2026-12-27": 111,
   "2026-12-28": 111,
   "2026-12-29": 111,
-  "2026-12-30": 111
+  "2026-12-30": 111,
+  "2026-12-31": 111
  },
  "referrers": {
   "2026-12-14": [
@@ -739,6 +748,28 @@
    {
     "referrer": "Bing",
     "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "chatgpt.com",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "referrer": "com.linkedin.android",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2026-12-31": [
+   {
+    "referrer": "github.com",
+    "count": 7,
+    "uniques": 3
+   },
+   {
+    "referrer": "linuxunplugged.com",
+    "count": 2,
     "uniques": 1
    },
    {
@@ -1711,6 +1742,44 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2026-12-31": [
+   {
+    "path": "/kanywst/wtfi2",
+    "title": "Overview",
+    "count": 20,
+    "uniques": 14
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/106",
+    "title": "/pull/106",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/104",
+    "title": "/pull/104",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/105",
+    "title": "/pull/105",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/wtfi2/pull/94",
+    "title": "/pull/94",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1883,6 +1952,16 @@
     "count": 686,
     "uniques": 191
    }
+  },
+  "2026-12-31": {
+   "views": {
+    "count": 27,
+    "uniques": 15
+   },
+   "clones": {
+    "count": 746,
+    "uniques": 209
+   }
   }
  },
  "fetches": [
@@ -1902,10 +1981,11 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "releases": [
   {
    "tag": "v0.1.0",
@@ -2013,8 +2093,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-29"
+   "2026-12-30"
   ]
  ],
- "collected": "2026-12-30"
+ "collected": "2026-12-31"
 }
