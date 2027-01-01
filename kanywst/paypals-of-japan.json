@@ -103,6 +103,10 @@
   "2026-12-30": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-31": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -209,6 +213,10 @@
   "2026-12-30": {
    "count": 15,
    "uniques": 9
+  },
+  "2026-12-31": {
+   "count": 41,
+   "uniques": 15
   }
  },
  "stars": {
@@ -224,7 +232,8 @@
   "2026-12-28": 0,
   "2026-12-29": 0,
   "2026-12-30": 0,
-  "2026-12-31": 0
+  "2026-12-31": 0,
+  "2027-01-01": 0
  },
  "referrers": {
   "2026-12-19": [],
@@ -306,6 +315,13 @@
    }
   ],
   "2026-12-31": [
+   {
+    "referrer": "github.com",
+    "count": 14,
+    "uniques": 1
+   }
+  ],
+  "2027-01-01": [
    {
     "referrer": "github.com",
     "count": 14,
@@ -494,6 +510,26 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2027-01-01": [
+   {
+    "path": "/kanywst/mafia-jp",
+    "title": "Overview",
+    "count": 21,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/paypals-of-japan",
+    "title": "Overview",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/mafia-jp/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -626,12 +662,22 @@
     "count": 394,
     "uniques": 150
    }
+  },
+  "2027-01-01": {
+   "views": {
+    "count": 26,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 435,
+    "uniques": 160
+   }
   }
  },
  "covered": [
   [
    "2026-12-05",
-   "2026-12-30"
+   "2026-12-31"
   ]
  ],
  "fetches": [
@@ -647,12 +693,13 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "since": "2026-12-05",
  "releases": [],
- "updated": "2026-12-30",
- "collected": "2026-12-31",
+ "updated": "2026-12-31",
+ "collected": "2027-01-01",
  "repo": {
   "id": 1502336604,
   "full_name": "kanywst/paypals-of-japan",

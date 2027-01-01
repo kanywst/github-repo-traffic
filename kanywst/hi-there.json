@@ -1,0 +1,164 @@
+{
+ "views": {
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-31": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2027-01-01": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "clones": {
+  "2026-12-19": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-20": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-21": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-22": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-23": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-24": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-25": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-26": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-27": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-28": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-29": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-30": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2026-12-31": {
+   "count": 0,
+   "uniques": 0
+  },
+  "2027-01-01": {
+   "count": 0,
+   "uniques": 0
+  }
+ },
+ "stars": {
+  "2027-01-01": 0
+ },
+ "referrers": {
+  "2027-01-01": []
+ },
+ "paths": {
+  "2027-01-01": []
+ },
+ "rollup": {
+  "2027-01-01": {
+   "views": {
+    "count": 0,
+    "uniques": 0
+   },
+   "clones": {
+    "count": 0,
+    "uniques": 0
+   }
+  }
+ },
+ "fetches": [
+  "2027-01-01"
+ ],
+ "covered": [
+  [
+   "2026-12-19",
+   "2027-01-01"
+  ]
+ ],
+ "since": "2026-12-19",
+ "updated": "2027-01-01",
+ "collected": "2027-01-01",
+ "releases": [],
+ "repo": {
+  "id": 1520671398,
+  "full_name": "kanywst/hi-there",
+  "owner": "kanywst",
+  "name": "hi-there",
+  "private": false,
+  "fork": false,
+  "description": "Hi there",
+  "html_url": "https://github.com/kanywst/hi-there",
+  "language": "HTML"
+ },
+ "forks": 0
+}

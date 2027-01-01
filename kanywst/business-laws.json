@@ -107,6 +107,10 @@
   "2026-12-30": {
    "count": 4,
    "uniques": 1
+  },
+  "2026-12-31": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -217,6 +221,10 @@
   "2026-12-30": {
    "count": 40,
    "uniques": 13
+  },
+  "2026-12-31": {
+   "count": 52,
+   "uniques": 20
   }
  },
  "stars": {
@@ -233,7 +241,8 @@
   "2026-12-28": 0,
   "2026-12-29": 0,
   "2026-12-30": 0,
-  "2026-12-31": 0
+  "2026-12-31": 0,
+  "2027-01-01": 0
  },
  "referrers": {
   "2026-12-18": [],
@@ -325,6 +334,13 @@
    {
     "referrer": "github.com",
     "count": 20,
+    "uniques": 2
+   }
+  ],
+  "2027-01-01": [
+   {
+    "referrer": "github.com",
+    "count": 17,
     "uniques": 2
    }
   ]
@@ -518,6 +534,32 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2027-01-01": [
+   {
+    "path": "/kanywst/business-laws",
+    "title": "Overview",
+    "count": 18,
+    "uniques": 2
+   },
+   {
+    "path": "/kanywst/business-laws/commit/09d30cb34e3fe5f231fc6fc657d35ba89d99f931",
+    "title": "/commit/09d30cb34e3fe5f231fc6fc657d35ba89d99f931",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/business-laws/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/business-laws/pull/3",
+    "title": "/pull/3",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -660,6 +702,16 @@
     "count": 621,
     "uniques": 199
    }
+  },
+  "2027-01-01": {
+   "views": {
+    "count": 21,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 673,
+    "uniques": 214
+   }
   }
  },
  "fetches": [
@@ -676,17 +728,18 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "covered": [
   [
    "2026-12-04",
-   "2026-12-30"
+   "2026-12-31"
   ]
  ],
  "since": "2026-12-04",
- "updated": "2026-12-30",
- "collected": "2026-12-31",
+ "updated": "2026-12-31",
+ "collected": "2027-01-01",
  "releases": [],
  "repo": {
   "id": 1501155005,

@@ -123,6 +123,10 @@
   "2026-12-30": {
    "count": 6,
    "uniques": 3
+  },
+  "2026-12-31": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -249,6 +253,10 @@
   "2026-12-30": {
    "count": 90,
    "uniques": 26
+  },
+  "2026-12-31": {
+   "count": 117,
+   "uniques": 39
   }
  },
  "stars": {
@@ -269,7 +277,8 @@
   "2026-12-28": 0,
   "2026-12-29": 0,
   "2026-12-30": 0,
-  "2026-12-31": 0
+  "2026-12-31": 0,
+  "2027-01-01": 0
  },
  "referrers": {
   "2026-12-14": [
@@ -392,6 +401,13 @@
    }
   ],
   "2026-12-31": [
+   {
+    "referrer": "github.com",
+    "count": 18,
+    "uniques": 1
+   }
+  ],
+  "2027-01-01": [
    {
     "referrer": "github.com",
     "count": 18,
@@ -1515,6 +1531,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2027-01-01": [
+   {
+    "path": "/0-draft/identity-deep-dive/pulls",
+    "title": "/pulls",
+    "count": 7,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/130",
+    "title": "/pull/130",
+    "count": 6,
+    "uniques": 4
+   },
+   {
+    "path": "/0-draft/identity-deep-dive",
+    "title": "Overview",
+    "count": 5,
+    "uniques": 3
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/branches",
+    "title": "/branches",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/169",
+    "title": "/pull/169",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/177",
+    "title": "/pull/177",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/179",
+    "title": "/pull/179",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/pull/184",
+    "title": "/pull/184",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/identity-deep-dive/blob/main/docs/automation.md",
+    "title": "/blob/main/docs/automation.md",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1697,6 +1775,16 @@
     "count": 1770,
     "uniques": 285
    }
+  },
+  "2027-01-01": {
+   "views": {
+    "count": 56,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 1584,
+    "uniques": 295
+   }
   }
  },
  "fetches": [
@@ -1717,10 +1805,11 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "since": "2026-11-30",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "releases": [],
  "repo": {
   "id": 1220589868,
@@ -1737,8 +1826,8 @@
  "covered": [
   [
    "2026-11-30",
-   "2026-12-30"
+   "2026-12-31"
   ]
  ],
- "collected": "2026-12-31"
+ "collected": "2027-01-01"
 }

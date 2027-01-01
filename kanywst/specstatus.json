@@ -75,6 +75,10 @@
   "2026-12-30": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-31": {
+   "count": 4,
+   "uniques": 1
   }
  },
  "clones": {
@@ -153,6 +157,10 @@
   "2026-12-30": {
    "count": 32,
    "uniques": 15
+  },
+  "2026-12-31": {
+   "count": 137,
+   "uniques": 56
   }
  },
  "stars": {
@@ -161,7 +169,8 @@
   "2026-12-28": 0,
   "2026-12-29": 0,
   "2026-12-30": 0,
-  "2026-12-31": 0
+  "2026-12-31": 0,
+  "2027-01-01": 0
  },
  "referrers": {
   "2026-12-26": [
@@ -203,6 +212,13 @@
    {
     "referrer": "github.com",
     "count": 5,
+    "uniques": 1
+   }
+  ],
+  "2027-01-01": [
+   {
+    "referrer": "github.com",
+    "count": 7,
     "uniques": 1
    }
   ]
@@ -285,6 +301,38 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2027-01-01": [
+   {
+    "path": "/kanywst/onyou",
+    "title": "Overview",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/onyou/blob/main/README.ja.md",
+    "title": "/blob/main/README.ja.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/onyou/pull/4",
+    "title": "/pull/4",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/onyou/pull/4/changes",
+    "title": "/pull/4/changes",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/specstatus/pull/7",
+    "title": "/pull/7",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -347,48 +395,65 @@
     "count": 246,
     "uniques": 95
    }
+  },
+  "2027-01-01": {
+   "views": {
+    "count": 10,
+    "uniques": 1
+   },
+   "clones": {
+    "count": 383,
+    "uniques": 143
+   }
   }
  },
+ "covered": [
+  [
+   "2026-12-12",
+   "2026-12-31"
+  ]
+ ],
  "fetches": [
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
- ],
- "covered": [
-  [
-   "2026-12-12",
-   "2026-12-30"
-  ]
+  "2026-12-31",
+  "2027-01-01"
  ],
  "since": "2026-12-12",
- "updated": "2026-12-30",
- "collected": "2026-12-31",
  "releases": [
   {
    "tag": "v0.1.0",
    "date": "2026-12-25",
    "prerelease": false,
-   "url": "https://github.com/kanywst/onyou/releases/tag/v0.1.0"
+   "url": "https://github.com/kanywst/specstatus/releases/tag/v0.1.0"
   },
   {
    "tag": "v0.2.0",
    "date": "2026-12-29",
    "prerelease": false,
-   "url": "https://github.com/kanywst/onyou/releases/tag/v0.2.0"
+   "url": "https://github.com/kanywst/specstatus/releases/tag/v0.2.0"
+  },
+  {
+   "tag": "v0.3.0",
+   "date": "2026-12-31",
+   "prerelease": false,
+   "url": "https://github.com/kanywst/specstatus/releases/tag/v0.3.0"
   }
  ],
+ "updated": "2026-12-31",
+ "collected": "2027-01-01",
  "repo": {
   "id": 1511850632,
-  "full_name": "kanywst/onyou",
+  "full_name": "kanywst/specstatus",
   "owner": "kanywst",
-  "name": "onyou",
+  "name": "specstatus",
   "private": false,
   "fork": false,
-  "description": "Lists the spec-driven work that is waiting for you: AI-DLC, OpenSpec and Spec Kit",
-  "html_url": "https://github.com/kanywst/onyou",
+  "description": "Lists the AI coding specs waiting for your answer or approval (AI-DLC, OpenSpec, Spec Kit)",
+  "html_url": "https://github.com/kanywst/specstatus",
   "language": "Go"
  },
  "forks": 0

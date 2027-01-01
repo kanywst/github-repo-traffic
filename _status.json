@@ -1,12 +1,12 @@
 {
- "collected": "2026-12-31",
+ "collected": "2027-01-01",
  "viewer": {
   "login": "kanywst",
   "name": "kt",
   "avatar_url": "https://avatars.githubusercontent.com/u/45947799?v=4",
   "html_url": "https://github.com/kanywst"
  },
- "repos": 57,
+ "repos": 58,
  "active": [
   "0-draft/.github",
   "0-draft/0-draft.github.io",
@@ -47,6 +47,7 @@
   "kanywst/engineers",
   "kanywst/github-repo-traffic",
   "kanywst/hammurabi",
+  "kanywst/hi-there",
   "kanywst/homebrew-tap",
   "kanywst/i-just-wanted-a-login-form",
   "kanywst/i-watched-movies",
@@ -55,10 +56,10 @@
   "kanywst/kanywst.github.io",
   "kanywst/kwangmyong",
   "kanywst/nojuniorpanic",
-  "kanywst/onyou",
   "kanywst/paypals-of-japan",
   "kanywst/prpr",
   "kanywst/scoop-bucket",
+  "kanywst/specstatus",
   "kanywst/still-alive",
   "kanywst/sutnar",
   "kanywst/takebacks",

@@ -99,6 +99,10 @@
   "2026-12-30": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-31": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -201,6 +205,10 @@
   "2026-12-30": {
    "count": 97,
    "uniques": 15
+  },
+  "2026-12-31": {
+   "count": 57,
+   "uniques": 15
   }
  },
  "stars": {
@@ -214,7 +222,8 @@
   "2026-12-28": 0,
   "2026-12-29": 0,
   "2026-12-30": 0,
-  "2026-12-31": 0
+  "2026-12-31": 0,
+  "2027-01-01": 0
  },
  "referrers": {
   "2026-12-21": [
@@ -288,6 +297,13 @@
    }
   ],
   "2026-12-31": [
+   {
+    "referrer": "github.com",
+    "count": 40,
+    "uniques": 1
+   }
+  ],
+  "2027-01-01": [
    {
     "referrer": "github.com",
     "count": 40,
@@ -941,6 +957,68 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2027-01-01": [
+   {
+    "path": "/0-draft/aws-notes",
+    "title": "Overview",
+    "count": 58,
+    "uniques": 2
+   },
+   {
+    "path": "/0-draft/aws-notes/tree/main/docs",
+    "title": "/tree/main/docs",
+    "count": 6,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/commits/main",
+    "title": "/commits/main",
+    "count": 5,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/tree/main",
+    "title": "/tree/main",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/aws-vpc-networking.md",
+    "title": "/blob/main/docs/aws-vpc-networking.md",
+    "count": 3,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/aws-cost-model.md",
+    "title": "/blob/main/docs/aws-cost-model.md",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/pull/1",
+    "title": "/pull/1",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/pull/1/changes",
+    "title": "/pull/1/changes",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/blob/main/docs/assets/architecture-overview.svg",
+    "title": "/blob/main/docs/assets/architecture-overview.svg",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/0-draft/aws-notes/branches",
+    "title": "/branches",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -1053,6 +1131,16 @@
     "count": 734,
     "uniques": 193
    }
+  },
+  "2027-01-01": {
+   "views": {
+    "count": 86,
+    "uniques": 2
+   },
+   "clones": {
+    "count": 791,
+    "uniques": 202
+   }
   }
  },
  "fetches": [
@@ -1066,17 +1154,18 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "covered": [
   [
    "2026-12-06",
-   "2026-12-30"
+   "2026-12-31"
   ]
  ],
  "since": "2026-12-06",
- "updated": "2026-12-30",
- "collected": "2026-12-31",
+ "updated": "2026-12-31",
+ "collected": "2027-01-01",
  "releases": [],
  "repo": {
   "id": 1502962496,

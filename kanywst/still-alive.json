@@ -67,6 +67,10 @@
   "2026-12-30": {
    "count": 0,
    "uniques": 0
+  },
+  "2026-12-31": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -137,13 +141,18 @@
   "2026-12-30": {
    "count": 7,
    "uniques": 5
+  },
+  "2026-12-31": {
+   "count": 28,
+   "uniques": 13
   }
  },
  "stars": {
   "2026-12-28": 0,
   "2026-12-29": 0,
   "2026-12-30": 0,
-  "2026-12-31": 0
+  "2026-12-31": 0,
+  "2027-01-01": 0
  },
  "referrers": {
   "2026-12-28": [
@@ -168,6 +177,13 @@
    }
   ],
   "2026-12-31": [
+   {
+    "referrer": "github.com",
+    "count": 29,
+    "uniques": 4
+   }
+  ],
+  "2027-01-01": [
    {
     "referrer": "github.com",
     "count": 29,
@@ -327,6 +343,62 @@
     "count": 1,
     "uniques": 1
    }
+  ],
+  "2027-01-01": [
+   {
+    "path": "/kanywst/still-alive",
+    "title": "Overview",
+    "count": 29,
+    "uniques": 4
+   },
+   {
+    "path": "/kanywst/still-alive/issues/2",
+    "title": "/issues/2",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/commit/bbad5df03a2f4b74333f8b3b7884090e00738ca6",
+    "title": "/commit/bbad5df03a2f4b74333f8b3b7884090e00738ca6",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/commits/ci/auto-merge-deploy",
+    "title": "/commits/ci/auto-merge-deploy",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/commits/main",
+    "title": "/commits/main",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/compare/main...ci/auto-merge-deploy",
+    "title": "/compare/main...ci/auto-merge-deploy",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/issues/1",
+    "title": "/issues/1",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/tree/ci/auto-merge-deploy",
+    "title": "/tree/ci/auto-merge-deploy",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kanywst/still-alive/tree/main/scripts",
+    "title": "/tree/main/scripts",
+    "count": 1,
+    "uniques": 1
+   }
   ]
  },
  "rollup": {
@@ -369,23 +441,34 @@
     "count": 138,
     "uniques": 52
    }
+  },
+  "2027-01-01": {
+   "views": {
+    "count": 38,
+    "uniques": 5
+   },
+   "clones": {
+    "count": 166,
+    "uniques": 61
+   }
   }
  },
  "fetches": [
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "covered": [
   [
    "2026-12-14",
-   "2026-12-30"
+   "2026-12-31"
   ]
  ],
  "since": "2026-12-14",
- "updated": "2026-12-30",
- "collected": "2026-12-31",
+ "updated": "2026-12-31",
+ "collected": "2027-01-01",
  "releases": [],
  "repo": {
   "id": 1514244103,

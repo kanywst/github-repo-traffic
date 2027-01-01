@@ -59,6 +59,10 @@
   "2026-12-30": {
    "count": 14,
    "uniques": 10
+  },
+  "2026-12-31": {
+   "count": 0,
+   "uniques": 0
   }
  },
  "clones": {
@@ -121,11 +125,16 @@
   "2026-12-30": {
    "count": 135,
    "uniques": 54
+  },
+  "2026-12-31": {
+   "count": 62,
+   "uniques": 30
   }
  },
  "stars": {
   "2026-12-30": 0,
-  "2026-12-31": 0
+  "2026-12-31": 0,
+  "2027-01-01": 0
  },
  "referrers": {
   "2026-12-30": [
@@ -136,6 +145,13 @@
    }
   ],
   "2026-12-31": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 1
+   }
+  ],
+  "2027-01-01": [
    {
     "referrer": "github.com",
     "count": 3,
@@ -153,6 +169,44 @@
    }
   ],
   "2026-12-31": [
+   {
+    "path": "/dyokto/respell",
+    "title": "Overview",
+    "count": 6,
+    "uniques": 4
+   },
+   {
+    "path": "/dyokto/respell/actions/workflows/ci.yml",
+    "title": "/actions/workflows/ci.yml",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/respell/releases",
+    "title": "/releases",
+    "count": 3,
+    "uniques": 3
+   },
+   {
+    "path": "/dyokto/respell/pull/2",
+    "title": "/pull/2",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/respell/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/dyokto/respell/releases/tag/v0.1.1",
+    "title": "/releases/tag/v0.1.1",
+    "count": 1,
+    "uniques": 1
+   }
+  ],
+  "2027-01-01": [
    {
     "path": "/dyokto/respell",
     "title": "Overview",
@@ -211,21 +265,32 @@
     "count": 198,
     "uniques": 86
    }
+  },
+  "2027-01-01": {
+   "views": {
+    "count": 16,
+    "uniques": 10
+   },
+   "clones": {
+    "count": 260,
+    "uniques": 112
+   }
   }
  },
  "fetches": [
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "covered": [
   [
    "2026-12-16",
-   "2026-12-30"
+   "2026-12-31"
   ]
  ],
  "since": "2026-12-16",
- "updated": "2026-12-30",
- "collected": "2026-12-31",
+ "updated": "2026-12-31",
+ "collected": "2027-01-01",
  "releases": [
   {
    "tag": "v0.1.1",
